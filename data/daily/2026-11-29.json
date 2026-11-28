@@ -1,0 +1,79 @@
+{
+ "kind": "daily",
+ "key": "2026-11-29",
+ "label": "2026年11月29日",
+ "date": "2026年11月29日",
+ "date_iso": "2026-11-29",
+ "issue": 13,
+ "generated_at": "2026-11-28T22:10:31.646106+00:00",
+ "summary": "过去 24 小时共收录 5 条动态，精选 3 条（主流智能体 3 条）。头条：Qwen Code v0.29.0 发布。",
+ "items": [
+  {
+   "id": "5cb2cdbcd4b9cfb14b654fde6d7b959f4bba8464",
+   "title": "Release v0.29.0",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-11-28T10:02:10+00:00",
+   "zh_title": "Qwen Code v0.29.0 发布",
+   "zh_oneliner": "托管 Harness 现在能在 Broker 故障转移后恢复被打断的任务，核对结果与检查点后继续原任务执行。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 84.9,
+   "prev_rank": 2,
+   "prev_hot_score": 86.5
+  },
+  {
+   "id": "b3e3a309b1d90d89e1f72c7443405e5e1affc490",
+   "title": "SDK TypeScript Release v0.1.40",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.40",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-11-28T10:41:24+00:00",
+   "zh_title": "Qwen Code SDK TypeScript v0.1.40 发布",
+   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.40，配套打包了 CLI 0.29.0，开发者可直接在项目里调用 Qwen Code 的能力。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 85.4,
+   "prev_rank": 1,
+   "prev_hot_score": 87.0
+  },
+  {
+   "id": "e56c2efea2ec2edeed272fe66a8bfaf8fb269ea6",
+   "title": "v2.77.0 (2026-11-27)",
+   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+   "source": "Pydantic AI Releases",
+   "source_id": "pydantic-ai-releases",
+   "published": "2026-11-27T23:32:31+00:00",
+   "zh_title": "Pydantic AI v2.77.0",
+   "zh_oneliner": "Pydantic AI 发布 2.77.0，对话存储新增 SQLite、Postgres 与 MongoDB 后端并改名会话存储，技能库缺失时默认跳过并给出建议，跨厂商思考摘要更易读。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [],
+   "score": 80,
+   "reason": "24 小时内发布 · 与本主题相关",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 64.8,
+   "prev_rank": 4,
+   "prev_hot_score": 66.0
+  }
+ ]
+}
