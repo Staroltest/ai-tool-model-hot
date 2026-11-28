@@ -2825,12 +2825,6 @@
   "en_title": "The King’s Trust and OpenAI launch £1m partnership",
   "en_oneliner": "A £1m partnership between The King's Trust and OpenAI aims to equip as many as 25,000 young people in the UK with hands-on AI skills for the workplace."
  },
- "https://openai.com/business/customer-stories/holiday-extras-dots": {
-  "zh_title": "在 Holiday Extras，dots 不等吩咐就开始干活",
-  "zh_oneliner": "Holiday Extras 用 OpenAI 的 dots 主动推送上线报告、标记容易被忽略的问题，还能在通勤路上聊聊接下来的会议。",
-  "en_title": "At Holiday Extras, dots get to work before anyone asks",
-  "en_oneliner": "At Holiday Extras, OpenAI's dots push out launch reports on their own, point out issues that might slip by, and even talk through upcoming meetings during the commute."
- },
  "https://huggingface.co/blog/openrouter": {
   "zh_title": "Hugging Face 与 OpenRouter 联手，让开放权重模型更易运行",
   "zh_oneliner": "Hugging Face 与 OpenRouter 合作，让开放权重模型更容易部署和运行，降低了使用开源模型的门槛。",
@@ -3323,12 +3317,6 @@
   "en_title": "Fluid",
   "en_oneliner": "Speech-to-speech built to solve real problems."
  },
- "https://openai.com/business/customer-stories/shield": {
-  "zh_title": "Shield 借 OpenAI 帮技术员甩掉老旧门户里的杂活",
-  "zh_oneliner": "Shield 用 OpenAI 的智能体帮 IT 技术员接手老旧系统里的操作，让人专注在需要判断的问题上。",
-  "en_title": "Shield helps technicians hand off legacy portal work with OpenAI",
-  "en_oneliner": "Shield uses OpenAI agents to take over work inside legacy portals so IT technicians can focus on issues that need their judgment."
- },
  "https://www.producthunt.com/products/sumsung": {
   "zh_title": "智能眼镜：三星与谷歌把 Gemini AI 戴上眼镜",
   "zh_oneliner": "三星与谷歌合作的智能眼镜搭载 Gemini AI，把 AI 助手带到眼前。",
@@ -3394,12 +3382,6 @@
   "zh_oneliner": "英伟达代表私下告诉议员，从技术上可以实现芯片安全法案要求的反走私措施，与公开说法并不一致。",
   "en_title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
   "en_oneliner": "Nvidia representatives privately told a congressman that anti-smuggling chip tracking called for by the Chip Security Act is technically possible, despite public doubts."
- },
- "https://openai.com/business/customer-stories/amplitude": {
-  "zh_title": "Amplitude 借 OpenAI 在一两天内交付产品改进",
-  "zh_oneliner": "Amplitude 的产品智能体 Wave 主动发现该做什么，配合代码智能体让团队几天内上线改动并衡量效果。",
-  "en_title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-  "en_oneliner": "Amplitude's product agent Wave surfaces what to build next, then works alongside coding agents so teams can ship changes within days and measure what they did."
  },
  "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers": {
   "zh_title": "直播讨论：无人机袭击数据中心，云端现代生活怎么办",
@@ -3509,23 +3491,11 @@
   "en_title": "7 FREE Books to Learn About Building AI Systems",
   "en_oneliner": "Getting an AI agent built is the easy part — keeping it reliable in production is the hard one, and these 7 free books cover the engineering know-how to get there."
  },
- "https://openai.com/business/customer-stories/gondola": {
-  "zh_title": "Gondola 借 Codex 让收入翻倍，团队产出更高",
-  "zh_oneliner": "Gondola 用 Codex 把首席工程师的产出提高 50%，ChatGPT 则简化了日常工作，收入随之翻倍。",
-  "en_title": "Gondola doubles revenue as its team builds more with Codex",
-  "en_oneliner": "Gondola doubled its revenue after Codex raised its lead engineer's output by 50% while ChatGPT smoothed daily work."
- },
  "https://www.producthunt.com/products/talyn": {
   "zh_title": "Talyn",
   "zh_oneliner": "在并行的云端沙箱里同时跑 Claude Code 和 Codex。",
   "en_title": "Talyn",
   "en_oneliner": "Run Claude Code and Codex side by side in parallel cloud sandboxes."
- },
- "https://openai.com/business/customer-stories/holidays-extras-codex": {
-  "zh_title": "Holiday Extras 用 Codex 重新想象自己能造什么",
-  "zh_oneliner": "Holiday Extras 把客户经验变成更好的应用，借 Codex 提高预订转化并打开新的增长可能。",
-  "en_title": "Holiday Extras is rethinking what it can build with Codex",
-  "en_oneliner": "Holiday Extras is using Codex to turn customer expertise into better apps, stronger booking conversion, and fresh growth opportunities."
  },
  "https://www.producthunt.com/products/agentwatch-ai-traffic-tracker": {
   "zh_title": "AgentWatch",
@@ -5117,12 +5087,6 @@
   "en_title": "Pimco Says AI Bond Spreads May Tighten as Data Center Boom Slows",
   "en_oneliner": "Pimco argues that as the data-center buildout cools, spreads on AI-related bonds may tighten, and investors should reassess the credit risk behind the infrastructure boom."
  },
- "https://openai.com/business/customer-stories/revolut": {
-  "zh_title": "Revolut 如何提高目标而不降低标准",
-  "zh_oneliner": "Revolut 用 OpenAI 模型和 Codex 把编码时间缩短三到六成，金融犯罪调查的规模随之扩大，安全标准丝毫不让。",
-  "en_title": "How Revolut raises ambition without lowering the bar",
-  "en_oneliner": "With OpenAI models and Codex, Revolut shortens coding time by 30-60%, scales up financial-crime investigations, and holds its security standards firm."
- },
  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcXlpTTA1dFBKTDdIVkE3ZFZ3S1NiZU84eWptRGZiczhhdC1LTDdEb0E3MFpMWTVNYm4zN2lvdW15QWR0NzRhLTZkTjE5SVdJaGtvYmpzN2tRZEVaMFRaeFVfY0xTcVc5dldoVVdxZEJKUE80WWNtOEoxQ0NzR3gtMkgwNWVidkxPNWx6NFVGTlQ2ZnBNRU5vdndmV2c5c2pMb0Z0NXFn?oc=5": {
   "zh_title": "Claude 能定制小工具蓝图，但一致性仍是未知数",
   "zh_oneliner": "这篇报道说 Claude 已经能按需求定制小工具的设计蓝图，不过生成结果是否稳定一致，目前还没有定论。",
@@ -6521,12 +6485,6 @@
   "en_title": "Research acceleration: The jagged frontier",
   "en_oneliner": "OpenAI ran hands-on tests to gauge how much coding agents speed up AI research, finding uneven gains across tasks, and discusses what that trend means for research accelerating itself."
  },
- "https://openai.com/business/customer-stories/sumitomo-life": {
-  "zh_title": "住友生命高管带队落地 ChatGPT Enterprise",
-  "zh_oneliner": "住友生命高管率先使用 ChatGPT Enterprise，带动团队用它做保险公司调研、准备提案和编写投资分析代码。",
-  "en_title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-  "en_oneliner": "Sumitomo Life's executives led the rollout of ChatGPT Enterprise, getting teams to use it for insurer research, proposal prep, and investment-analysis code."
- },
  "https://huggingface.co/moonshotai/Kimi-K3.1-Pro": {
   "zh_title": "Kimi K3.1 Pro 发布",
   "zh_oneliner": "Kimi 新一代开源多模态模型，11 月 2 日上架，上下文长达 100 万 token，下载量已超 5 万。",
@@ -6682,12 +6640,6 @@
   "zh_oneliner": "Thinking Machines Lab 推出 Inkling 2 Mini：约 260 亿参数、每 token 仅激活 30 亿的循环 Transformer 混合专家模型，支持 100 万 token 上下文与图文输入，专为本地运行设计，实测表现可与 Qwen3.8-27B 一较高下。",
   "en_title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
   "en_oneliner": "Thinking Machines Lab has released Inkling 2 Mini, a looped-transformer mixture-of-experts model with roughly 26B parameters and only 3B active per token, offering a 1M-token context and image-plus-text input for local setups, with measured performance rivaling Qwen3.8-27B."
- },
- "https://openai.com/business/customer-stories/hebbia": {
-  "zh_title": "Hebbia 实测：GPT-6 Astra 在金融研究中表现更出色",
-  "zh_oneliner": "金融研究平台 Hebbia 测试发现，GPT-6 Astra 在引用来源准确度与演示文稿质量两项上均领先同类模型：按要求引用来源的得分高出最佳竞品 13.6 个百分点，引用内容 99.5% 与问题相关，演示稿满足 97.9% 的格式要求。",
-  "en_title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-  "en_oneliner": "Financial research platform Hebbia found GPT-6 Astra ahead of rival models on both citation accuracy and presentation quality: it scored 13.6 points above the best alternative on citing required sources, 99.5% of its citations were relevant to the question, and its decks met 97.9% of formatting requirements."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1": {
   "zh_title": "Agents SDK v1.0.0-alpha.1 预览版：Codex 成为可选模型提供方",
@@ -6899,12 +6851,6 @@
   "en_title": "v2.4.1",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.4.1, with no detailed release notes attached this time."
  },
- "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
-  "zh_title": "用智能体团队与形式化验证寻找更快的量子算法",
-  "zh_oneliner": "DeepMind 用多智能体协作加形式化验证，为聚变与化学问题找到更快的量子算法。",
-  "en_title": "Finding faster quantum algorithms with agents and formal verification",
-  "en_oneliner": "DeepMind pairs multi-agent teams with formal verification to find faster quantum algorithms for fusion and chemistry."
- },
  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": {
   "zh_title": "更懂你的 Google Search：专属个性化搜索来了",
   "zh_oneliner": "Google Search 推出 Personal Intelligence，结合 Gmail、Drive、相册等应用信息，给出更贴合个人的搜索结果。",
@@ -6928,12 +6874,6 @@
   "zh_oneliner": "OpenAI Agents SDK 推出 v1.0.0-alpha.2 预览版，继续为 1.0 正式版打磨智能体开发工具链。",
   "en_title": "v1.0.0-alpha.2",
   "en_oneliner": "OpenAI Agents SDK ships v1.0.0-alpha.2, a preview release that keeps refining the agent-building toolkit ahead of the 1.0 launch."
- },
- "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
-  "zh_title": "Richpanel 借助 AI 客服在 30 天内实现 50% 工单自动化",
-  "zh_oneliner": "Richpanel 把 GPT-6 系列模型接入客服流程，让 AI 客服代理在 30 天内接手了一半的人工支持工作。",
-  "en_title": "Richpanel helps companies automate 50% of support in 30 days",
-  "en_oneliner": "Richpanel wired GPT-6 models into its support workflow, letting AI agents take over half of human support work within 30 days."
  },
  "https://code.claude.com/docs/en/changelog#2-1-331": {
   "zh_title": "Claude Code 2.1.331",
@@ -7079,29 +7019,11 @@
   "en_title": "How Gemini is changing the game for Golden State's organization and fans.",
   "en_oneliner": "Google is bringing Gemini into the Warriors' fan experiences and day-to-day operations at Chase Center, showing how AI works in a live sports setting."
  },
- "https://openai.com/index/ifood": {
-  "zh_title": "iFood 如何在 1.5 万个代码库中规模化落地编程智能体",
-  "zh_oneliner": "巴西外卖平台 iFood 分享了把编程智能体推广到 1.5 万个代码库的实践经验。",
-  "en_title": "How iFood scales coding agents across 15,000 repositories",
-  "en_oneliner": "Brazilian food-delivery platform iFood shares how it rolled out coding agents across 15,000 repositories."
- },
  "https://openai.com/index/searching-for-distant-planets-with-astra": {
   "zh_title": "用 Astra 搜寻遥远行星",
   "zh_oneliner": "两位业余天文学家借助 Codex 与 Astra，在 NASA 开普勒和 TESS 望远镜的公开数据里寻找系外行星候选体。",
   "en_title": "Searching for distant planets with Astra",
   "en_oneliner": "With Codex and Astra, two amateur astronomers combed public Kepler and TESS data from NASA for possible exoplanets."
- },
- "https://openai.com/business/customer-stories/intentful-dots": {
-  "zh_title": "Intentful 如何用 dots 腾出更多增长时间",
-  "zh_oneliner": "Intentful 的 Marina Petrova 让智能体 Aria 帮忙调研网站、起草方案，还能主动提醒消息、处理问题，把时间还给增长。",
-  "en_title": "How Intentful uses dots to make more time for growth",
-  "en_oneliner": "At Intentful, Marina Petrova lets agent Aria research websites and draft proposals, while it proactively flags messages and resolves issues, freeing time for growth."
- },
- "https://openai.com/business/customer-stories/ifood": {
-  "zh_title": "iFood 如何在 1.5 万个代码库中规模化落地编程智能体",
-  "zh_oneliner": "巴西外卖平台 iFood 分享了把编程智能体推广到 1.5 万个代码库的实践经验。",
-  "en_title": "How iFood scales coding agents across 15,000 repositories",
-  "en_oneliner": "Brazilian food-delivery platform iFood shares how it rolled out coding agents across 15,000 repositories."
  },
  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
   "zh_title": "GPT-6 模型展现出内在的蛋白质设计能力",
@@ -7120,12 +7042,6 @@
   "zh_oneliner": "Pydantic AI 1.x 分支迎来小版本更新，以常规修复为主。",
   "en_title": "v1.107.11 (2026-11-24)",
   "en_oneliner": "A small patch update on the Pydantic AI 1.x line, focused on routine fixes."
- },
- "https://openai.com/business/customer-stories/clay-plugins-openai": {
-  "zh_title": "Clay 借助 Codex 与 ChatGPT 帮销售团队赢单",
-  "zh_oneliner": "Clay 把 Codex 与 ChatGPT 接入销售工作流，帮用户调研客户、把数据变成可落地的获客打法，背后的推理交给 GPT-6 模型。",
-  "en_title": "Clay helps sales teams win with Codex and ChatGPT",
-  "en_oneliner": "Clay wires Codex and ChatGPT into the sales process so teams can dig into prospects and convert raw data into outreach plans, leaning on GPT-6 models for the heavy reasoning."
  },
  "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith": {
   "zh_title": "LangChain 如何借助 LangSmith 通过 ISO 42001 认证",

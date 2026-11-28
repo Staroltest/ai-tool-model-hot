@@ -5,8 +5,8 @@
  "date": "2026年11月29日",
  "date_iso": "2026-11-29",
  "issue": 2,
- "generated_at": "2026-11-28T22:10:31.646106+00:00",
- "summary": "过去 7 天共收录 68 条动态，精选 10 条（主流智能体 10 条）。头条：Qwen Code v0.29.0 发布。",
+ "generated_at": "2026-11-28T23:52:25.177518+00:00",
+ "summary": "过去 7 天共收录 62 条动态，精选 10 条（主流智能体 8 条、模型发布 2 条）。头条：Qwen Code v0.29.0 发布。",
  "items": [
   {
    "id": "5cb2cdbcd4b9cfb14b654fde6d7b959f4bba8464",
@@ -27,9 +27,9 @@
    "reason": "官方来源 · 涉及发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.9,
+   "hot_score": 83.5,
    "prev_rank": 2,
-   "prev_hot_score": 86.5
+   "prev_hot_score": 83.6
   },
   {
    "id": "b3e3a309b1d90d89e1f72c7443405e5e1affc490",
@@ -50,30 +50,9 @@
    "reason": "官方来源 · 涉及发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 85.4,
+   "hot_score": 84.0,
    "prev_rank": 1,
-   "prev_hot_score": 87.0
-  },
-  {
-   "id": "e56c2efea2ec2edeed272fe66a8bfaf8fb269ea6",
-   "title": "v2.77.0 (2026-11-27)",
-   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
-   "source": "Pydantic AI Releases",
-   "source_id": "pydantic-ai-releases",
-   "published": "2026-11-27T23:32:31+00:00",
-   "zh_title": "Pydantic AI v2.77.0",
-   "zh_oneliner": "Pydantic AI 发布 2.77.0，对话存储新增 SQLite、Postgres 与 MongoDB 后端并改名会话存储，技能库缺失时默认跳过并给出建议，跨厂商思考摘要更易读。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
-   "tags": [],
-   "score": 80,
-   "reason": "24 小时内发布 · 与本主题相关",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 64.8,
-   "prev_rank": 4,
-   "prev_hot_score": 66.0
+   "prev_hot_score": 84.1
   },
   {
    "id": "33a235a91126265f95e28d3e243eeb06a69dcb5f",
@@ -94,34 +73,9 @@
    "reason": "官方来源 · 涉及智能体",
    "is_new": false,
    "trend": "same",
-   "hot_score": 24.1,
-   "prev_rank": 15,
-   "prev_hot_score": 24.6
-  },
-  {
-   "id": "680b35173b971311b4b8603cf638c317fd3576b6",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "source": "OpenAI News",
-   "source_id": "openai-news",
-   "published": "2026-11-23T08:00:00+00:00",
-   "zh_title": "Richpanel 借助 AI 客服在 30 天内实现 50% 工单自动化",
-   "zh_oneliner": "Richpanel 把 GPT-6 系列模型接入客服流程，让 AI 客服代理在 30 天内接手了一半的人工支持工作。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "GPT",
-    "智能体",
-    "工具"
-   ],
-   "score": 75,
-   "reason": "官方来源 · 涉及GPT与智能体",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 21.5,
-   "prev_rank": 19,
-   "prev_hot_score": 21.9
+   "hot_score": 23.7,
+   "prev_rank": 16,
+   "prev_hot_score": 23.7
   },
   {
    "id": "0d1de3d8faa044560b468666d65806f6d0906d89",
@@ -142,32 +96,9 @@
    "reason": "官方来源 · 涉及GPT",
    "is_new": false,
    "trend": "same",
-   "hot_score": 25.8,
+   "hot_score": 25.4,
    "prev_rank": 14,
-   "prev_hot_score": 26.3
-  },
-  {
-   "id": "0c5213ef953e1b494d249e22f829c22fb597f78e",
-   "title": "v2.4.2",
-   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
-   "source": "OpenCode Releases",
-   "source_id": "opencode-releases",
-   "published": "2026-11-25T23:37:19+00:00",
-   "zh_title": "OpenCode v2.4.2 发布",
-   "zh_oneliner": "开源 AI 编程智能体 OpenCode 发布 v2.4.2 维护版本，本次未附详细更新说明。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
-   "tags": [
-    "发布"
-   ],
-   "score": 75,
-   "reason": "涉及发布 · 与本主题相关",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 38.9,
-   "prev_rank": 10,
-   "prev_hot_score": 39.6
+   "prev_hot_score": 25.4
   },
   {
    "id": "bc0403b660896832134ba9c9fcbe482244d6a315",
@@ -188,9 +119,9 @@
    "reason": "涉及大模型 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 42.3,
+   "hot_score": 41.7,
    "prev_rank": 7,
-   "prev_hot_score": 43.1
+   "prev_hot_score": 41.7
   },
   {
    "id": "d72bcce9f05f1c62d6aaa9034205be58cf3bee25",
@@ -212,9 +143,9 @@
    "reason": "官方来源 · 涉及Claude与智能体",
    "is_new": false,
    "trend": "same",
-   "hot_score": 22.8,
+   "hot_score": 22.5,
    "prev_rank": 17,
-   "prev_hot_score": 23.3
+   "prev_hot_score": 22.5
   },
   {
    "id": "56d5c7c32a87562e6a0670aedfac0013cca21586",
@@ -236,9 +167,79 @@
    "reason": "涉及Gemini与发布 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 24.2,
-   "prev_rank": 16,
-   "prev_hot_score": 24.6
+   "hot_score": 23.8,
+   "prev_rank": 15,
+   "prev_hot_score": 23.8
+  },
+  {
+   "id": "3c6728c1bfd198791155e7911f8c578086a9a218",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "source": "OpenAI News",
+   "source_id": "openai-news",
+   "published": "2026-11-24T13:00:00+00:00",
+   "zh_title": "GPT-6 模型展现出内在的蛋白质设计能力",
+   "zh_oneliner": "GPT-6 仅凭推理与代码就能设计蛋白质结构与序列，实验室测试在五个靶点上都观察到了结合迹象。",
+   "category": "model",
+   "category_label": "模型发布",
+   "tier": "T1",
+   "tags": [
+    "模型",
+    "GPT"
+   ],
+   "score": 70,
+   "reason": "官方来源 · 涉及模型与GPT",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 25.9,
+   "prev_rank": 13,
+   "prev_hot_score": 25.9
+  },
+  {
+   "id": "7dbdf429413629f189eae2b42d601ea3a4884729",
+   "title": "Mellum2.1 Instruct Is Out, Bringing Faster Answers for Coding Agents",
+   "link": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents",
+   "source": "JetBrains AI Blog",
+   "source_id": "jetbrains-ai-blog",
+   "published": "2026-11-25T11:00:00+00:00",
+   "zh_title": "Mellum2.1 Instruct 发布，为编程智能体带来更快响应",
+   "zh_oneliner": "JetBrains 推出 Mellum2.1 的轻量同门版本，面向子智能体、工具调用循环与对话场景，响应速度更快。",
+   "category": "model",
+   "category_label": "模型发布",
+   "tier": "T2",
+   "tags": [
+    "模型",
+    "智能体",
+    "发布"
+   ],
+   "score": 70,
+   "reason": "涉及模型与智能体 · 与本主题相关",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 31.8,
+   "prev_rank": 11,
+   "prev_hot_score": 31.8
+  },
+  {
+   "id": "ffe2cb9ed2c316c594497776defd7b5b9a31c734",
+   "title": "desktop-v0.0.51",
+   "link": "https://github.com/cline/cline/releases/tag/desktop-v0.0.51",
+   "source": "Cline Releases",
+   "source_id": "cline-releases",
+   "published": "2026-11-26T09:34:34+00:00",
+   "zh_title": "Cline 桌面版 v0.0.51",
+   "zh_oneliner": "Cline 桌面应用发布 v0.0.51 维护版本。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [],
+   "score": 70,
+   "reason": "与本主题相关",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 39.2,
+   "prev_rank": 9,
+   "prev_hot_score": 39.2
   }
  ]
 }

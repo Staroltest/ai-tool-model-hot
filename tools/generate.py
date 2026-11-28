@@ -314,6 +314,15 @@ def _is_excluded(item, cfg, src=None):
     if title_terms:
         if any(t.lower() in title for t in title_terms):
             return True
+    # 链接子串排除（2026-11-29 把关）：OpenAI News feed 大量客户案例走
+    # /business/customer-stories/ 路径，标题/摘要无统一标记（只有链接
+    # 能区分），且客户案例属新闻、不符本站定位；只查链接，不碰标题/摘要，
+    # 避免误伤标题含相同词的正当条目。
+    link_terms = sc.get("exclude_link_substrings") or []
+    if link_terms:
+        link = (item.get("link") or "").lower()
+        if any(t.lower() in link for t in link_terms):
+            return True
     if src:
         # 单源排除（2026-11-26）：全局词误伤时的出路——如 Codex 的 alpha
         # 构建：全局 "alpha" 会误杀 DeepMind AlphaGenome/AlphaProof 与

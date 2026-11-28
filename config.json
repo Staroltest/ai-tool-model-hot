@@ -211,12 +211,16 @@
    "reseller",
    "resellers",
    "广告",
-   "sdk/"
+   "sdk/",
+   "quantum"
   ],
   "exclude_title_keywords": [
    "nightly",
    "how to",
    "workflow"
+  ],
+  "exclude_link_substrings": [
+   "customer-stories"
   ]
  },
  "site": {
