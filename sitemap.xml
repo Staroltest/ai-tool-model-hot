@@ -35,11 +35,11 @@
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/benchmark.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/Hugging%20Face.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/%E6%8E%A8%E7%90%86.html</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://ai-tool-model-hot.pages.dev/topics/guide.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/%E5%A4%9A%E6%A8%A1%E6%80%81.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/LLM.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/deploy.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/prompt.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://ai-tool-model-hot.pages.dev/topics/guide.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/multimodal.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/topics/%E5%BE%AE%E8%B0%83.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/f26f2a4dfd6b9b957c1544d02f570339b8f668d2.html</loc><lastmod>2026-11-17</lastmod></url>
@@ -100,7 +100,6 @@
 <url><loc>https://ai-tool-model-hot.pages.dev/items/25cc4c9bb2e3e7e535a029d8ccf56c3c1c4d2670.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/c7606af40dbb903f1458e0f22e7105b96ee65c77.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/d2282bcce1625c643a8eee68a045d3c9816c93c6.html</loc><lastmod>2026-10-30</lastmod></url>
-<url><loc>https://ai-tool-model-hot.pages.dev/items/7bf0065ceb1646f57aedf5f7d913738e013e364b.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/0bc322583e6f07752d6c03547ba463417ace32e3.html</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/ad614f81e42f72e5750a21232c53359027d49437.html</loc><lastmod>2026-11-13</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/cce714811b519a82922e4ba72c95cc2532e1ab7f.html</loc><lastmod>2026-11-12</lastmod></url>
@@ -418,6 +417,7 @@
 <url><loc>https://ai-tool-model-hot.pages.dev/weekly/2026-W48.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/monthly/2026-11.html</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/29a958750fc68e1fc78f34bd522389fa777de011.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://ai-tool-model-hot.pages.dev/items/7bf0065ceb1646f57aedf5f7d913738e013e364b.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/8ccea7e89b7030862a9f53eb527a17d29d33f0d5.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/9ead411f57236b42645486a16885bfb2db488f55.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/items/cd2bca464866b15d2718614fb6060bcf2ead2ed0.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -510,7 +510,6 @@
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/25cc4c9bb2e3e7e535a029d8ccf56c3c1c4d2670.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/c7606af40dbb903f1458e0f22e7105b96ee65c77.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/d2282bcce1625c643a8eee68a045d3c9816c93c6.html</loc><lastmod>2026-10-30</lastmod></url>
-<url><loc>https://ai-tool-model-hot.pages.dev/en/items/7bf0065ceb1646f57aedf5f7d913738e013e364b.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/0bc322583e6f07752d6c03547ba463417ace32e3.html</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/ad614f81e42f72e5750a21232c53359027d49437.html</loc><lastmod>2026-11-13</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/cce714811b519a82922e4ba72c95cc2532e1ab7f.html</loc><lastmod>2026-11-12</lastmod></url>
@@ -828,6 +827,7 @@
 <url><loc>https://ai-tool-model-hot.pages.dev/en/weekly/2026-W48.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/monthly/2026-11.html</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/29a958750fc68e1fc78f34bd522389fa777de011.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://ai-tool-model-hot.pages.dev/en/items/7bf0065ceb1646f57aedf5f7d913738e013e364b.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/8ccea7e89b7030862a9f53eb527a17d29d33f0d5.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/9ead411f57236b42645486a16885bfb2db488f55.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://ai-tool-model-hot.pages.dev/en/items/cd2bca464866b15d2718614fb6060bcf2ead2ed0.html</loc><lastmod>2026-11-29</lastmod></url>
