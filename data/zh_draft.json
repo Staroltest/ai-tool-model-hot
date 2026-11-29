@@ -7426,5 +7426,11 @@
   "zh_oneliner": "OpenCode v2.4.3 发布，作为一次常规版本更新推送给用户。",
   "en_title": "v2.4.3",
   "en_oneliner": "OpenCode v2.4.3 is out as a routine version update for users."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.41 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.41，内置 CLI 0.29.1，开发者可在 TypeScript 项目里直接调用。",
+  "en_title": "SDK TypeScript Release v0.1.41",
+  "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.41, bundling CLI 0.29.1 so developers can call it directly from TypeScript projects."
  }
 }
