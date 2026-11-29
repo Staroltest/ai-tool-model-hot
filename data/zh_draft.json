@@ -7408,5 +7408,11 @@
   "zh_oneliner": "桌面版升至 v0.29.0，托管智能体的后台观测与挂起恢复更稳妥，转录历史支持分页，工件路由新增预授权入口，并为 Gemini 4 Neon 与 Hydrogen 补上超高推理强度，Kimi K3 路由可自动推断推理默认值。",
   "en_title": "Qwen Code Desktop v0.29.0",
   "en_oneliner": "Qwen Code Desktop reaches 0.29.0 with steadier background observation and suspend-safe recovery for managed agents, paged transcript history, a pre-auth entry for artifact routes, an extra-high reasoning tier for Gemini 4 Neon and Hydrogen, and automatic reasoning defaults on Kimi K3 routes."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1": {
+  "zh_title": "Qwen Code v0.29.1 发布",
+  "zh_oneliner": "Qwen Code v0.29.1 让 Hosted Harness 按工作轮询认领已释放会话，会话可复用共享工作区，同时强化了 /autofix-pr 与 /verify-pr，并改进 Web Shell 移动端触控与工作树目录设置。",
+  "en_title": "Release v0.29.1",
+  "en_oneliner": "Qwen Code v0.29.1 lets Hosted Harness claim released sessions through work polling, allows sessions to reuse a shared workspace, and strengthens /autofix-pr and /verify-pr while improving Web Shell touch controls and worktree directory settings."
  }
 }
