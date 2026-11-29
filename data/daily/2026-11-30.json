@@ -1,0 +1,81 @@
+{
+ "kind": "daily",
+ "key": "2026-11-30",
+ "label": "2026年11月30日",
+ "date": "2026年11月30日",
+ "date_iso": "2026-11-30",
+ "issue": 14,
+ "generated_at": "2026-11-29T22:10:30.778410+00:00",
+ "summary": "过去 24 小时共收录 4 条动态，精选 3 条（主流智能体 3 条）。头条：Qwen Code v0.29.1 发布。",
+ "items": [
+  {
+   "id": "868fd5bd70d4e0b5051e64c06314dd075dcab2cb",
+   "title": "Release v0.29.1",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-11-29T18:01:00+00:00",
+   "zh_title": "Qwen Code v0.29.1 发布",
+   "zh_oneliner": "Qwen Code v0.29.1 让 Hosted Harness 按工作轮询认领已释放会话，会话可复用共享工作区，同时强化了 /autofix-pr 与 /verify-pr，并改进 Web Shell 移动端触控与工作树目录设置。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 100,
+   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 96.2,
+   "prev_rank": 2,
+   "prev_hot_score": 96.7
+  },
+  {
+   "id": "ef5902efe2c7fc78d8243461ef83e18a49cda68f",
+   "title": "SDK TypeScript Release v0.1.41",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-11-29T19:14:12+00:00",
+   "zh_title": "Qwen Code SDK TypeScript v0.1.41 发布",
+   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.41，内置 CLI 0.29.1，开发者可在 TypeScript 项目里直接调用。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 100,
+   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 97.3,
+   "prev_rank": 1,
+   "prev_hot_score": 97.8
+  },
+  {
+   "id": "2a1349afd5063c280f3f220ded067306601cd8ff",
+   "title": "v2.4.3",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-11-29T18:46:36+00:00",
+   "zh_title": "OpenCode v2.4.3 发布",
+   "zh_oneliner": "OpenCode v2.4.3 发布，作为一次常规版本更新推送给用户。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "发布"
+   ],
+   "score": 90,
+   "reason": "涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 87.2,
+   "prev_rank": 4,
+   "prev_hot_score": 87.6
+  }
+ ]
+}
