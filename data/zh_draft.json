@@ -7438,5 +7438,17 @@
   "zh_oneliner": "Arm 分享端侧 AI 的最新玩法：Qwen3-TTS、Phonon-31M 等轻量模型直接跑在手机和树莓派上，离线实时翻译、语音合成都不用联网，Arm AI Portal 已收录数百个这类优化模型。",
   "en_title": "Edge AI in wonderland",
   "en_oneliner": "Arm shows off the latest edge AI playbook: lightweight models like Qwen3-TTS and Phonon-31M run directly on phones and Raspberry Pi, delivering offline real-time translation and speech synthesis, with hundreds of such optimized models already in the Arm AI Portal."
+ },
+ "https://huggingface.co/blog/nvidia/autofa": {
+  "zh_title": "AutoFA：让 AI 评测不只给分数，还能定位失败原因",
+  "zh_oneliner": "NVIDIA 开源 AutoFA，用分类与自下而上的失效发现两套方法剖析评测中的失败轨迹，帮团队找到模型到底错在哪、该从数据还是评测本身下手。",
+  "en_title": "AutoFA: Towards Targeted AI Improvement",
+  "en_oneliner": "NVIDIA open-sources AutoFA, a toolkit that digs into evaluation failures to pinpoint why models go wrong and whether the fix belongs in training data or the benchmark itself."
+ },
+ "https://mistral.ai/news/mistral-multimodal-embed": {
+  "zh_title": "Mistral 发布多模态嵌入模型 Multimodal Embed",
+  "zh_oneliner": "Mistral 推出 12 亿参数的开源多模态嵌入模型 Clipstral，统一处理图像、视频与多语言文本，部署灵活轻量。",
+  "en_title": "Introducing Mistral Multimodal Embed",
+  "en_oneliner": "Mistral releases Clipstral, a 1.2B open-weight embedding model that handles images, video and multilingual text in one place with fast, flexible deployment."
  }
 }
