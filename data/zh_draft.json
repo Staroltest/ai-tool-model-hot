@@ -7450,5 +7450,17 @@
   "zh_oneliner": "Mistral 推出 12 亿参数的开源多模态嵌入模型 Clipstral，统一处理图像、视频与多语言文本，部署灵活轻量。",
   "en_title": "Introducing Mistral Multimodal Embed",
   "en_oneliner": "Mistral releases Clipstral, a 1.2B open-weight embedding model that handles images, video and multilingual text in one place with fast, flexible deployment."
+ },
+ "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
+  "zh_title": "谷歌推出搜索服务历史记录的模型训练控制开关",
+  "zh_oneliner": "谷歌新增一项设置，用户可以选择不让自己的搜索、地图与购物历史用于 AI 训练，同时保留这些历史记录。",
+  "en_title": "We're rolling out a new model training control for Search Services History.",
+  "en_oneliner": "Google adds a new control letting users keep their Search, Maps and Shopping history out of AI training data."
+ },
+ "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+  "zh_title": "Granite Docling V2：面向端到端文档转换的紧凑型视觉语言模型",
+  "zh_oneliner": "IBM 推出 Granite Docling V2，用轻量视觉语言模型把文档从头到尾直接转成结构化内容。",
+  "en_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "en_oneliner": "IBM releases Granite Docling V2, a compact vision-language model that converts documents end to end into structured content."
  }
 }
