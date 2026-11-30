@@ -7462,5 +7462,11 @@
   "zh_oneliner": "IBM 推出 Granite Docling V2，用轻量视觉语言模型把文档从头到尾直接转成结构化内容。",
   "en_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
   "en_oneliner": "IBM releases Granite Docling V2, a compact vision-language model that converts documents end to end into structured content."
+ },
+ "https://huggingface.co/blog/allenai/olmicro": {
+  "zh_title": "AllenAI 发布 Olmicro：开放打造的小型高效混合模型",
+  "zh_oneliner": "AllenAI 推出 Olmicro 系列，2.75 亿到 27 亿参数共五个全开放基础模型，混合架构让长上下文更省显存，训练数据、代码与中间检查点全部公开。",
+  "en_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "en_oneliner": "AllenAI releases Olmicro, five fully open base models from 275M to 2.7B parameters whose hybrid design cuts memory for long contexts, with training data, code and checkpoints all public."
  }
 }
