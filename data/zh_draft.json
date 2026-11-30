@@ -7468,5 +7468,11 @@
   "zh_oneliner": "AllenAI 推出 Olmicro 系列，2.75 亿到 27 亿参数共五个全开放基础模型，混合架构让长上下文更省显存，训练数据、代码与中间检查点全部公开。",
   "en_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
   "en_oneliner": "AllenAI releases Olmicro, five fully open base models from 275M to 2.7B parameters whose hybrid design cuts memory for long contexts, with training data, code and checkpoints all public."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1": {
+  "zh_title": "OpenAI Agents SDK v0.26.1",
+  "zh_oneliner": "修复版发布，更新多项依赖，并修复内存复制、流式处理与会话交接中的一批小问题。",
+  "en_title": "v0.26.1",
+  "en_oneliner": "A patch release that refreshes several dependencies and fixes a batch of small issues in memory copying, streaming, and session handoffs."
  }
 }
