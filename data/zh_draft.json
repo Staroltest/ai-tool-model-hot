@@ -7474,5 +7474,11 @@
   "zh_oneliner": "修复版发布，更新多项依赖，并修复内存复制、流式处理与会话交接中的一批小问题。",
   "en_title": "v0.26.1",
   "en_oneliner": "A patch release that refreshes several dependencies and fixes a batch of small issues in memory copying, streaming, and session handoffs."
+ },
+ "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+  "zh_title": "人类必须继续掌控未来",
+  "zh_oneliner": "OpenAI 提出一套共享 AI 安全标准的起点，希望在 AI 能力不断增强的同时确保人类始终掌握主导权。",
+  "en_title": "People must remain in control of the future",
+  "en_oneliner": "OpenAI puts forward an initial draft of common safety standards for AI, aiming to keep people in charge as models grow more capable."
  }
 }
