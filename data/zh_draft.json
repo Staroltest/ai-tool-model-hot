@@ -7492,5 +7492,11 @@
   "zh_oneliner": "Google Antigravity 负责人 Varun Mohan 谈智能体正在如何改变软件工程的开发方式。",
   "en_title": "How agents are reshaping software engineering",
   "en_oneliner": "Google Antigravity lead Varun Mohan on how agents are reshaping software engineering."
+ },
+ "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
+  "zh_title": "Claude Opus 4.8（fast）于 2026 年 11 月 30 日在 GitHub Copilot 下线",
+  "zh_oneliner": "GitHub Copilot 全线停用 Claude Opus 4.8 快速版，用户需切换到其他可用模型继续使用。",
+  "en_title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+  "en_oneliner": "GitHub Copilot has retired the fast variant of Claude Opus 4.8 across all its experiences, so users need to switch to another available model."
  }
 }
