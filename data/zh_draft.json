@@ -7480,5 +7480,11 @@
   "zh_oneliner": "OpenAI 提出一套共享 AI 安全标准的起点，希望在 AI 能力不断增强的同时确保人类始终掌握主导权。",
   "en_title": "People must remain in control of the future",
   "en_oneliner": "OpenAI puts forward an initial draft of common safety standards for AI, aiming to keep people in charge as models grow more capable."
+ },
+ "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains": {
+  "zh_title": "GitHub Copilot for JetBrains 带来自动化与更多模型选择",
+  "zh_oneliner": "JetBrains 版 Copilot 本次更新加入自动化能力与更多模型选项，变更审查范围扩大，设置更易找，对话会话也更稳定。",
+  "en_title": "Automation and more in GitHub Copilot for JetBrains",
+  "en_oneliner": "This JetBrains Copilot update adds automation and more model choices, expands change review, and makes settings easier to find and chat sessions more reliable."
  }
 }
