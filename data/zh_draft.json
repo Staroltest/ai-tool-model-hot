@@ -7432,5 +7432,11 @@
   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.41，内置 CLI 0.29.1，开发者可在 TypeScript 项目里直接调用。",
   "en_title": "SDK TypeScript Release v0.1.41",
   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.41, bundling CLI 0.29.1 so developers can call it directly from TypeScript projects."
+ },
+ "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+  "zh_title": "边缘 AI 奇境漫游",
+  "zh_oneliner": "Arm 分享端侧 AI 的最新玩法：Qwen3-TTS、Phonon-31M 等轻量模型直接跑在手机和树莓派上，离线实时翻译、语音合成都不用联网，Arm AI Portal 已收录数百个这类优化模型。",
+  "en_title": "Edge AI in wonderland",
+  "en_oneliner": "Arm shows off the latest edge AI playbook: lightweight models like Qwen3-TTS and Phonon-31M run directly on phones and Raspberry Pi, delivering offline real-time translation and speech synthesis, with hundreds of such optimized models already in the Arm AI Portal."
  }
 }
