@@ -7486,5 +7486,11 @@
   "zh_oneliner": "JetBrains 版 Copilot 本次更新加入自动化能力与更多模型选项，变更审查范围扩大，设置更易找，对话会话也更稳定。",
   "en_title": "Automation and more in GitHub Copilot for JetBrains",
   "en_oneliner": "This JetBrains Copilot update adds automation and more model choices, expands change review, and makes settings easier to find and chat sessions more reliable."
+ },
+ "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
+  "zh_title": "智能体如何重塑软件工程",
+  "zh_oneliner": "Google Antigravity 负责人 Varun Mohan 谈智能体正在如何改变软件工程的开发方式。",
+  "en_title": "How agents are reshaping software engineering",
+  "en_oneliner": "Google Antigravity lead Varun Mohan on how agents are reshaping software engineering."
  }
 }
