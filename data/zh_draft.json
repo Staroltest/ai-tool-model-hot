@@ -6066,13 +6066,13 @@
   "en_oneliner": "A Qwen Code preview update that verifies scheduled triggers for managed agents and hardens state checks and container setup."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.0": {
-  "zh_title": "Qwen Code v0.28.0",
+  "zh_title": "Qwen Code v0.28.0 发布",
   "zh_oneliner": "Qwen Code 发布 0.28.0，网页端加了工作区筛选，托管智能体新增钉钉适配，没有已知破坏性改动。",
   "en_title": "Release v0.28.0",
   "en_oneliner": "Qwen Code 0.28.0 adds a workspace filter to the web shell and a DingTalk adapter for managed agents, with no known breaking changes."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.35": {
-  "zh_title": "Qwen Code TypeScript SDK v0.1.35",
+  "zh_title": "Qwen Code TypeScript SDK v0.1.35 发布",
   "zh_oneliner": "Qwen Code 的 TypeScript 软件包更新到 0.1.35，捆绑的命令行版本同步到 0.28.0。",
   "en_title": "SDK TypeScript Release v0.1.35",
   "en_oneliner": "The Qwen Code TypeScript SDK moves to 0.1.35, bundling CLI version 0.28.0."
@@ -6090,7 +6090,7 @@
   "en_oneliner": "A nightly Qwen Code build with the latest changes, including the web-shell workspace filter and the DingTalk adapter for managed agents."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/v0.27.4": {
-  "zh_title": "Qwen Code v0.27.4",
+  "zh_title": "Qwen Code v0.27.4 发布",
   "zh_oneliner": "Qwen Code 发布 0.27.4，托管智能体会话可以访问授权的本地目录，还能打开不保存凭据的交互式网页终端，输出可发到飞书。",
   "en_title": "Release v0.27.4",
   "en_oneliner": "In Qwen Code 0.27.4, managed agents can reach approved folders on your machine and launch a web terminal that keeps no credentials, and results can go to Feishu."
@@ -6102,7 +6102,7 @@
   "en_oneliner": "A nightly Qwen Code build with the latest changes, including the web-shell workspace filter and the DingTalk adapter for managed agents."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.34": {
-  "zh_title": "Qwen Code TypeScript SDK v0.1.34",
+  "zh_title": "Qwen Code TypeScript SDK v0.1.34 发布",
   "zh_oneliner": "Qwen Code 的 TypeScript 软件包更新到 0.1.34，捆绑的命令行版本同步到 0.27.4。",
   "en_title": "SDK TypeScript Release v0.1.34",
   "en_oneliner": "The Qwen Code TypeScript SDK moves to 0.1.34, bundling CLI version 0.27.4."
@@ -6120,25 +6120,25 @@
   "en_oneliner": "A nightly Qwen Code build with the latest changes, including local directory registration for managed agent sessions."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0": {
-  "zh_title": "OpenAI Agents SDK v0.25.0",
+  "zh_title": "OpenAI Agents SDK v0.25.0 发布",
   "zh_oneliner": "Agents SDK 发布 0.25.0，开放了第三方会话适配器的工具方法，移除了 Runloop 沙箱提供方，并加入了可开关的交接错误恢复。",
   "en_title": "v0.25.0",
   "en_oneliner": "Agents SDK 0.25.0 opens up utilities for third-party session adapters, drops the Runloop sandbox provider, and adds opt-in handoff error recovery."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8": {
-  "zh_title": "Agents SDK v0.24.0-alpha.8",
+  "zh_title": "Agents SDK v0.24.0-alpha.8 发布",
   "zh_oneliner": "Agents SDK 的预览版让 Python 工具调用可以先审后跑，参数看过再放行，决定还能在整个会话里记住。",
   "en_title": "Agents SDK v0.24.0-alpha.8",
   "en_oneliner": "This Agents SDK preview lets Python tool calls be reviewed before they run, with approvals that stick for the whole session."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7": {
-  "zh_title": "Agents SDK v0.24.0-alpha.7",
+  "zh_title": "Agents SDK v0.24.0-alpha.7 发布",
   "zh_oneliner": "Agents SDK 预览版让经典工作流可以和原生执行并存，通过 agents.classic 引入保留的 v0 运行时，同时改了执行器的写入默认值。",
   "en_title": "Agents SDK v0.24.0-alpha.7",
   "en_oneliner": "This Agents SDK preview runs Classic workflows alongside native execution via the retained v0 runtime, and changes the executor's write defaults."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.6": {
-  "zh_title": "Agents SDK v0.24.0-alpha.6",
+  "zh_title": "Agents SDK v0.24.0-alpha.6 发布",
   "zh_oneliner": "Agents SDK 预览版带来原生运行时，用标准 CPython 3.10 到 3.14 的虚拟环境就能装，不用 Rust 工具链也不用从源码编译。",
   "en_title": "Agents SDK v0.24.0-alpha.6",
   "en_oneliner": "This Agents SDK preview ships a native runtime installable with plain CPython 3.10 to 3.14 in a virtual environment, with no Rust toolchain or source build needed."
@@ -6306,43 +6306,43 @@
   "en_oneliner": "A Pydantic AI bleeding-channel build that rebuilds the source distributions from main — not a formal release."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.70.0": {
-  "zh_title": "Pydantic AI v2.70.0",
+  "zh_title": "Pydantic AI v2.70.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.70.0，修复了一个高危安全问题：工具输出限制在去掉 ANSI 转义时用的模式可能耗时过长。",
   "en_title": "v2.70.0 (2026-11-17)",
   "en_oneliner": "Pydantic AI 2.70.0 fixes a high-severity security issue where stripping ANSI escapes in tool output limits could take quadratic time."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.69.0": {
-  "zh_title": "Pydantic AI v2.69.0",
+  "zh_title": "Pydantic AI v2.69.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.69.0，支持 Gemini 4 Hydrogen 模型，并把请求输入合并进延迟工具调用的处理。",
   "en_title": "v2.69.0 (2026-11-16)",
   "en_oneliner": "Pydantic AI 2.69.0 adds support for Gemini 4 Hydrogen and folds request input into deferred tool-call handling."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.68.0": {
-  "zh_title": "Pydantic AI v2.68.0",
+  "zh_title": "Pydantic AI v2.68.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.68.0，新增输出 token 超限的错误类型，并在用户与工具内容里正确处理像应用帧一样的文本。",
   "en_title": "v2.68.0 (2026-11-11)",
   "en_oneliner": "Pydantic AI 2.68.0 adds an OutputTokenLimitExceeded error and stops mangling text that resembles an application frame."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.67.0": {
-  "zh_title": "Pydantic AI v2.67.0",
+  "zh_title": "Pydantic AI v2.67.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.67.0，持久化执行下支持动态子智能体，并清理了产物扫描前的默认可忽略字符。",
   "en_title": "v2.67.0 (2026-11-10)",
   "en_oneliner": "Pydantic AI 2.67.0 supports dynamic sub-agents under durable execution and strips default-ignorable characters before artifact scanning."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.66.0": {
-  "zh_title": "Pydantic AI v2.66.0",
+  "zh_title": "Pydantic AI v2.66.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.66.0，修复了一个高危安全问题：网页抓取工具的本地回退在事件循环里重排了 JSON 响应。",
   "en_title": "v2.66.0 (2026-11-04)",
   "en_oneliner": "Pydantic AI 2.66.0 fixes a high-severity security issue where the web fetch tool's local fallback reshaped JSON before checking its content."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.10": {
-  "zh_title": "Pydantic AI v1.107.10",
+  "zh_title": "Pydantic AI v1.107.10 发布",
   "zh_oneliner": "Pydantic AI 的 1.x 分支发布 1.107.10，修复了同一个网页抓取工具的高危安全问题。",
   "en_title": "v1.107.10 (2026-11-04)",
   "en_oneliner": "Pydantic AI 1.107.10 backports the same high-severity web fetch security fix to the 1.x line."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.65.0": {
-  "zh_title": "Pydantic AI v2.65.0",
+  "zh_title": "Pydantic AI v2.65.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.65.0，给询问用户答案加了多模态备注，并保护会话快照不被智能体工具碰到。",
   "en_title": "v2.65.0 (2026-11-02)",
   "en_oneliner": "Pydantic AI 2.65.0 adds multimodal notes to AskUserAnswer and protects canonical session capture from agent tools."
@@ -6438,7 +6438,7 @@
   "en_oneliner": "Team customizations are now generally available for organization teams, letting members share the Copilot plugins the team relies on without repeating the same setup individually."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0": {
-  "zh_title": "OpenAI Agents SDK v0.24.0",
+  "zh_title": "OpenAI Agents SDK v0.24.0 发布",
   "zh_oneliner": "Agents SDK 发布 0.24.0 版，统一运行级函数错误格式并新增 MCP 发现标注，同时改进故障恢复、沙箱安全与链路追踪。",
   "en_title": "v0.24.0",
   "en_oneliner": "The Agents SDK ships version 0.24.0, unifying run-wide function error formatting and adding MCP discovery annotations, while improving recovery, sandbox safety, and tracing."
@@ -6564,7 +6564,7 @@
   "en_oneliner": "Devin Security's Threats feature now checks customer code for the newly disclosed NGINX2Root and Java4Shell flaws and helps patch them."
  },
  "https://code.claude.com/docs/en/changelog#2-1-329": {
-  "zh_title": "Claude Code 2.1.329",
+  "zh_title": "Claude Code 2.1.329 发布",
   "zh_oneliner": "2.1.329 版给钩子配置加了两处安全提醒：弹窗会说明钩子是在哪个文件夹声明的，非交互环境下也会提示受管设置中的钩子。",
   "en_title": "2.1.329",
   "en_oneliner": "Version 2.1.329 adds two safety prompts for hook configuration: the dialog now shows which folder a hook is declared in, and non-interactive hosts also flag hooks from managed settings."
@@ -6666,7 +6666,7 @@
   "en_oneliner": "Kiro IDE can now open a workspace in a cloud session, a local dev container, or on a remote host, so the development environment follows wherever the code and compute already are."
  },
  "https://code.claude.com/docs/en/changelog#2-1-330": {
-  "zh_title": "Claude Code 2.1.330",
+  "zh_title": "Claude Code 2.1.330 发布",
   "zh_oneliner": "Claude Code 2.1.330 带来企业管理员控制台登录、内置图表绘制模块 easel、自托管运行器与插件安装的多项改进。",
   "en_title": "2.1.330",
   "en_oneliner": "Claude Code 2.1.330 adds enterprise admin console sign-in, a built-in chart-drawing mod called easel, and several self-hosted runner and plugin install improvements."
@@ -6690,7 +6690,7 @@
   "en_oneliner": "The desktop app now prompts you to move to OpenCode 2.0, which downloads quietly in the background; installation is your call — restart now, upgrade when quitting, or put it off."
  },
  "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.0": {
-  "zh_title": "OpenCode process-daemon v0.6.0",
+  "zh_title": "OpenCode process-daemon v0.6.0 发布",
   "zh_oneliner": "终端组件 opencode-pty 升级到 0.6.0，采用第 9 版协议，已发布到 npm。",
   "en_title": "process-daemon v0.6.0",
   "en_oneliner": "The terminal component opencode-pty reaches 0.6.0 on protocol 9, now published to npm."
@@ -6702,13 +6702,13 @@
   "en_oneliner": "Subagents now return right away and keep working in the background, checking in once they go idle, so the main session stays free for other work meanwhile."
  },
  "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.5.2": {
-  "zh_title": "OpenCode process-daemon v0.5.2",
+  "zh_title": "OpenCode process-daemon v0.5.2 发布",
   "zh_oneliner": "终端组件 opencode-pty 升级到 0.5.2，采用第 8 版协议，已发布到 npm。",
   "en_title": "process-daemon v0.5.2",
   "en_oneliner": "The terminal component opencode-pty reaches 0.5.2 on protocol 8, now published to npm."
  },
  "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.5.1": {
-  "zh_title": "OpenCode process-daemon v0.5.1",
+  "zh_title": "OpenCode process-daemon v0.5.1 发布",
   "zh_oneliner": "一次常规维护发布，终端组件 opencode-pty 升到 0.5.1。",
   "en_title": "process-daemon v0.5.1",
   "en_oneliner": "A routine maintenance release taking the terminal component opencode-pty to 0.5.1."
@@ -6726,7 +6726,7 @@
   "en_oneliner": "Turn on connection pooling and projects with the same setup share one MCP server connection, cutting the process count and speeding up startup."
  },
  "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.5.0": {
-  "zh_title": "OpenCode process-daemon v0.5.0",
+  "zh_title": "OpenCode process-daemon v0.5.0 发布",
   "zh_oneliner": "终端组件 opencode-pty 升级到 0.5.0，采用第 8 版协议，已发布到 npm。",
   "en_title": "process-daemon v0.5.0",
   "en_oneliner": "The terminal component opencode-pty reaches 0.5.0 on protocol 8, now published to npm."
@@ -6738,7 +6738,7 @@
   "en_oneliner": "Qwen Code ships v0.28.3, hardening end-to-end verification for scheduled loop tasks and the state guards in PR checks, along with container and VM refinements."
  },
  "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.1": {
-  "zh_title": "Cline SDK v0.2.1",
+  "zh_title": "Cline SDK v0.2.1 发布",
   "zh_oneliner": "Cline SDK v0.2.1 让文件读取结果不再被截断到 8k 上限，改用 50k 的文件内容上限，完整内容直达模型。",
   "en_title": "SDK v0.2.1",
   "en_oneliner": "Cline SDK v0.2.1 stops trimming file-read results to the 8k cap and passes them through at the 50k file-content limit, so models see the full content."
@@ -6750,7 +6750,7 @@
   "en_oneliner": "Cline's desktop app ships maintenance release v0.0.50."
  },
  "https://github.com/cline/cline/releases/tag/cli-v3.0.75": {
-  "zh_title": "Cline CLI v3.0.75",
+  "zh_title": "Cline CLI v3.0.75 发布",
   "zh_oneliner": "Cline CLI v3.0.75 让一次性运行默认进入 yolo 模式，无人值守时不再等待工具审批，关闭自动审批时仍保留 act 模式。",
   "en_title": "CLI v3.0.75",
   "en_oneliner": "Cline CLI v3.0.75 defaults one-shot runs to yolo mode so unattended runs skip tool approval, while act mode stays on when auto-approve is off."
@@ -6780,7 +6780,7 @@
   "en_oneliner": "Alibaba launched Qwen4-Max, its new flagship with 2.4 trillion parameters and 71 billion active per token, a one-million-token context, and text, image and video input, now live on QwenCloud."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.28.4": {
-  "zh_title": "Qwen Code Desktop v0.28.4",
+  "zh_title": "Qwen Code Desktop v0.28.4 发布",
   "zh_oneliner": "Qwen Code 桌面版迎来 v0.28.4，补强了定时循环的端到端测试与 PR 核查的状态校验。",
   "en_title": "Qwen Code Desktop v0.28.4",
   "en_oneliner": "Qwen Code Desktop ships v0.28.4, strengthening end-to-end tests for scheduled loops and state checks in PR verification."
@@ -6834,7 +6834,7 @@
   "en_oneliner": "Gemini CLI ships v0.68.0-preview.0, the early cut with the extension validation command and Gemini 3 model recognition."
  },
  "https://github.com/anomalyco/opencode/releases/tag/v2.4.0": {
-  "zh_title": "OpenCode v2.4.0",
+  "zh_title": "OpenCode v2.4.0 发布",
   "zh_oneliner": "OpenCode 发布 v2.4.0，发布说明未列出具体改动，属于常规版本推进。",
   "en_title": "v2.4.0",
   "en_oneliner": "OpenCode ships v2.4.0; the release notes list no specific changes, so this is a routine version bump."
@@ -6846,7 +6846,7 @@
   "en_oneliner": "Hugging Face shares a practical method for building and maintaining an evaluation system for agents, helping developers measure real agent performance more reliably."
  },
  "https://github.com/anomalyco/opencode/releases/tag/v2.4.1": {
-  "zh_title": "OpenCode v2.4.1",
+  "zh_title": "OpenCode v2.4.1 发布",
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.1，本次未附详细更新说明。",
   "en_title": "v2.4.1",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.4.1, with no detailed release notes attached this time."
@@ -6876,7 +6876,7 @@
   "en_oneliner": "OpenAI Agents SDK ships v1.0.0-alpha.2, a preview release that keeps refining the agent-building toolkit ahead of the 1.0 launch."
  },
  "https://code.claude.com/docs/en/changelog#2-1-331": {
-  "zh_title": "Claude Code 2.1.331",
+  "zh_title": "Claude Code 2.1.331 发布",
   "zh_oneliner": "Claude Code 2.1.331 把 Code Mode 扩展到四大云平台的终端会话（Bedrock、谷歌云、Foundry 与 AWS 上的 Claude），同时应用网关新增了 OIDC 用户组配置。",
   "en_title": "2.1.331",
   "en_oneliner": "Claude Code 2.1.331 extends Code Mode to terminal sessions across four cloud platforms — Bedrock, Google Cloud, Foundry, and Claude on AWS — while the apps gateway gains a new OIDC group setting."
@@ -6996,7 +6996,7 @@
   "en_oneliner": "Gemini CLI ships v0.71.0 with its latest round of updates and improvements."
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0": {
-  "zh_title": "OpenAI Agents SDK v0.26.0",
+  "zh_title": "OpenAI Agents SDK v0.26.0 发布",
   "zh_oneliner": "Agents SDK 发布 0.26.0，把 GPT-Live 演示升级到 1.1，并修了外部服务商示例的版本兼容与 Docker 资源限制问题。",
   "en_title": "v0.26.0",
   "en_oneliner": "Agents SDK 0.26.0 brings the GPT-Live demo up to version 1.1 and fixes version compatibility in the external provider example plus a Docker resource limit."
@@ -7320,13 +7320,13 @@
   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.36, bundling CLI 0.28.6 so developers can call on Qwen Code's capabilities directly from their projects."
  },
  "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.2": {
-  "zh_title": "SDK v0.2.2",
+  "zh_title": "SDK v0.2.2 发布",
   "zh_oneliner": "Cline SDK v0.2.2 发布，清理内部遥测代码，精简相关导出与依赖。",
   "en_title": "SDK v0.2.2",
   "en_oneliner": "Cline SDK v0.2.2 cleans up internal telemetry, trimming related exports and dependencies."
  },
  "https://github.com/cline/cline/releases/tag/cli-v3.0.76": {
-  "zh_title": "Cline CLI v3.0.76",
+  "zh_title": "Cline CLI v3.0.76 发布",
   "zh_oneliner": "Cline CLI v3.0.76 在 npm 包根目录统一附带一份覆盖全部平台二进制文件的第三方声明，内置模型目录同步刷新，OpenAI 选择器不再显示上游已下架的模型。",
   "en_title": "CLI v3.0.76",
   "en_oneliner": "Cline CLI v3.0.76 bundles a single third-party notice at the npm package root covering every platform binary, refreshes the built-in model catalog, and drops upstream-removed models from the OpenAI picker."
@@ -7380,7 +7380,7 @@
   "en_oneliner": "Hugging Face moved LTX-2.5 onto AWS Trainium3 with tensor and sequence parallelism, generating a 10-second 2048x1024 clip with sound in about 22 seconds on half the machine, matching the paid API, and built a shot-chaining workflow for drafting short films along the way."
  },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0": {
-  "zh_title": "Pydantic AI v2.77.0",
+  "zh_title": "Pydantic AI v2.77.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.77.0，对话存储新增 SQLite、Postgres 与 MongoDB 后端并改名会话存储，技能库缺失时默认跳过并给出建议，跨厂商思考摘要更易读。",
   "en_title": "v2.77.0 (2026-11-27)",
   "en_oneliner": "Pydantic AI 2.77.0 adds SQLite, Postgres and MongoDB backends for conversation storage, renames the session store, skips missing skill libraries by default with advice, and makes cross-provider thinking summaries easier to read."
