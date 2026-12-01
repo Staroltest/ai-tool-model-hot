@@ -7558,5 +7558,23 @@
   "zh_oneliner": "IBM Research 分享 VAKRA 项目的经验，讲配置化思路如何帮助 CUGA 智能体的工程落地。",
   "en_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
   "en_oneliner": "IBM Research shares lessons from the VAKRA project on how a configuration-driven approach helps engineer the CUGA agent."
+ },
+ "https://openai.com/index/openai-aws-reinvent-2026": {
+  "zh_title": "OpenAI 与 AWS 在 re:Invent 上扩大合作",
+  "zh_oneliner": "两家公司扩大合作，帮企业加固网络安全防线、把 AI 真正用到生产环境中。",
+  "en_title": "OpenAI and AWS expand partnership at re:Invent",
+  "en_oneliner": "The two companies are widening their alliance so enterprises can bolster security and put AI to work in production."
+ },
+ "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+  "zh_title": "CellGemma：预测细胞反应，助力加速癌症研究",
+  "zh_oneliner": "DeepMind 推出 CellGemma 模型，可预测细胞对不同扰动的反应，为癌症研究提供新的计算工具。",
+  "en_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "en_oneliner": "DeepMind's new CellGemma model predicts how cells respond to perturbations, offering a computational aid for cancer research."
+ },
+ "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+  "zh_title": "Google Antigravity：精准的科学数据整理与引文核查",
+  "zh_oneliner": "Antigravity 新增科学文献定制功能，可把论文整理成数据集并生成经过核查的文稿。",
+  "en_title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "en_oneliner": "Antigravity gains scientific-literature tooling that converts papers into structured datasets and checked manuscripts."
  }
 }
