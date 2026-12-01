@@ -7636,5 +7636,17 @@
   "zh_oneliner": "上传代码覆盖率的 Action 现在会校验报告是否为 Cobertura XML 格式，不合规时上传步骤直接失败并在 Actions 日志中说明原因。",
   "en_title": "Code coverage uploads now flag invalid report formats",
   "en_oneliner": "The upload-code-coverage action now checks that a coverage report is in Cobertura XML format, failing the upload step and explaining the reason in the Actions log when it is not supported."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0": {
+  "zh_title": "Qwen Code v0.29.2-preview.0 发布",
+  "zh_oneliner": "本次预览版把旧版对话记录的加载改走代理与缓存，并把会话技能开放为公开 API。",
+  "en_title": "Release v0.29.2-preview.0",
+  "en_oneliner": "This preview reroutes legacy transcript loading through a proxy-backed cache and makes Session Skills part of the public API."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2": {
+  "zh_title": "OpenAI Agents SDK v0.26.2 发布",
+  "zh_oneliner": "该版本修复了一处安全隐患：工具审批默认设置变更后，先前被拒的工具调用可能被重新执行。",
+  "en_title": "v0.26.2",
+  "en_oneliner": "This release closes a safety gap: a tool call rejected earlier could be executed again once the approval default was changed."
  }
 }
