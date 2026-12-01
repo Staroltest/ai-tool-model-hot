@@ -7540,5 +7540,11 @@
   "zh_oneliner": "Claude 的项目功能正式面向 Team 与 Enterprise 用户开放 Beta，团队可以在项目里集中管理知识与上下文。",
   "en_title": "Claude projects are now in beta on Team and Enterprise plans",
   "en_oneliner": "Claude Projects is now in beta for Team and Enterprise users, letting teams keep shared knowledge and context in one place."
+ },
+ "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive": {
+  "zh_title": "Voxtral Transcribe 3 技术解析",
+  "zh_oneliner": "Mistral 详解新一代语音转写模型 Voxtral Transcribe 3，支持 50 多种语言的实时转写与说话人区分，速度与准确率均有提升。",
+  "en_title": "Voxtral Transcribe 3: Under the hood.",
+  "en_oneliner": "Mistral explains how Voxtral Transcribe 3 handles realtime transcription and speaker diarization in over 50 languages, with faster and more accurate results."
  }
 }
