@@ -7648,5 +7648,17 @@
   "zh_oneliner": "该版本修复了一处安全隐患：工具审批默认设置变更后，先前被拒的工具调用可能被重新执行。",
   "en_title": "v0.26.2",
   "en_oneliner": "This release closes a safety gap: a tool call rejected earlier could be executed again once the approval default was changed."
+ },
+ "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available": {
+  "zh_title": "GitHub 命令面板重构后正式上线",
+  "zh_oneliner": "历经五年预览，GitHub 重新打造的命令面板正式全面开放，键盘优先的导航与搜索让常用操作更快上手。",
+  "en_title": "The GitHub command palette, rebuilt",
+  "en_oneliner": "After five years in preview, GitHub's rebuilt command palette is now generally available, bringing keyboard-first navigation and search to everyday workflows."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1": {
+  "zh_title": "Gemini CLI v0.72.0-preview.1 发布",
+  "zh_oneliner": "这是一次补丁版本，把一处修复合入 v0.72.0-preview.0 分支后重新打包发布。",
+  "en_title": "Release v0.72.0-preview.1",
+  "en_oneliner": "A patch release that cherry-picks a fix onto the v0.72.0-preview.0 branch and ships it as v0.72.0-preview.1."
  }
 }
