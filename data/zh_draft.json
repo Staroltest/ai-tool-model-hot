@@ -7576,5 +7576,65 @@
   "zh_oneliner": "Antigravity 新增科学文献定制功能，可把论文整理成数据集并生成经过核查的文稿。",
   "en_title": "Accurate scientific data curation and citation verification with Google Antigravity",
   "en_oneliner": "Antigravity gains scientific-literature tooling that converts papers into structured datasets and checked manuscripts."
+ },
+ "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps": {
+  "zh_title": "GitHub 将停用 OAuth 与 GitHub Apps 重定向 URI 中的片段",
+  "zh_oneliner": "从 2027 年 2 月 1 日起，回调地址带 URL 片段的 OAuth 授权请求将被拒绝，相关应用需提前去掉片段以免授权中断。",
+  "en_title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+  "en_oneliner": "Starting February 1, 2027, OAuth authorization requests whose callback URLs contain a fragment will be rejected, so affected apps should remove fragments ahead of time to avoid broken sign-ins."
+ },
+ "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
+  "zh_title": "Claude Opus 4.8（fast）于 2026 年 11 月 30 日在 GitHub Copilot 中停用",
+  "zh_oneliner": "该模型已从 Copilot 聊天、内联编辑、Ask 与 Agent 模式及代码补全等全部体验中下线，仍在使用的用户需切换到其他模型。",
+  "en_title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+  "en_oneliner": "The model is gone from all Copilot surfaces — chat, inline editing, ask mode, agent mode, and completions — so users still relying on it must move to a different model."
+ },
+ "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains": {
+  "zh_title": "GitHub Copilot for JetBrains 新增自动化与更多模型选项",
+  "zh_oneliner": "本次更新为 JetBrains 版 Copilot 带来自动化能力、更多模型选择和更完善的变更评审，同时让设置导航更顺手、聊天会话更稳定。",
+  "en_title": "Automation and more in GitHub Copilot for JetBrains",
+  "en_oneliner": "JetBrains users get automation, a wider set of models, and deeper change review in this Copilot release, alongside smoother settings navigation and steadier chat sessions."
+ },
+ "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes": {
+  "zh_title": "GitHub Code Quality 启用与停用设置修复",
+  "zh_oneliner": "修复了组织级代码质量设置在各仓库间未能一致生效的问题，避免功能在后台继续运行并产生费用。",
+  "en_title": "GitHub Code Quality enablement and disablement fixes",
+  "en_oneliner": "This fix resolves cases where organization-level Code Quality settings did not apply consistently across repositories, which could leave the feature running in the background and generating charges."
+ },
+ "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages": {
+  "zh_title": "npm 分阶段发布支持批量审批上架",
+  "zh_oneliner": "包维护者可把多个分阶段版本打包成一批，在一次双因素认证下集中发布，简化多包协同上架流程。",
+  "en_title": "npm batch approval releases for staged packages",
+  "en_oneliner": "Package maintainers can now bundle several staged versions into one batch and release them together under a single two-factor authentication step, simplifying coordinated multi-package releases."
+ },
+ "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
+  "zh_title": "Copilot 代码评审计费将默认归属组织",
+  "zh_oneliner": "自 2026 年 12 月 30 日起，未明确计费方式的 Copilot 代码评审将默认记在组织账上，需要保持原有计费方式的用户应提前选择。",
+  "en_title": "Copilot code review billing will default to the organization",
+  "en_oneliner": "From December 30, 2026, Copilot code reviews for members with a license will be billed to the organization by default unless a billing choice has been set, so users who want to keep the current arrangement should select one in advance."
+ },
+ "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com": {
+  "zh_title": "GitHub.com 通知将变得更可预测",
+  "zh_oneliner": "GitHub 将从 2026 年 12 月 1 日起用一周时间迁移通知系统，让订阅行为更可预测并修正一些异常表现。",
+  "en_title": "More predictable notifications on GitHub.com",
+  "en_oneliner": "GitHub is migrating its notification system over the course of a week starting December 1, 2026, to make subscriptions more predictable, fix unexpected behavior, and support growing scale."
+ },
+ "https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview": {
+  "zh_title": "Issue 状态与仓库看板进入公开预览",
+  "zh_oneliner": "仅用开启或关闭已不足以描述 Issue 的进展，新状态能让团队与 Agent 共享同一份上下文，看清哪些事项正在进行、接下来该做什么。",
+  "en_title": "Issue statuses and repository boards are in public preview",
+  "en_oneliner": "Beyond open and closed, the new statuses show teams and agents exactly where each issue stands, so everyone can see what is underway and what comes next."
+ },
+ "https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack": {
+  "zh_title": "Secret scanning 减少 Slack 密钥误报",
+  "zh_oneliner": "密钥扫描现已降低对 Slack 密钥的误报率，让安全告警更值得跟进。",
+  "en_title": "Secret scanning reduces false positives for Slack",
+  "en_oneliner": "Secret scanning now cuts down on false-positive detections for Slack secrets, making security alerts more worth following up."
+ },
+ "https://blog.github.com/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats": {
+  "zh_title": "代码覆盖率上传现会标记无效报告格式",
+  "zh_oneliner": "上传代码覆盖率的 Action 现在会校验报告是否为 Cobertura XML 格式，不合规时上传步骤直接失败并在 Actions 日志中说明原因。",
+  "en_title": "Code coverage uploads now flag invalid report formats",
+  "en_oneliner": "The upload-code-coverage action now checks that a coverage report is in Cobertura XML format, failing the upload step and explaining the reason in the Actions log when it is not supported."
  }
 }
