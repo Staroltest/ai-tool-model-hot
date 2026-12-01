@@ -7534,5 +7534,11 @@
   "zh_oneliner": "Kiro 的记忆不再局限于单个 IDE 或 CLI，偏好、约定与调试经验会跟着你走进 Crew，让团队共享的智能体同样了解你的工作方式。",
   "en_title": "Your memories now carry across Kiro and into Kiro Crew",
   "en_oneliner": "Memories now travel with you from Kiro into Kiro Crew, so the shared agent knows your preferences, conventions, and lessons learned instead of meeting you fresh each time."
+ },
+ "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
+  "zh_title": "Claude 项目功能现已在 Team 与 Enterprise 套餐进入 Beta 阶段",
+  "zh_oneliner": "Claude 的项目功能正式面向 Team 与 Enterprise 用户开放 Beta，团队可以在项目里集中管理知识与上下文。",
+  "en_title": "Claude projects are now in beta on Team and Enterprise plans",
+  "en_oneliner": "Claude Projects is now in beta for Team and Enterprise users, letting teams keep shared knowledge and context in one place."
  }
 }
