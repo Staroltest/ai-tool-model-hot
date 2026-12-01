@@ -7660,5 +7660,11 @@
   "zh_oneliner": "这是一次补丁版本，把一处修复合入 v0.72.0-preview.0 分支后重新打包发布。",
   "en_title": "Release v0.72.0-preview.1",
   "en_oneliner": "A patch release that cherry-picks a fix onto the v0.72.0-preview.0 branch and ships it as v0.72.0-preview.1."
+ },
+ "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience": {
+  "zh_title": "GitHub 即将推出平台用量上限，保障客户体验",
+  "zh_oneliner": "GitHub 宣布自 2027 年 1 月 5 日起，对企业与组织的关键功能设置平台用量上限，以保障平台的稳定、可用与性能表现。",
+  "en_title": "Upcoming GitHub platform limits protect the customer experience",
+  "en_oneliner": "From January 5, 2027, GitHub plans caps on core enterprise and organization features to safeguard stability, availability, and performance."
  }
 }
