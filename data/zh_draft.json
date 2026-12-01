@@ -7510,5 +7510,11 @@
   "zh_oneliner": "Claude Code 2.1.333 新增代码评审的 REVIEW.md 支持，可单独停止工作流中的一个智能体，并为网关超支限额返回明确错误码。",
   "en_title": "2.1.333",
   "en_oneliner": "Claude Code 2.1.333 adds REVIEW.md support for code reviews, lets you stop a single agent in a workflow, and returns a clear error code when a gateway spending limit is reached."
+ },
+ "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+  "zh_title": "美国公共部门网络安全人员现可在 AWS GovCloud 中使用 Claude Mythos 发现并修复隐藏漏洞",
+  "zh_oneliner": "经验证的美国公共部门网络防御人员，现在可以在 AWS GovCloud 环境中使用 Claude Mythos，主动发现并修复隐藏的安全漏洞。",
+  "en_title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+  "en_oneliner": "Verified U.S. public sector cyber defenders can now use Claude Mythos in AWS GovCloud to proactively find and fix hidden security vulnerabilities."
  }
 }
