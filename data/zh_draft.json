@@ -7516,5 +7516,23 @@
   "zh_oneliner": "经验证的美国公共部门网络防御人员，现在可以在 AWS GovCloud 环境中使用 Claude Mythos，主动发现并修复隐藏的安全漏洞。",
   "en_title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
   "en_oneliner": "Verified U.S. public sector cyber defenders can now use Claude Mythos in AWS GovCloud to proactively find and fix hidden security vulnerabilities."
+ },
+ "https://kiro.dev/blog/crew-for-teams": {
+  "zh_title": "共享 Kiro Crew：整个团队共用一个 AI 智能体工作区",
+  "zh_oneliner": "团队成员现在可以共享同一个 Crew，记忆、技能与日程全部打通，一位开发者的纠正会沉淀为整个团队都能用的技能，新人不再从零开始。",
+  "en_title": "Shared Kiro Crew: one AI agent workspace for your whole team",
+  "en_oneliner": "One shared Crew now carries memory, skills, and schedules across the whole team, turning a single developer's fix into know-how everyone benefits from instead of starting over each time."
+ },
+ "https://kiro.dev/blog/enterprise-management": {
+  "zh_title": "Kiro 企业管理上线策略即代码治理与 OpenTelemetry 支持",
+  "zh_oneliner": "企业可以在信任逐步建立的过程中放开智能体的自主权，同时用策略即代码与可观测性把质量、成本与安全管住。",
+  "en_title": "Kiro enterprise management offers policy-as-code governance and OpenTelemetry",
+  "en_oneliner": "Enterprises can widen agent autonomy as trust builds, while policy-as-code governance and observability keep quality, cost, and security under control."
+ },
+ "https://kiro.dev/blog/memory": {
+  "zh_title": "记忆现在可以在 Kiro 与 Kiro Crew 之间流通",
+  "zh_oneliner": "Kiro 的记忆不再局限于单个 IDE 或 CLI，偏好、约定与调试经验会跟着你走进 Crew，让团队共享的智能体同样了解你的工作方式。",
+  "en_title": "Your memories now carry across Kiro and into Kiro Crew",
+  "en_oneliner": "Memories now travel with you from Kiro into Kiro Crew, so the shared agent knows your preferences, conventions, and lessons learned instead of meeting you fresh each time."
  }
 }
