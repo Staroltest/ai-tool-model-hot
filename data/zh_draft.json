@@ -7666,5 +7666,17 @@
   "zh_oneliner": "GitHub 宣布自 2027 年 1 月 5 日起，对企业与组织的关键功能设置平台用量上限，以保障平台的稳定、可用与性能表现。",
   "en_title": "Upcoming GitHub platform limits protect the customer experience",
   "en_oneliner": "From January 5, 2027, GitHub plans caps on core enterprise and organization features to safeguard stability, availability, and performance."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-334": {
+  "zh_title": "Claude Code 2.1.334",
+  "zh_oneliner": "模型列表超过 25 个时，/model 命令新增搜索框，可按名称与模型 ID 匹配筛选。",
+  "en_title": "2.1.334",
+  "en_oneliner": "When the model list exceeds 25 entries, the /model command gains a search box that filters by name and model ID."
+ },
+ "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview": {
+  "zh_title": "Copilot 组织模型定向规则预览即将关闭",
+  "zh_oneliner": "面向 Copilot Business 与 Enterprise 的组织模型定向规则预览即将结束，支持将于 1 月 12 日停止。",
+  "en_title": "Targeted organization model rules are closing down",
+  "en_oneliner": "Copilot Business and Enterprise will lose the targeted model-rules preview; support stops on January 12."
  }
 }
