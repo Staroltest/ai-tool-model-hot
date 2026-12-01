@@ -7546,5 +7546,17 @@
   "zh_oneliner": "Mistral 详解新一代语音转写模型 Voxtral Transcribe 3，支持 50 多种语言的实时转写与说话人区分，速度与准确率均有提升。",
   "en_title": "Voxtral Transcribe 3: Under the hood.",
   "en_oneliner": "Mistral explains how Voxtral Transcribe 3 handles realtime transcription and speaker diarization in over 50 languages, with faster and more accurate results."
+ },
+ "https://huggingface.co/blog/allenai/dr-tulu2": {
+  "zh_title": "推出 DR Tulu 2：面向多样化模拟环境训练的开源深度研究智能体",
+  "zh_oneliner": "Allen Institute 推出开源深度研究智能体 DR Tulu 2，在多种模拟环境中训练，面向复杂调研任务。",
+  "en_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "en_oneliner": "Allen Institute introduces DR Tulu 2, an open deep research agent trained across diverse simulated environments for complex research tasks."
+ },
+ "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+  "zh_title": "以配置驾驭智能体工程：VAKRA 给 CUGA 的经验",
+  "zh_oneliner": "IBM Research 分享 VAKRA 项目的经验，讲配置化思路如何帮助 CUGA 智能体的工程落地。",
+  "en_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "en_oneliner": "IBM Research shares lessons from the VAKRA project on how a configuration-driven approach helps engineer the CUGA agent."
  }
 }
