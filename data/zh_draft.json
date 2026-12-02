@@ -7708,5 +7708,17 @@
   "zh_oneliner": "Gemini CLI 推出 v0.72.0 正式版，修复嵌套 .gitignore 规则在目录通配符下的处理，并改进 Windows 用户主目录的展开逻辑，适合命令行智能体用户升级跟进。",
   "en_title": "Release v0.72.0",
   "en_oneliner": "Gemini CLI releases v0.72.0, a stable version fixing nested .gitignore negations under directory wildcard patterns and improving Windows home directory expansion, for command-line agent users to upgrade to."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.43 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.43，内置与之配套的 CLI 0.29.2 稳定版。",
+  "en_title": "SDK TypeScript Release v0.1.43",
+  "en_oneliner": "Qwen Code's TypeScript SDK v0.1.43 ships bundled with the matching stable CLI 0.29.2."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3": {
+  "zh_title": "OpenAI Agents SDK v1.0.0-alpha.3 发布",
+  "zh_oneliner": "OpenAI Agents SDK 推出 v1.0.0-alpha.3 预览版，把 Codex 命令行的智能体循环搬进 Python 进程内运行。",
+  "en_title": "OpenAI Agents SDK v1.0.0-alpha.3",
+  "en_oneliner": "The Python Agents SDK's v1.0.0-alpha.3 preview brings the Codex CLI agent loop into your Python process."
  }
 }
