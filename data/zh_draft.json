@@ -7804,5 +7804,11 @@
   "zh_oneliner": "GitHub 的 AI 用量接口现在可以按模型分别返回 token 消耗量，团队能清楚看到每个模型各用了多少 AI 额度。",
   "en_title": "Per-model token breakdown in the AI usage REST API",
   "en_oneliner": "GitHub's AI usage API can now return token consumption broken down by model, so teams can see exactly how much AI credit each model used."
+ },
+ "https://openai.com/index/the-demand-for-frontier-intelligence": {
+  "zh_title": "前沿智能的需求",
+  "zh_oneliner": "OpenAI 的经济研究团队拆解了企业使用前沿推理模型的情况：用量在涨，不同岗位与能力维度的分布各不相同。",
+  "en_title": "The demand for frontier intelligence",
+  "en_oneliner": "OpenAI's economic research team breaks down how businesses are using frontier reasoning models: usage is rising, and the mix differs across roles and capabilities."
  }
 }
