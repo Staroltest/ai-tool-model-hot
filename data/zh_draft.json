@@ -7684,5 +7684,17 @@
   "zh_oneliner": "亚马逊新推出的开源权重编程模型 Ergo，现已作为实验性模型向 Kiro 付费用户开放，可用于软件工程与智能体工作流。",
   "en_title": "Amazon Ergo is rolling out in Kiro",
   "en_oneliner": "Amazon's new open-weights coding model Ergo has reached Kiro, where paying subscribers can now try it out for software engineering and agentic work."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2": {
+  "zh_title": "Qwen Code 发布 v0.29.2",
+  "zh_oneliner": "新增只读接口，可查询会话中可调用的技能列表与说明；网页端设置也支持按模型分别配置。",
+  "en_title": "Release v0.29.2",
+  "en_oneliner": "Adds a read-only endpoint to list invocable session skills with descriptions, and lets the web shell configure settings per model."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.173.0": {
+  "zh_title": "Codex 发布 rust-v0.173.0",
+  "zh_oneliner": "Codex 的 Rust 实现迎来 0.173.0 版本更新。",
+  "en_title": "rust-v0.173.0",
+  "en_oneliner": "Codex's Rust implementation ships version 0.173.0."
  }
 }
