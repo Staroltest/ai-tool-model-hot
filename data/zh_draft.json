@@ -7828,5 +7828,11 @@
   "zh_oneliner": "Amp 开放了 Threads HTTP API，外部系统可以直接创建 Amp 线程、读取智能体回复并追加消息，把告警排查这类任务交给 Amp 处理。",
   "en_title": "Threads HTTP API",
   "en_oneliner": "Amp has opened a Threads HTTP API, letting external systems create Amp threads, read agent replies, and send follow-up messages, so tasks like alert triage can be handed to Amp."
+ },
+ "https://huggingface.co/blog/voice-code-bench": {
+  "zh_title": "Voice Code Bench 加入 Open ASR Leaderboard",
+  "zh_oneliner": "Besimple 推出的语音编码基准 Voice Code Bench 正式并入 Hugging Face Open ASR 排行榜，用 300 段真实职场录音考查语音识别对邮箱、命令、路径等关键信息的还原准确度，Whisper large-v3 以 87.31% 的关键实体匹配率暂时领先。",
+  "en_title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "en_oneliner": "Besimple's voice coding benchmark Voice Code Bench has joined the Hugging Face Open ASR Leaderboard, using 300 real workplace recordings to test how accurately speech recognition preserves critical details like emails, commands, and file paths, with Whisper large-v3 leading at 87.31% Critical Token Entity Match."
  }
 }
