@@ -7696,5 +7696,17 @@
   "zh_oneliner": "Codex 的 Rust 实现迎来 0.173.0 版本更新。",
   "en_title": "rust-v0.173.0",
   "en_oneliner": "Codex's Rust implementation ships version 0.173.0."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2": {
+  "zh_title": "Gemini CLI 发布 v0.73.0-preview.2 预览版",
+  "zh_oneliner": "Gemini CLI 推出 v0.73.0-preview.2 预览版，带来新版变更日志并修复 IDE 命令调用路径的引用问题，适合跟进命令行智能体更新的开发者留意。",
+  "en_title": "Release v0.73.0-preview.2",
+  "en_oneliner": "Gemini CLI ships v0.73.0-preview.2, a preview release with an updated changelog and a fix for quoting IDE CLI command paths, for developers tracking the command-line agent's updates."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0": {
+  "zh_title": "Gemini CLI 发布 v0.72.0 正式版",
+  "zh_oneliner": "Gemini CLI 推出 v0.72.0 正式版，修复嵌套 .gitignore 规则在目录通配符下的处理，并改进 Windows 用户主目录的展开逻辑，适合命令行智能体用户升级跟进。",
+  "en_title": "Release v0.72.0",
+  "en_oneliner": "Gemini CLI releases v0.72.0, a stable version fixing nested .gitignore negations under directory wildcard patterns and improving Windows home directory expansion, for command-line agent users to upgrade to."
  }
 }
