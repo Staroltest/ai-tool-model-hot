@@ -7738,5 +7738,17 @@
   "zh_oneliner": "Mistral 在 API、Studio 与 Vibe 中推出生成内容标记与检测：水印加 C2PA 元数据签名，并配有检测 API 与验证页面。",
   "en_title": "Content authenticity and detection tools for generative AI transparency",
   "en_oneliner": "Mistral adds output marking and detection across its API, Studio and Vibe, combining watermarking with signed C2PA metadata plus a detection API and verification page."
+ },
+ "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+  "zh_title": "ChatGPT 的 Dots 助手向更多用户开放",
+  "zh_oneliner": "OpenAI 把能主动打理日常事务的 Dots 助手推向全球 ChatGPT Plus 用户，可跨应用协同，在工作和生活场景里帮忙。",
+  "en_title": "Bringing dots to more people in ChatGPT",
+  "en_oneliner": "OpenAI is bringing Dots, its proactive assistant that handles everyday tasks across apps, to ChatGPT Plus users worldwide, for help at home and at work."
+ },
+ "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+  "zh_title": "EVA-Bench 推出多语言版：英文分数看不出的问题",
+  "zh_oneliner": "ServiceNow 把企业语音助手评测 EVA-Bench 扩展到 9 种语言，实测 6 套语音助手系统在非英语场景下全面下滑，英文排名到了日语、韩语里不再作数。",
+  "en_title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "en_oneliner": "ServiceNow extends its enterprise voice-agent benchmark EVA-Bench to nine languages, and the six systems tested all score lower outside English, with English rankings falling apart in Japanese and Korean."
  }
 }
