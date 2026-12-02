@@ -7762,5 +7762,11 @@
   "zh_oneliner": "Pydantic AI 发布 v2.78.0，能力函数现可为 for_run 提供工作区，让其读取 ctx.workspace。",
   "en_title": "v2.78.0 (2026-12-02)",
   "en_oneliner": "Pydantic AI ships v2.78.0, letting capability functions hand a workspace to for_run so it can access ctx.workspace."
+ },
+ "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column": {
+  "zh_title": "Copilot 用量报告新增用户 ID 列",
+  "zh_oneliner": "用量报告在用户名旁新增 user_id 列，每条用量都能对应到具体账号，包括机器人账号。",
+  "en_title": "Usage reports now include a user ID column",
+  "en_oneliner": "Copilot usage reports now add a user_id column next to the username, so each usage entry can be traced to the account behind it, bot accounts included."
  }
 }
