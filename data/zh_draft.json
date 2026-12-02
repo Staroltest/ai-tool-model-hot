@@ -7810,5 +7810,17 @@
   "zh_oneliner": "OpenAI 的经济研究团队拆解了企业使用前沿推理模型的情况：用量在涨，不同岗位与能力维度的分布各不相同。",
   "en_title": "The demand for frontier intelligence",
   "en_oneliner": "OpenAI's economic research team breaks down how businesses are using frontier reasoning models: usage is rising, and the mix differs across roles and capabilities."
+ },
+ "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench": {
+  "zh_title": "用 WikiBench 评估 OpenWiki",
+  "zh_oneliner": "LangChain 推出 WikiBench，用于检验自动生成的维基能否帮助编程智能体；测试显示维基加源码的组合得分高于单用源码，成本反而更低。",
+  "en_title": "Evaluating OpenWiki with WikiBench",
+  "en_oneliner": "LangChain built WikiBench to test whether auto-generated wikis can help coding agents; results show a wiki paired with source code scores higher than source alone, while costing less."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1": {
+  "zh_title": "OpenCode VS Code 扩展 v1.0.1：修复终端界面文本框快捷键热重载",
+  "zh_oneliner": "OpenCode 发布 VS Code 扩展 v1.0.1，修复终端界面中文本框快捷键无法实时重载的问题。",
+  "en_title": "vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
+  "en_oneliner": "OpenCode shipped VS Code extension v1.0.1, fixing an issue where textarea keybindings in the terminal UI did not reload live."
  }
 }
