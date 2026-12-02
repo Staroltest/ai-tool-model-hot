@@ -7678,5 +7678,11 @@
   "zh_oneliner": "面向 Copilot Business 与 Enterprise 的组织模型定向规则预览即将结束，支持将于 1 月 12 日停止。",
   "en_title": "Targeted organization model rules are closing down",
   "en_oneliner": "Copilot Business and Enterprise will lose the targeted model-rules preview; support stops on January 12."
+ },
+ "https://kiro.dev/blog/ergo": {
+  "zh_title": "Amazon Ergo 已在 Kiro 开放体验",
+  "zh_oneliner": "亚马逊新推出的开源权重编程模型 Ergo，现已作为实验性模型向 Kiro 付费用户开放，可用于软件工程与智能体工作流。",
+  "en_title": "Amazon Ergo is rolling out in Kiro",
+  "en_oneliner": "Amazon's new open-weights coding model Ergo has reached Kiro, where paying subscribers can now try it out for software engineering and agentic work."
  }
 }
