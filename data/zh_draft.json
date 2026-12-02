@@ -7798,5 +7798,11 @@
   "zh_oneliner": "LangChain 用自家文档智能体的生产轨迹微调了 GLM 5.3 Flash，基准成绩接近 GPT-6.1 Sol，成本低 83%，现已投入生产使用。",
   "en_title": "Fine-tuning an open model on our docs agent's traces",
   "en_oneliner": "LangChain trained GLM 5.3 Flash on real traces from its docs agent in production, reaching nearly the same benchmark score as GPT-6.1 Sol for 83% less cost, and the model is now serving live traffic."
+ },
+ "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": {
+  "zh_title": "GitHub AI 用量 REST API 新增按模型拆分 token 统计",
+  "zh_oneliner": "GitHub 的 AI 用量接口现在可以按模型分别返回 token 消耗量，团队能清楚看到每个模型各用了多少 AI 额度。",
+  "en_title": "Per-model token breakdown in the AI usage REST API",
+  "en_oneliner": "GitHub's AI usage API can now return token consumption broken down by model, so teams can see exactly how much AI credit each model used."
  }
 }
