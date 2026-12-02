@@ -7720,5 +7720,23 @@
   "zh_oneliner": "OpenAI Agents SDK 推出 v1.0.0-alpha.3 预览版，把 Codex 命令行的智能体循环搬进 Python 进程内运行。",
   "en_title": "OpenAI Agents SDK v1.0.0-alpha.3",
   "en_oneliner": "The Python Agents SDK's v1.0.0-alpha.3 preview brings the Codex CLI agent loop into your Python process."
+ },
+ "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo": {
+  "zh_title": "GitHub Actions 自 12 月 2 日起默认拦截 pull_request_target 工作流",
+  "zh_oneliner": "12 月 2 日起，未配置放行策略的公开仓库里，pull_request_target 触发的工作流会被 GitHub Actions 默认拦下。",
+  "en_title": "pull_request_target enforcement begins December 2",
+  "en_oneliner": "From December 2, workflows triggered by pull_request_target will be blocked by default in public repositories that have no allow policy configured."
+ },
+ "https://mistral.ai/news/keyrings-textorca-watermark": {
+  "zh_title": "Mistral 发布 Keyrings 与 TextOrca：无损水印与更强检测器",
+  "zh_oneliner": "Mistral 推出无失真水印 Keyrings 与检测器 TextOrca，在不牺牲生成质量与多样性的前提下检出水印文本，并兼容推测解码。",
+  "en_title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+  "en_oneliner": "Mistral's Keyrings watermark and TextOrca detector flag AI-generated text without hurting output quality or diversity, and work with speculative decoding."
+ },
+ "https://mistral.ai/news/content-authenticity": {
+  "zh_title": "Mistral 上线内容真实性标记与检测工具",
+  "zh_oneliner": "Mistral 在 API、Studio 与 Vibe 中推出生成内容标记与检测：水印加 C2PA 元数据签名，并配有检测 API 与验证页面。",
+  "en_title": "Content authenticity and detection tools for generative AI transparency",
+  "en_oneliner": "Mistral adds output marking and detection across its API, Studio and Vibe, combining watermarking with signed C2PA metadata plus a detection API and verification page."
  }
 }
