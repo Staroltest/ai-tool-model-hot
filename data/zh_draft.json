@@ -7750,5 +7750,17 @@
   "zh_oneliner": "ServiceNow 把企业语音助手评测 EVA-Bench 扩展到 9 种语言，实测 6 套语音助手系统在非英语场景下全面下滑，英文排名到了日语、韩语里不再作数。",
   "en_title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
   "en_oneliner": "ServiceNow extends its enterprise voice-agent benchmark EVA-Bench to nine languages, and the six systems tested all score lower outside English, with English rankings falling apart in Japanese and Korean."
+ },
+ "https://huggingface.co/blog/allenai/molmoweb2": {
+  "zh_title": "发布 MolmoWeb 2：用强化学习推进开源视觉网页智能体",
+  "zh_oneliner": "AllenAI 推出新一代开源视觉网页智能体，借助强化学习提升其在网页上的操作能力。",
+  "en_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "en_oneliner": "AllenAI releases a new generation of open visual web agents, using reinforcement learning to improve how they operate on web pages."
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0": {
+  "zh_title": "Pydantic AI v2.78.0 发布",
+  "zh_oneliner": "Pydantic AI 发布 v2.78.0，能力函数现可为 for_run 提供工作区，让其读取 ctx.workspace。",
+  "en_title": "v2.78.0 (2026-12-02)",
+  "en_oneliner": "Pydantic AI ships v2.78.0, letting capability functions hand a workspace to for_run so it can access ctx.workspace."
  }
 }
