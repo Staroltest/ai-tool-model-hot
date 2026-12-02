@@ -7768,5 +7768,23 @@
   "zh_oneliner": "用量报告在用户名旁新增 user_id 列，每条用量都能对应到具体账号，包括机器人账号。",
   "en_title": "Usage reports now include a user ID column",
   "en_oneliner": "Copilot usage reports now add a user_id column next to the username, so each usage entry can be traced to the account behind it, bot accounts included."
+ },
+ "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {
+  "zh_title": "Gemini 4 Live 与 Gemini 4 Live Translate 发布",
+  "zh_oneliner": "谷歌推出新一代实时对话功能，支持边聊边翻译，让跨语言交流更自然流畅。",
+  "en_title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+  "en_oneliner": "Google rolls out its next-generation live conversation feature with on-the-fly translation for smoother cross-language chats."
+ },
+ "https://mistral.ai/news/glm-5-4": {
+  "zh_title": "GLM-5.4 首日登陆 Mistral Cloud",
+  "zh_oneliner": "智谱新一代模型上线 Mistral 云平台，支持图像输入与超长上下文，推理能力进一步提升。",
+  "en_title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+  "en_oneliner": "Zhipu's latest model arrives on Mistral's cloud platform with image input and an extra-long context window, plus stronger reasoning."
+ },
+ "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months": {
+  "zh_title": "账单用量报告 API 仅保留过去 24 个月数据",
+  "zh_oneliner": "GitHub 宣布自 2027 年起，账单用量报告接口只返回近两年的数据，与其他同类接口的保留期保持一致。",
+  "en_title": "Billing usage report API limited to the past 24 months",
+  "en_oneliner": "GitHub says that from 2027, its billing usage report endpoints will only return data from the last two years, matching the retention of similar endpoints."
  }
 }
