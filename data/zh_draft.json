@@ -7792,5 +7792,11 @@
   "zh_oneliner": "Devin 的云虚拟机现已支持 GPU，图形、游戏开发、机器学习与科学计算团队可以直接调用 NVIDIA T4。",
   "en_title": "Devin Gets a GPU",
   "en_oneliner": "Devin's Cloud VMs now support GPUs, letting graphics, game development, machine learning, and scientific computing teams call on NVIDIA T4s directly."
+ },
+ "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces": {
+  "zh_title": "在文档智能体真实轨迹上微调开源模型",
+  "zh_oneliner": "LangChain 用自家文档智能体的生产轨迹微调了 GLM 5.3 Flash，基准成绩接近 GPT-6.1 Sol，成本低 83%，现已投入生产使用。",
+  "en_title": "Fine-tuning an open model on our docs agent's traces",
+  "en_oneliner": "LangChain trained GLM 5.3 Flash on real traces from its docs agent in production, reaching nearly the same benchmark score as GPT-6.1 Sol for 83% less cost, and the model is now serving live traffic."
  }
 }
