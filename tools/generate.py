@@ -235,13 +235,19 @@ def parse_feed(body, source):
 # （模型发布文案常写“available across ChatGPT Work, Codex, and the API”，
 #  摘要里的 agent 词只是可用范围，不是内容本身）。
 _MODEL_RELEASE_RE = re.compile(
-    r"(gpt|claude|gemini|qwen|deepseek|llama|mistral|grok|glm|kimi|phi|command|genie|mellum|nemotron)"
+    r"(gpt|claude|gemini|qwen|deepseek|llama|mistral|grok|glm|kimi|phi|command|genie|mellum|nemotron|granite|olmo)"
     r"[\s\-_]*[a-z]*[\s\-_]*v?\d",
     re.IGNORECASE)
 _AGENT_PRODUCT_NAMES = [
     "claude code", "codex", "copilot", "cursor", "gemini cli", "jules",
-    "devin", "manus", "windsurf", "qwen code",
+    "devin", "manus", "windsurf", "qwen code", "junie", "kiro",
 ]
+
+# 模型家族裸名（无版本号时也算发布信号，如 "Mistral Multimodal Embed"；
+# (?![a-z]) 避免 "phi" 误命中 philosophy 这类词）：
+_MODEL_FAMILY_RE = re.compile(
+    r"\b(gpt|claude|gemini|qwen|deepseek|llama|mistral|grok|glm|kimi|phi|command|genie|mellum|nemotron|granite|olmo)(?![a-z])",
+    re.IGNORECASE)
 
 # 纯版本号标题（如 "2.1.327"、"v0.24.0"）本身就是某产品的版本发布，不含
 # 任何分类信号；此时摘要里的 "Claude"/"model"/"release" 会把智能体版本
@@ -357,6 +363,18 @@ def score(item, cfg, now):
     if (_RELEASE_TITLE_RE.search(title) or _MODEL_RELEASE_RE.search(title)) \
             and not _ROUTINE_BUILD_RE.search(title):
         total += sc.get("release_title_bonus", 10)
+    # 无发布信号扣分（2026-12-01 把关：基础分+新鲜度+来源分就能过精选门槛，
+    # 访谈/随笔/隐私开关/展示文混进日报；标题既无版本号/发布动词/模型名+版本，
+    # 又无模型家族名与智能体产品名时，视为无发布信号）：
+    title_l = title.lower()
+    has_release_signal = (
+        _RELEASE_TITLE_RE.search(title)
+        or _MODEL_RELEASE_RE.search(title)
+        or _MODEL_FAMILY_RE.search(title)
+        or any(name in title_l for name in _AGENT_PRODUCT_NAMES)
+    )
+    if not has_release_signal:
+        total -= sc.get("no_release_penalty", 0)
     return max(0, min(100, total))
 
 

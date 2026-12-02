@@ -113,7 +113,6 @@
    "免费领取",
    "壁纸",
    "cosplay",
-   "mod",
    "速通",
    "彩蛋",
    "壁纸",
@@ -133,7 +132,6 @@
    "risk",
    "interview",
    "tutorial",
-   "review",
    "roundup",
    "outlook",
    "nightly",
@@ -178,8 +176,11 @@
    "software factory",
    "open data",
    "hands-on",
-   "kirobench"
+   "kirobench",
+   "reshaping",
+   "state of "
   ],
+  "no_release_penalty": 20,
   "recency": [
    {
     "bonus": 25,
