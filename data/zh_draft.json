@@ -7822,5 +7822,11 @@
   "zh_oneliner": "OpenCode 发布 VS Code 扩展 v1.0.1，修复终端界面中文本框快捷键无法实时重载的问题。",
   "en_title": "vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
   "en_oneliner": "OpenCode shipped VS Code extension v1.0.1, fixing an issue where textarea keybindings in the terminal UI did not reload live."
+ },
+ "https://ampcode.com/news/thread-creation-api": {
+  "zh_title": "Amp 推出 Threads HTTP API",
+  "zh_oneliner": "Amp 开放了 Threads HTTP API，外部系统可以直接创建 Amp 线程、读取智能体回复并追加消息，把告警排查这类任务交给 Amp 处理。",
+  "en_title": "Threads HTTP API",
+  "en_oneliner": "Amp has opened a Threads HTTP API, letting external systems create Amp threads, read agent replies, and send follow-up messages, so tasks like alert triage can be handed to Amp."
  }
 }
