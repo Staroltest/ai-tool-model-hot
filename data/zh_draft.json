@@ -7882,5 +7882,11 @@
   "zh_oneliner": "VisionPsy2 专攻十亿参数以下的轻量视觉语言模型，让手机等端侧设备也能跑起更强的多模态能力。",
   "en_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
   "en_oneliner": "VisionPsy2 targets lightweight vision-language models under one billion parameters, bringing stronger multimodal ability to on-device use."
+ },
+ "https://ampcode.com/news/amp-on-apple-watch": {
+  "zh_title": "Amp 登陆 Apple Watch",
+  "zh_oneliner": "Amp 推出 Apple Watch 应用，跑步或徒步途中也能在手表上向 Puck 下达任务、查看并回复对话线程。",
+  "en_title": "Amp on Apple Watch",
+  "en_oneliner": "Amp has released an Apple Watch app, letting you ask Puck to run tasks and read and reply to threads from your wrist while out running or hiking."
  }
 }
