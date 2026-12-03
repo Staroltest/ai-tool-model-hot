@@ -7888,5 +7888,11 @@
   "zh_oneliner": "Amp 推出 Apple Watch 应用，跑步或徒步途中也能在手表上向 Puck 下达任务、查看并回复对话线程。",
   "en_title": "Amp on Apple Watch",
   "en_oneliner": "Amp has released an Apple Watch app, letting you ask Puck to run tasks and read and reply to threads from your wrist while out running or hiking."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.44 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 更新到 v0.1.44，内置 CLI 0.29.3，并已发布到 npm。",
+  "en_title": "SDK TypeScript Release v0.1.44",
+  "en_oneliner": "Qwen Code's TypeScript SDK updates to v0.1.44, bundling CLI 0.29.3 and published to npm."
  }
 }
