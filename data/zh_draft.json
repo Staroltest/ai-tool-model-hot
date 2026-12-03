@@ -7924,5 +7924,29 @@
   "zh_oneliner": "Gemini API 新增对话中途调整指令与工具的能力，开发者可在会话进行中改动设定，无需重新开始。",
   "en_title": "Introducing mid-conversation instructions in the Gemini API",
   "en_oneliner": "The Gemini API now lets developers adjust instructions and tools mid-conversation, changing settings without restarting the session."
+ },
+ "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine": {
+  "zh_title": "LangSmith Engine 推出目标导向的智能体改进",
+  "zh_oneliner": "用自然语言说清目标，引擎据此决定查哪里、改什么，让智能体按目标自我改进。",
+  "en_title": "Toward goal-oriented agent improvement with LangSmith Engine",
+  "en_oneliner": "Describe the goal in plain language and the engine decides where to look and what to improve, so agents refine themselves toward the target."
+ },
+ "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+  "zh_title": "Gemini API 支持对话中途下达指令",
+  "zh_oneliner": "对话进行中也能改指令、换工具，开发者不用重开会话就能调整模型行为。",
+  "en_title": "Introducing mid-conversation instructions in the Gemini API",
+  "en_oneliner": "Change instructions or swap tools mid-conversation, so developers can steer model behavior without starting a new session."
+ },
+ "https://openai.com/index/how-we-measure-alignment": {
+  "zh_title": "OpenAI 详解如何衡量模型对齐",
+  "zh_oneliner": "静态评测、训练与部署期监控、对抗审计三管齐下，并坦言各自能说明什么、又有哪些局限。",
+  "en_title": "How we measure alignment",
+  "en_oneliner": "Static evals, live monitoring, and adversarial audits combined, with an honest account of what each method shows and what it misses."
+ },
+ "https://ampcode.com/news/orb-cleanup": {
+  "zh_title": "Amp 让 Orb 支持热切换",
+  "zh_oneliner": "会话进行中可切换 Orb 的规模或提供方，临时 Orb 用完即弃，兼顾灵活与安全。",
+  "en_title": "Hot-Swappable Orbs",
+  "en_oneliner": "Switch an orb's size or provider mid-thread, with temporary orbs that vanish when done — more flexibility without giving up security."
  }
 }
