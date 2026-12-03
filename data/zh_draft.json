@@ -7954,5 +7954,23 @@
   "zh_oneliner": "Google 盘点了今年假日季里 Gemini 的三种热门用法，并给出了可以直接套用的提示词示例。",
   "en_title": "3 Gemini holiday trends — and prompts to try",
   "en_oneliner": "Google rounds up three popular ways people are using Gemini this holiday season, with ready-to-use prompt examples."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-336": {
+  "zh_title": "Claude Code 2.1.336：企业管理控制台的钩子与状态行",
+  "zh_oneliner": "企业版管理员现在可以在控制台里统一配置钩子与状态行，Claude Code 会按组织策略自动应用这些设置。",
+  "en_title": "2.1.336",
+  "en_oneliner": "Enterprise admins can now configure hooks and a status line centrally in the console, and Claude Code applies them under the organization's policy."
+ },
+ "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview": {
+  "zh_title": "GitHub 推出聚焦式议题时间线公开预览",
+  "zh_oneliner": "议题页新增聚焦时间线，追踪讨论不用再反复滚动或点加载更多，关键进展一目了然。",
+  "en_title": "Focused issue timeline in public preview",
+  "en_oneliner": "Issues now offer a focused timeline in public preview, so catching up on a discussion no longer means endless scrolling or repeated Load more clicks."
+ },
+ "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
+  "zh_title": "Copilot 新增 17 个服务连接器，覆盖 Azure DevOps 与 Trello 等",
+  "zh_oneliner": "Copilot 接入 17 个经 GitHub 验证的 MCP 连接器，Azure DevOps、Trello、Cypress 等服务现可直接连进 Copilot。",
+  "en_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+  "en_oneliner": "Copilot gains 17 new GitHub-verified MCP connectors, bringing Azure DevOps, Trello, Cypress and more services directly into Copilot."
  }
 }
