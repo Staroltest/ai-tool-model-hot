@@ -7912,5 +7912,11 @@
   "zh_oneliner": "AllenAI 推出开源视觉语言模型 Molmo 3，补上深度估计、表面朝向判断与跨视角定位等 3D 空间能力，4B 与 8B 两个版本连同训练数据和代码一并开放。",
   "en_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
   "en_oneliner": "AllenAI releases Molmo 3, an open-weight vision-language model that adds 3D spatial skills such as depth estimation, surface orientation, and cross-view pointing, with 4B and 8B versions plus training data and code."
+ },
+ "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview": {
+  "zh_title": "SHA-256 Git 仓库现已公开预览",
+  "zh_oneliner": "GitHub 开放 SHA-256 仓库公开预览，新仓库可用更安全的哈希算法替代 SHA-1。",
+  "en_title": "SHA-256 Git repositories are now in public preview",
+  "en_oneliner": "GitHub opens public preview for SHA-256 repositories, letting new repos use a more secure hash algorithm instead of SHA-1."
  }
 }
