@@ -7972,5 +7972,11 @@
   "zh_oneliner": "Copilot 接入 17 个经 GitHub 验证的 MCP 连接器，Azure DevOps、Trello、Cypress 等服务现可直接连进 Copilot。",
   "en_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
   "en_oneliner": "Copilot gains 17 new GitHub-verified MCP connectors, bringing Azure DevOps, Trello, Cypress and more services directly into Copilot."
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
+  "zh_title": "谷歌 2026 年 11 月 AI 动态汇总",
+  "zh_oneliner": "谷歌官方盘点 11 月发布的 AI 新进展，模型与工具更新一次看完。",
+  "en_title": "The latest AI news we announced in November 2026",
+  "en_oneliner": "Google official roundup of its November AI updates, covering model and tool releases in one place."
  }
 }
