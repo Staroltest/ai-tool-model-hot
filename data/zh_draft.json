@@ -7852,5 +7852,17 @@
   "zh_oneliner": "Claude Code 2.1.335 新增 claude mcp add --web，可从终端把远程 MCP 服务器接为 claude.ai 连接器，并为斜杠命令参数补上 Tab 补全，宽屏全屏下点击文件路径可并排查看文件。",
   "en_title": "2.1.335",
   "en_oneliner": "Claude Code 2.1.335 brings claude mcp add --web for wiring a remote MCP server into claude.ai from the terminal, adds Tab completion for slash-command arguments, and lets you open a file beside the chat by clicking its path in wide fullscreen."
+ },
+ "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+  "zh_title": "在 AWS 上用 Claude 构建的新方式",
+  "zh_oneliner": "Anthropic 在 re:Invent 上公布了两种在 AWS 上使用 Claude 的新路径：由 AWS 托管运行的 Claude Managed Agents，以及把模型部署进客户自有机房的 AWS AI Factories。",
+  "en_title": "New ways to build with Claude on AWS",
+  "en_oneliner": "Anthropic announced two new ways to build with Claude on AWS at re:Invent: AWS-operated Claude Managed Agents, and AWS AI Factories that bring the models into customers' own data centers."
+ },
+ "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+  "zh_title": "Claude Managed Agents 登陆 Amazon Bedrock，开启公开预览",
+  "zh_oneliner": "Bedrock 用户现在可以直接在 AWS 的治理与基础设施之上构建长时间运行的 Claude 智能体，运行环境、数据处理与安全控制均由 AWS 托管。",
+  "en_title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+  "en_oneliner": "Bedrock customers can now build long-running Claude agents on AWS governance and infrastructure, with the runtime, data processing, and security controls operated by AWS."
  }
 }
