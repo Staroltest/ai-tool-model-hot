@@ -7948,5 +7948,11 @@
   "zh_oneliner": "会话进行中可切换 Orb 的规模或提供方，临时 Orb 用完即弃，兼顾灵活与安全。",
   "en_title": "Hot-Swappable Orbs",
   "en_oneliner": "Switch an orb's size or provider mid-thread, with temporary orbs that vanish when done — more flexibility without giving up security."
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": {
+  "zh_title": "3 个 Gemini 假日新趋势及可试用的提示词",
+  "zh_oneliner": "Google 盘点了今年假日季里 Gemini 的三种热门用法，并给出了可以直接套用的提示词示例。",
+  "en_title": "3 Gemini holiday trends — and prompts to try",
+  "en_oneliner": "Google rounds up three popular ways people are using Gemini this holiday season, with ready-to-use prompt examples."
  }
 }
