@@ -7918,5 +7918,11 @@
   "zh_oneliner": "GitHub 开放 SHA-256 仓库公开预览，新仓库可用更安全的哈希算法替代 SHA-1。",
   "en_title": "SHA-256 Git repositories are now in public preview",
   "en_oneliner": "GitHub opens public preview for SHA-256 repositories, letting new repos use a more secure hash algorithm instead of SHA-1."
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates": {
+  "zh_title": "Gemini API 支持对话中途下达指令",
+  "zh_oneliner": "Gemini API 新增对话中途调整指令与工具的能力，开发者可在会话进行中改动设定，无需重新开始。",
+  "en_title": "Introducing mid-conversation instructions in the Gemini API",
+  "en_oneliner": "The Gemini API now lets developers adjust instructions and tools mid-conversation, changing settings without restarting the session."
  }
 }
