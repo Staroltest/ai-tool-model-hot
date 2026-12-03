@@ -7876,5 +7876,11 @@
   "zh_oneliner": "新版给网页 Shell 的流式状态栏加上预计耗时提示、可点击的停止按钮和更清晰的 Esc 取消提示，四种语言的耗时显示也做了本地化。",
   "en_title": "Release v0.29.3",
   "en_oneliner": "This release upgrades the Web Shell streaming status line with an estimated-time tooltip, a clickable stop control and clearer Esc cancel hints, plus elapsed-time readouts localized across all four supported languages."
+ },
+ "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+  "zh_title": "VisionPsy2：把十亿参数以下的视觉语言模型推向端侧新高度",
+  "zh_oneliner": "VisionPsy2 专攻十亿参数以下的轻量视觉语言模型，让手机等端侧设备也能跑起更强的多模态能力。",
+  "en_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "en_oneliner": "VisionPsy2 targets lightweight vision-language models under one billion parameters, bringing stronger multimodal ability to on-device use."
  }
 }
