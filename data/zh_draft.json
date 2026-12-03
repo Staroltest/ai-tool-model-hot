@@ -7834,5 +7834,17 @@
   "zh_oneliner": "Besimple 推出的语音编码基准 Voice Code Bench 正式并入 Hugging Face Open ASR 排行榜，用 300 段真实职场录音考查语音识别对邮箱、命令、路径等关键信息的还原准确度，Whisper large-v3 以 87.31% 的关键实体匹配率暂时领先。",
   "en_title": "Voice Code Bench joins the Open ASR Leaderboard",
   "en_oneliner": "Besimple's voice coding benchmark Voice Code Bench has joined the Hugging Face Open ASR Leaderboard, using 300 real workplace recordings to test how accurately speech recognition preserves critical details like emails, commands, and file paths, with Whisper large-v3 leading at 87.31% Critical Token Entity Match."
+ },
+ "https://devin.ai/blog/devin-in-aws-transform": {
+  "zh_title": "Devin 接入 AWS Transform：从代码现代化到 AWS 上线生产",
+  "zh_oneliner": "Devin 现已接入 AWS Transform，可在任务聊天中直接发起 Devin 会话，并在同一任务里查看它提交的 PR、测试结果和截图。",
+  "en_title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+  "en_oneliner": "AWS Transform users can now launch Devin sessions inside a job chat and check the resulting pull requests, test outcomes, and screenshots without leaving the job."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.4.4": {
+  "zh_title": "OpenCode v2.4.4 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.4 版本。",
+  "en_title": "v2.4.4",
+  "en_oneliner": "Open-source terminal agent OpenCode ships version v2.4.4."
  }
 }
