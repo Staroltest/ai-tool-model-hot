@@ -7894,5 +7894,17 @@
   "zh_oneliner": "Qwen Code 的 TypeScript SDK 更新到 v0.1.44，内置 CLI 0.29.3，并已发布到 npm。",
   "en_title": "SDK TypeScript Release v0.1.44",
   "en_oneliner": "Qwen Code's TypeScript SDK updates to v0.1.44, bundling CLI 0.29.3 and published to npm."
+ },
+ "https://huggingface.co/blog/agent-evals-on-the-hub": {
+  "zh_title": "在 Hugging Face Hub 上全程评测智能体",
+  "zh_oneliner": "Hugging Face 把长流程智能体评测整套搬上 Hub：沙箱、模型调用与轨迹全在平台内完成，并用 PLE 基准测了六个开源模型，Hy4 得分最高。",
+  "en_title": "Evaluating agents entirely on the Hub",
+  "en_oneliner": "Hugging Face moved full long-horizon agent evaluation onto the Hub, with sandboxes, model calls and traces all running on the platform, and scored six open models on the PLE benchmark, Hy4 coming out on top."
+ },
+ "https://mistral.ai/news/mistral-crash-dynamics": {
+  "zh_title": "Mistral 发布 Crash Dynamics 碰撞仿真模型",
+  "zh_oneliner": "Mistral 推出 Crash Dynamics（又名 Crashtral），可在数秒内以毫米级精度预测整车碰撞轨迹，把原本耗时的碰撞仿真大幅提速。",
+  "en_title": "Introducing Mistral Crash Dynamics.",
+  "en_oneliner": "Mistral's new model, nicknamed Crashtral, forecasts how a whole car deforms in a crash within seconds and to millimeter precision, making slow crash simulations far faster."
  }
 }
