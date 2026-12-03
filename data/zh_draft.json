@@ -7870,5 +7870,11 @@
   "zh_oneliner": "Anthropic 宣布 Claude 可通过 AWS AI Factories 在企业自有机房内运行，推理全程不出本地，面向受监管与数据主权要求严格的场景。",
   "en_title": "Run Claude on premises via AWS AI Factories",
   "en_oneliner": "Anthropic now lets enterprises run Claude inside their own data centers through AWS AI Factories, with inference staying fully on premises for regulated and data-sovereignty workloads."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3": {
+  "zh_title": "Qwen Code v0.29.3 发布",
+  "zh_oneliner": "新版给网页 Shell 的流式状态栏加上预计耗时提示、可点击的停止按钮和更清晰的 Esc 取消提示，四种语言的耗时显示也做了本地化。",
+  "en_title": "Release v0.29.3",
+  "en_oneliner": "This release upgrades the Web Shell streaming status line with an estimated-time tooltip, a clickable stop control and clearer Esc cancel hints, plus elapsed-time readouts localized across all four supported languages."
  }
 }
