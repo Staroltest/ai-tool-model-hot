@@ -7906,5 +7906,11 @@
   "zh_oneliner": "Mistral 推出 Crash Dynamics（又名 Crashtral），可在数秒内以毫米级精度预测整车碰撞轨迹，把原本耗时的碰撞仿真大幅提速。",
   "en_title": "Introducing Mistral Crash Dynamics.",
   "en_oneliner": "Mistral's new model, nicknamed Crashtral, forecasts how a whole car deforms in a crash within seconds and to millimeter precision, making slow crash simulations far faster."
+ },
+ "https://huggingface.co/blog/allenai/molmo3": {
+  "zh_title": "Molmo 3：让开源视觉语言模型看懂 3D 场景与空间定位",
+  "zh_oneliner": "AllenAI 推出开源视觉语言模型 Molmo 3，补上深度估计、表面朝向判断与跨视角定位等 3D 空间能力，4B 与 8B 两个版本连同训练数据和代码一并开放。",
+  "en_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "en_oneliner": "AllenAI releases Molmo 3, an open-weight vision-language model that adds 3D spatial skills such as depth estimation, surface orientation, and cross-view pointing, with 4B and 8B versions plus training data and code."
  }
 }
