@@ -5,8 +5,8 @@
  "date": "2026年12月04日",
  "date_iso": "2026-12-04",
  "issue": 18,
- "generated_at": "2026-12-03T22:10:50.558800+00:00",
- "summary": "过去 24 小时共收录 18 条动态，精选 10 条（主流智能体 6 条、模型发布 4 条）。头条：Claude Code 2.1.335 发布。",
+ "generated_at": "2026-12-03T23:49:55.640576+00:00",
+ "summary": "过去 24 小时共收录 16 条动态，精选 10 条（主流智能体 6 条、模型发布 4 条）。头条：Claude Code 2.1.335 发布。",
  "items": [
   {
    "id": "d770204f33b77d5ee3730e470049d7e193377885",
@@ -28,9 +28,9 @@
    "reason": "官方来源 · 涉及模型与Claude · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 81.7,
+   "hot_score": 80.4,
    "prev_rank": 7,
-   "prev_hot_score": 81.7
+   "prev_hot_score": 81.3
   },
   {
    "id": "55460ec8d6480c704c7f54cdf2bacdb350c4bdbf",
@@ -52,9 +52,9 @@
    "reason": "官方来源 · 涉及发布与工具 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.5,
+   "hot_score": 83.3,
    "prev_rank": 4,
-   "prev_hot_score": 84.6
+   "prev_hot_score": 84.2
   },
   {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
@@ -77,9 +77,9 @@
    "reason": "官方来源 · 涉及Gemini与工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.2,
+   "hot_score": 94.7,
    "prev_rank": 2,
-   "prev_hot_score": 96.2
+   "prev_hot_score": 95.7
   },
   {
    "id": "4287c9f7119b168488f0c1d01e3828ba14284079",
@@ -100,9 +100,9 @@
    "reason": "官方来源 · 涉及Claude · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 98.3,
+   "hot_score": 96.8,
    "prev_rank": 1,
-   "prev_hot_score": 98.3
+   "prev_hot_score": 97.9
   },
   {
    "id": "d480cc8397a5cadfa6d21f87aeabf1645222fa8d",
@@ -123,9 +123,9 @@
    "reason": "官方来源 · 涉及发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.9,
+   "hot_score": 85.6,
    "prev_rank": 3,
-   "prev_hot_score": 86.9
+   "prev_hot_score": 86.5
   },
   {
    "id": "e6feb77fd1b322cc20a47d7eac9904c3de8f5594",
@@ -144,32 +144,9 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 81.9,
+   "hot_score": 80.6,
    "prev_rank": 6,
-   "prev_hot_score": 81.9
-  },
-  {
-   "id": "670d608c2baa785c321fed3758f0b4ec48133729",
-   "title": "v2.4.4",
-   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
-   "source": "OpenCode Releases",
-   "source_id": "opencode-releases",
-   "published": "2026-12-02T23:40:40+00:00",
-   "zh_title": "OpenCode v2.4.4 发布",
-   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.4 版本。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
-   "tags": [
-    "发布"
-   ],
-   "score": 85,
-   "reason": "涉及发布 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 69.0,
-   "prev_rank": 10,
-   "prev_hot_score": 69.0
+   "prev_hot_score": 81.5
   },
   {
    "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b",
@@ -190,32 +167,9 @@
    "reason": "涉及模型 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 80.2,
+   "hot_score": 79.0,
    "prev_rank": 8,
-   "prev_hot_score": 80.2
-  },
-  {
-   "id": "62820b412c1173c9bb0e82eef9a993263486c321",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-   "source": "Google AI Blog",
-   "source_id": "google-ai-blog",
-   "published": "2026-12-03T14:00:00+00:00",
-   "zh_title": "3 个 Gemini 假日新趋势及可试用的提示词",
-   "zh_oneliner": "Google 盘点了今年假日季里 Gemini 的三种热门用法，并给出了可以直接套用的提示词示例。",
-   "category": "model",
-   "category_label": "模型发布",
-   "tier": "T1",
-   "tags": [
-    "Gemini"
-   ],
-   "score": 85,
-   "reason": "官方来源 · 涉及Gemini · 24 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 78.8,
-   "prev_rank": 9,
-   "prev_hot_score": 78.8
+   "prev_hot_score": 79.8
   },
   {
    "id": "2f4e54ac26fb8f3427a59cf3074f234659adc819",
@@ -234,9 +188,53 @@
    "reason": "官方来源 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 83.4,
+   "hot_score": 82.1,
    "prev_rank": 5,
-   "prev_hot_score": 83.4
+   "prev_hot_score": 83.0
+  },
+  {
+   "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface-blog",
+   "published": "2026-12-03T05:01:31+00:00",
+   "zh_title": "VisionPsy2：把十亿参数以下的视觉语言模型推向端侧新高度",
+   "zh_oneliner": "VisionPsy2 专攻十亿参数以下的轻量视觉语言模型，让手机等端侧设备也能跑起更强的多模态能力。",
+   "category": "model",
+   "category_label": "模型发布",
+   "tier": "T2",
+   "tags": [],
+   "score": 80,
+   "reason": "24 小时内发布 · 与本主题相关",
+   "is_new": false,
+   "trend": "up",
+   "hot_score": 67.2,
+   "prev_rank": 11,
+   "prev_hot_score": 67.9
+  },
+  {
+   "id": "9b72ad553e206918901c1e6abfdd28ab93746aee",
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "link": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "source": "LangChain Blog",
+   "source_id": "langchain-blog",
+   "published": "2026-12-03T18:18:48+00:00",
+   "zh_title": "LangSmith Engine 推出目标导向的智能体改进",
+   "zh_oneliner": "用自然语言说清目标，引擎据此决定查哪里、改什么，让智能体按目标自我改进。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "智能体"
+   ],
+   "score": 70,
+   "reason": "官方来源 · 涉及智能体 · 6 小时内发布",
+   "is_new": true,
+   "trend": "up",
+   "hot_score": 66.5,
+   "prev_rank": 12,
+   "prev_hot_score": 67.2
   }
  ]
 }

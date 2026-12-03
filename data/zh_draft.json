@@ -7949,12 +7949,6 @@
   "en_title": "Hot-Swappable Orbs",
   "en_oneliner": "Switch an orb's size or provider mid-thread, with temporary orbs that vanish when done — more flexibility without giving up security."
  },
- "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": {
-  "zh_title": "3 个 Gemini 假日新趋势及可试用的提示词",
-  "zh_oneliner": "Google 盘点了今年假日季里 Gemini 的三种热门用法，并给出了可以直接套用的提示词示例。",
-  "en_title": "3 Gemini holiday trends — and prompts to try",
-  "en_oneliner": "Google rounds up three popular ways people are using Gemini this holiday season, with ready-to-use prompt examples."
- },
  "https://code.claude.com/docs/en/changelog#2-1-336": {
   "zh_title": "Claude Code 2.1.336：企业管理控制台的钩子与状态行",
   "zh_oneliner": "企业版管理员现在可以在控制台里统一配置钩子与状态行，Claude Code 会按组织策略自动应用这些设置。",
@@ -7972,12 +7966,6 @@
   "zh_oneliner": "Copilot 接入 17 个经 GitHub 验证的 MCP 连接器，Azure DevOps、Trello、Cypress 等服务现可直接连进 Copilot。",
   "en_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
   "en_oneliner": "Copilot gains 17 new GitHub-verified MCP connectors, bringing Azure DevOps, Trello, Cypress and more services directly into Copilot."
- },
- "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
-  "zh_title": "谷歌 2026 年 11 月 AI 动态汇总",
-  "zh_oneliner": "谷歌官方盘点 11 月发布的 AI 新进展，模型与工具更新一次看完。",
-  "en_title": "The latest AI news we announced in November 2026",
-  "en_oneliner": "Google official roundup of its November AI updates, covering model and tool releases in one place."
  },
  "https://ampcode.com/news/web-use-in-orbs": {
   "zh_title": "Orbs 现可联网代办任务",

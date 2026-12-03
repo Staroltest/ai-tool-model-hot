@@ -248,39 +248,54 @@ def main():
             except Exception as e:
                 print(f"{org} 拉取失败：{e}", file=sys.stderr)
                 continue
-            cands = []
-            for m in models:
-                try:
-                    pub = datetime.fromisoformat(
-                        m["createdAt"].replace("Z", "+00:00"))
-                except (KeyError, ValueError):
-                    continue
-                if pub.replace(tzinfo=timezone.utc) < cutoff:
-                    continue
-                if is_derived(m):
-                    continue
-                cands.append(m)
-            # 同系列去重：优先本体（无后缀），否则最新
-            def _created_ts(m):
-                try:
-                    return datetime.fromisoformat(
-                        m.get("createdAt", "").replace("Z", "+00:00")).timestamp()
-                except ValueError:
-                    return 0
-            groups = {}
-            for m in cands:
-                groups.setdefault(series_key(m["id"]), []).append(m)
-            for key, ms in groups.items():
-                ms.sort(key=lambda m: (
-                    series_key(m["id"]) != m["id"].split("/", 1)[-1].lower(),
-                    -_created_ts(m)))
-                best = ms[0]
-                admit(best, source_id, source_name, f"新模型（{key}）")
-            for m in cands:
-                if all(m["id"] != a[0] for a in added) and \
-                        item_id(f"https://huggingface.co/{m['id']}") not in pending_ids \
-                        and item_id(f"https://huggingface.co/{m['id']}") not in stored_ids:
-                    skipped.append((m["id"], "同系列已有本体"))
+            # HF 限流时返回 {"error": "...", "retryAfter": N} 而非列表；
+            # 直接遍历 dict 会取到字符串键，m["createdAt"] 抛 TypeError
+            # 崩掉整轮（2026-12-04 把关实测：deepseek-ai 被限流，整轮
+            # 退出 1，后面的 moonshotai 当轮未轮询）。只跳过该组织，
+            # 下一轮再试；半小时任务不因此中断。
+            if not isinstance(models, list):
+                err = models.get("error") if isinstance(models, dict) \
+                    else "非列表返回"
+                print(f"{org} 跳过：HF 返回异常（{str(err)[:120]}），下一轮再试",
+                      file=sys.stderr)
+                continue
+            try:
+                cands = []
+                for m in models:
+                    try:
+                        pub = datetime.fromisoformat(
+                            m["createdAt"].replace("Z", "+00:00"))
+                    except (KeyError, ValueError, TypeError, AttributeError):
+                        continue
+                    if pub.replace(tzinfo=timezone.utc) < cutoff:
+                        continue
+                    if is_derived(m):
+                        continue
+                    cands.append(m)
+                # 同系列去重：优先本体（无后缀），否则最新
+                def _created_ts(m):
+                    try:
+                        return datetime.fromisoformat(
+                            m.get("createdAt", "").replace("Z", "+00:00")).timestamp()
+                    except ValueError:
+                        return 0
+                groups = {}
+                for m in cands:
+                    groups.setdefault(series_key(m["id"]), []).append(m)
+                for key, ms in groups.items():
+                    ms.sort(key=lambda m: (
+                        series_key(m["id"]) != m["id"].split("/", 1)[-1].lower(),
+                        -_created_ts(m)))
+                    best = ms[0]
+                    admit(best, source_id, source_name, f"新模型（{key}）")
+                for m in cands:
+                    if all(m["id"] != a[0] for a in added) and \
+                            item_id(f"https://huggingface.co/{m['id']}") not in pending_ids \
+                            and item_id(f"https://huggingface.co/{m['id']}") not in stored_ids:
+                        skipped.append((m["id"], "同系列已有本体"))
+            except Exception as e:
+                print(f"{org} 处理失败：{e}，跳过该组织", file=sys.stderr)
+                continue
 
     if added:
         save_json(pending_path, pending)

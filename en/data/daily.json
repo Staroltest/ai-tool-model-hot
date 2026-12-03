@@ -5,8 +5,8 @@
  "date": "December 4, 2026",
  "date_iso": "2026-12-04",
  "issue": 18,
- "generated_at": "2026-12-03T22:10:50.558800+00:00",
- "summary": "18 items collected in the past 24 hours, 10 picks (Leading agents 6, Model releases 4). Headline: 2.1.335.",
+ "generated_at": "2026-12-03T23:49:55.640576+00:00",
+ "summary": "16 items collected in the past 24 hours, 10 picks (Leading agents 6, Model releases 4). Headline: 2.1.335.",
  "items": [
   {
    "id": "d770204f33b77d5ee3730e470049d7e193377885",
@@ -28,9 +28,9 @@
    "reason": "Official source · Covers model and Claude · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 81.7,
+   "hot_score": 80.4,
    "prev_rank": 7,
-   "prev_hot_score": 81.7
+   "prev_hot_score": 81.3
   },
   {
    "id": "55460ec8d6480c704c7f54cdf2bacdb350c4bdbf",
@@ -52,9 +52,9 @@
    "reason": "Official source · Covers release and Tools · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.5,
+   "hot_score": 83.3,
    "prev_rank": 4,
-   "prev_hot_score": 84.6
+   "prev_hot_score": 84.2
   },
   {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
@@ -77,9 +77,9 @@
    "reason": "Official source · Covers Gemini and Tools · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.2,
+   "hot_score": 94.7,
    "prev_rank": 2,
-   "prev_hot_score": 96.2
+   "prev_hot_score": 95.7
   },
   {
    "id": "4287c9f7119b168488f0c1d01e3828ba14284079",
@@ -100,9 +100,9 @@
    "reason": "Official source · Covers Claude · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 98.3,
+   "hot_score": 96.8,
    "prev_rank": 1,
-   "prev_hot_score": 98.3
+   "prev_hot_score": 97.9
   },
   {
    "id": "d480cc8397a5cadfa6d21f87aeabf1645222fa8d",
@@ -123,9 +123,9 @@
    "reason": "Official source · Covers release · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.9,
+   "hot_score": 85.6,
    "prev_rank": 3,
-   "prev_hot_score": 86.9
+   "prev_hot_score": 86.5
   },
   {
    "id": "e6feb77fd1b322cc20a47d7eac9904c3de8f5594",
@@ -144,32 +144,9 @@
    "reason": "Official source · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 81.9,
+   "hot_score": 80.6,
    "prev_rank": 6,
-   "prev_hot_score": 81.9
-  },
-  {
-   "id": "670d608c2baa785c321fed3758f0b4ec48133729",
-   "title": "v2.4.4",
-   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
-   "source": "OpenCode Releases",
-   "source_id": "opencode-releases",
-   "published": "2026-12-02T23:40:40+00:00",
-   "en_title": "v2.4.4",
-   "en_oneliner": "Open-source terminal agent OpenCode ships version v2.4.4.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T2",
-   "tags": [
-    "release"
-   ],
-   "score": 85,
-   "reason": "Covers release · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 69.0,
-   "prev_rank": 10,
-   "prev_hot_score": 69.0
+   "prev_hot_score": 81.5
   },
   {
    "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b",
@@ -190,32 +167,9 @@
    "reason": "Covers model · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 80.2,
+   "hot_score": 79.0,
    "prev_rank": 8,
-   "prev_hot_score": 80.2
-  },
-  {
-   "id": "62820b412c1173c9bb0e82eef9a993263486c321",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-   "source": "Google AI Blog",
-   "source_id": "google-ai-blog",
-   "published": "2026-12-03T14:00:00+00:00",
-   "en_title": "3 Gemini holiday trends — and prompts to try",
-   "en_oneliner": "Google rounds up three popular ways people are using Gemini this holiday season, with ready-to-use prompt examples.",
-   "category": "model",
-   "category_label": "Model releases",
-   "tier": "T1",
-   "tags": [
-    "Gemini"
-   ],
-   "score": 85,
-   "reason": "Official source · Covers Gemini · Published within 24 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 78.8,
-   "prev_rank": 9,
-   "prev_hot_score": 78.8
+   "prev_hot_score": 79.8
   },
   {
    "id": "2f4e54ac26fb8f3427a59cf3074f234659adc819",
@@ -234,9 +188,53 @@
    "reason": "Official source · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 83.4,
+   "hot_score": 82.1,
    "prev_rank": 5,
-   "prev_hot_score": 83.4
+   "prev_hot_score": 83.0
+  },
+  {
+   "id": "89c5d2b005a4a44c70d21cfe81d71008fa4190fc",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface-blog",
+   "published": "2026-12-03T05:01:31+00:00",
+   "en_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "en_oneliner": "VisionPsy2 targets lightweight vision-language models under one billion parameters, bringing stronger multimodal ability to on-device use.",
+   "category": "model",
+   "category_label": "Model releases",
+   "tier": "T2",
+   "tags": [],
+   "score": 80,
+   "reason": "Published within 24 hours · Relevant to this topic",
+   "is_new": false,
+   "trend": "up",
+   "hot_score": 67.2,
+   "prev_rank": 11,
+   "prev_hot_score": 67.9
+  },
+  {
+   "id": "9b72ad553e206918901c1e6abfdd28ab93746aee",
+   "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "link": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "source": "LangChain Blog",
+   "source_id": "langchain-blog",
+   "published": "2026-12-03T18:18:48+00:00",
+   "en_title": "Toward goal-oriented agent improvement with LangSmith Engine",
+   "en_oneliner": "Describe the goal in plain language and the engine decides where to look and what to improve, so agents refine themselves toward the target.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "Agent"
+   ],
+   "score": 70,
+   "reason": "Official source · Covers Agent · Published within 6 hours",
+   "is_new": true,
+   "trend": "up",
+   "hot_score": 66.5,
+   "prev_rank": 12,
+   "prev_hot_score": 67.2
   }
  ]
 }
