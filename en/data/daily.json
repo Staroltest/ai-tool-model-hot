@@ -5,8 +5,8 @@
  "date": "December 5, 2026",
  "date_iso": "2026-12-05",
  "issue": 19,
- "generated_at": "2026-12-04T22:10:28.091948+00:00",
- "summary": "15 items collected in the past 24 hours, 9 picks (Leading agents 8, Model releases 1). Headline: Release v0.29.4.",
+ "generated_at": "2026-12-04T23:54:12.536594+00:00",
+ "summary": "13 items collected in the past 24 hours, 10 picks (Leading agents 9, Model releases 1). Headline: Release v0.29.4.",
  "items": [
   {
    "id": "88100c6ee46540a0d23ec68c5774b67fed452aa1",
@@ -28,9 +28,9 @@
    "reason": "Official source · Covers Agent and release · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 82.4,
-   "prev_rank": 4,
-   "prev_hot_score": 83.2
+   "hot_score": 81.1,
+   "prev_rank": 5,
+   "prev_hot_score": 81.1
   },
   {
    "id": "fb0e7324f93632576d939f91858c87fce582cb80",
@@ -51,9 +51,9 @@
    "reason": "Official source · Covers release · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 79.0,
+   "hot_score": 77.7,
    "prev_rank": 7,
-   "prev_hot_score": 79.7
+   "prev_hot_score": 77.8
   },
   {
    "id": "30cf7eb35d27d1e5a6e2ecf6c6ab696a4fb6be15",
@@ -74,32 +74,9 @@
    "reason": "Official source · Covers Agent · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 80.1,
+   "hot_score": 78.8,
    "prev_rank": 6,
-   "prev_hot_score": 80.8
-  },
-  {
-   "id": "ff92ea1a43f36e4f56aeffe7ae97fca3df21ce13",
-   "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-   "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-   "source": "GitHub Copilot Changelog",
-   "source_id": "github-copilot-changelog",
-   "published": "2026-12-04T09:57:29+00:00",
-   "en_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-   "en_oneliner": "The 2.27.5 and 2.27.6 releases make CodeQL's findings more accurate with fewer false positives, and refresh the JDK bundled with GitHub's code scanning engine.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [
-    "release"
-   ],
-   "score": 95,
-   "reason": "Official source · Covers release · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 84.8,
-   "prev_rank": 3,
-   "prev_hot_score": 85.6
+   "prev_hot_score": 78.8
   },
   {
    "id": "dd96d80960802e7591f3bf80e78f5a3fa86fdd24",
@@ -118,9 +95,9 @@
    "reason": "Official source · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 92.7,
+   "hot_score": 91.2,
    "prev_rank": 1,
-   "prev_hot_score": 93.5
+   "prev_hot_score": 91.2
   },
   {
    "id": "9d249009f4cc6fda251c3c951c52f0086188a39f",
@@ -141,9 +118,55 @@
    "reason": "Official source · Covers release · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 88.9,
+   "hot_score": 87.5,
+   "prev_rank": 4,
+   "prev_hot_score": 87.6
+  },
+  {
+   "id": "ab223233937cfb7bec83de5f9fabc2fc56d992b6",
+   "title": "v2.4.5",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-04T22:23:13+00:00",
+   "en_title": "v2.4.5",
+   "en_oneliner": "Open-source terminal agent OpenCode ships v2.4.5, with no detailed release notes attached this time.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T2",
+   "tags": [
+    "release"
+   ],
+   "score": 90,
+   "reason": "Covers release · Published within 6 hours",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 88.7,
+   "prev_rank": 3,
+   "prev_hot_score": 88.8
+  },
+  {
+   "id": "f0140765b5465893cadd8bc2303fba334e2cb986",
+   "title": "Copilot usage metrics API adds user pull request activity",
+   "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+   "source": "GitHub Copilot Changelog",
+   "source_id": "github-copilot-changelog",
+   "published": "2026-12-04T22:38:42+00:00",
+   "en_title": "Copilot usage metrics API adds user pull request activity",
+   "en_oneliner": "The Copilot usage metrics API now adds pull request activity to user-level reporting, with 1-day and 28-day views for enterprises and organizations.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "API"
+   ],
+   "score": 90,
+   "reason": "Official source · Covers API · Published within 6 hours",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 89.0,
    "prev_rank": 2,
-   "prev_hot_score": 89.8
+   "prev_hot_score": 89.0
   },
   {
    "id": "2482fc6b074950bb4e33798fed033c1e0e3ccc98",
@@ -164,30 +187,9 @@
    "reason": "Covers release · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.4,
-   "prev_rank": 10,
-   "prev_hot_score": 70.0
-  },
-  {
-   "id": "a33f038f902eac933bce48ce525c1cfdafc9fd05",
-   "title": "v2.79.0 (2026-12-04)",
-   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
-   "source": "Pydantic AI Releases",
-   "source_id": "pydantic-ai-releases",
-   "published": "2026-12-04T16:45:37+00:00",
-   "en_title": "v2.79.0 (2026-12-04)",
-   "en_oneliner": "Pydantic AI ships v2.79.0, adding automatic file-format conversion and a media size cap, turning on loop detection and limit wrap-up by default in Coder, plus support for loading user-global instruction files.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T2",
-   "tags": [],
-   "score": 85,
-   "reason": "Published within 6 hours · Relevant to this topic",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 80.8,
-   "prev_rank": 5,
-   "prev_hot_score": 81.6
+   "hot_score": 68.3,
+   "prev_rank": 11,
+   "prev_hot_score": 68.3
   },
   {
    "id": "dbb2285f26a4166af3115c22229b367bca84b54e",
@@ -206,9 +208,30 @@
    "reason": "Published within 24 hours · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.1,
-   "prev_rank": 12,
-   "prev_hot_score": 65.7
+   "hot_score": 64.1,
+   "prev_rank": 13,
+   "prev_hot_score": 64.1
+  },
+  {
+   "id": "a33f038f902eac933bce48ce525c1cfdafc9fd05",
+   "title": "v2.79.0 (2026-12-04)",
+   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+   "source": "Pydantic AI Releases",
+   "source_id": "pydantic-ai-releases",
+   "published": "2026-12-04T16:45:37+00:00",
+   "en_title": "v2.79.0 (2026-12-04)",
+   "en_oneliner": "Pydantic AI ships v2.79.0, adding automatic file-format conversion and a media size cap, turning on loop detection and limit wrap-up by default in Coder, plus support for loading user-global instruction files.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T2",
+   "tags": [],
+   "score": 80,
+   "reason": "Published within 24 hours · Relevant to this topic",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 74.9,
+   "prev_rank": 8,
+   "prev_hot_score": 74.9
   }
  ]
 }

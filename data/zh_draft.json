@@ -7577,12 +7577,6 @@
   "en_title": "Accurate scientific data curation and citation verification with Google Antigravity",
   "en_oneliner": "Antigravity gains scientific-literature tooling that converts papers into structured datasets and checked manuscripts."
  },
- "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps": {
-  "zh_title": "GitHub 将停用 OAuth 与 GitHub Apps 重定向 URI 中的片段",
-  "zh_oneliner": "从 2027 年 2 月 1 日起，回调地址带 URL 片段的 OAuth 授权请求将被拒绝，相关应用需提前去掉片段以免授权中断。",
-  "en_title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-  "en_oneliner": "Starting February 1, 2027, OAuth authorization requests whose callback URLs contain a fragment will be rejected, so affected apps should remove fragments ahead of time to avoid broken sign-ins."
- },
  "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026": {
   "zh_title": "Claude Opus 4.8（fast）于 2026 年 11 月 30 日在 GitHub Copilot 中停用",
   "zh_oneliner": "该模型已从 Copilot 聊天、内联编辑、Ask 与 Agent 模式及代码补全等全部体验中下线，仍在使用的用户需切换到其他模型。",
@@ -7595,47 +7589,11 @@
   "en_title": "Automation and more in GitHub Copilot for JetBrains",
   "en_oneliner": "JetBrains users get automation, a wider set of models, and deeper change review in this Copilot release, alongside smoother settings navigation and steadier chat sessions."
  },
- "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes": {
-  "zh_title": "GitHub Code Quality 启用与停用设置修复",
-  "zh_oneliner": "修复了组织级代码质量设置在各仓库间未能一致生效的问题，避免功能在后台继续运行并产生费用。",
-  "en_title": "GitHub Code Quality enablement and disablement fixes",
-  "en_oneliner": "This fix resolves cases where organization-level Code Quality settings did not apply consistently across repositories, which could leave the feature running in the background and generating charges."
- },
- "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages": {
-  "zh_title": "npm 分阶段发布支持批量审批上架",
-  "zh_oneliner": "包维护者可把多个分阶段版本打包成一批，在一次双因素认证下集中发布，简化多包协同上架流程。",
-  "en_title": "npm batch approval releases for staged packages",
-  "en_oneliner": "Package maintainers can now bundle several staged versions into one batch and release them together under a single two-factor authentication step, simplifying coordinated multi-package releases."
- },
  "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization": {
   "zh_title": "Copilot 代码评审计费将默认归属组织",
   "zh_oneliner": "自 2026 年 12 月 30 日起，未明确计费方式的 Copilot 代码评审将默认记在组织账上，需要保持原有计费方式的用户应提前选择。",
   "en_title": "Copilot code review billing will default to the organization",
   "en_oneliner": "From December 30, 2026, Copilot code reviews for members with a license will be billed to the organization by default unless a billing choice has been set, so users who want to keep the current arrangement should select one in advance."
- },
- "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com": {
-  "zh_title": "GitHub.com 通知将变得更可预测",
-  "zh_oneliner": "GitHub 将从 2026 年 12 月 1 日起用一周时间迁移通知系统，让订阅行为更可预测并修正一些异常表现。",
-  "en_title": "More predictable notifications on GitHub.com",
-  "en_oneliner": "GitHub is migrating its notification system over the course of a week starting December 1, 2026, to make subscriptions more predictable, fix unexpected behavior, and support growing scale."
- },
- "https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview": {
-  "zh_title": "Issue 状态与仓库看板进入公开预览",
-  "zh_oneliner": "仅用开启或关闭已不足以描述 Issue 的进展，新状态能让团队与 Agent 共享同一份上下文，看清哪些事项正在进行、接下来该做什么。",
-  "en_title": "Issue statuses and repository boards are in public preview",
-  "en_oneliner": "Beyond open and closed, the new statuses show teams and agents exactly where each issue stands, so everyone can see what is underway and what comes next."
- },
- "https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack": {
-  "zh_title": "Secret scanning 减少 Slack 密钥误报",
-  "zh_oneliner": "密钥扫描现已降低对 Slack 密钥的误报率，让安全告警更值得跟进。",
-  "en_title": "Secret scanning reduces false positives for Slack",
-  "en_oneliner": "Secret scanning now cuts down on false-positive detections for Slack secrets, making security alerts more worth following up."
- },
- "https://blog.github.com/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats": {
-  "zh_title": "代码覆盖率上传现会标记无效报告格式",
-  "zh_oneliner": "上传代码覆盖率的 Action 现在会校验报告是否为 Cobertura XML 格式，不合规时上传步骤直接失败并在 Actions 日志中说明原因。",
-  "en_title": "Code coverage uploads now flag invalid report formats",
-  "en_oneliner": "The upload-code-coverage action now checks that a coverage report is in Cobertura XML format, failing the upload step and explaining the reason in the Actions log when it is not supported."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-preview.0": {
   "zh_title": "Qwen Code v0.29.2-preview.0 发布",
@@ -7649,23 +7607,11 @@
   "en_title": "v0.26.2",
   "en_oneliner": "This release closes a safety gap: a tool call rejected earlier could be executed again once the approval default was changed."
  },
- "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available": {
-  "zh_title": "GitHub 命令面板重构后正式上线",
-  "zh_oneliner": "历经五年预览，GitHub 重新打造的命令面板正式全面开放，键盘优先的导航与搜索让常用操作更快上手。",
-  "en_title": "The GitHub command palette, rebuilt",
-  "en_oneliner": "After five years in preview, GitHub's rebuilt command palette is now generally available, bringing keyboard-first navigation and search to everyday workflows."
- },
  "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1": {
   "zh_title": "Gemini CLI v0.72.0-preview.1 发布",
   "zh_oneliner": "这是一次补丁版本，把一处修复合入 v0.72.0-preview.0 分支后重新打包发布。",
   "en_title": "Release v0.72.0-preview.1",
   "en_oneliner": "A patch release that cherry-picks a fix onto the v0.72.0-preview.0 branch and ships it as v0.72.0-preview.1."
- },
- "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience": {
-  "zh_title": "GitHub 即将推出平台用量上限，保障客户体验",
-  "zh_oneliner": "GitHub 宣布自 2027 年 1 月 5 日起，对企业与组织的关键功能设置平台用量上限，以保障平台的稳定、可用与性能表现。",
-  "en_title": "Upcoming GitHub platform limits protect the customer experience",
-  "en_oneliner": "From January 5, 2027, GitHub plans caps on core enterprise and organization features to safeguard stability, availability, and performance."
  },
  "https://code.claude.com/docs/en/changelog#2-1-334": {
   "zh_title": "Claude Code 2.1.334",
@@ -7721,12 +7667,6 @@
   "en_title": "OpenAI Agents SDK v1.0.0-alpha.3",
   "en_oneliner": "The Python Agents SDK's v1.0.0-alpha.3 preview brings the Codex CLI agent loop into your Python process."
  },
- "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo": {
-  "zh_title": "GitHub Actions 自 12 月 2 日起默认拦截 pull_request_target 工作流",
-  "zh_oneliner": "12 月 2 日起，未配置放行策略的公开仓库里，pull_request_target 触发的工作流会被 GitHub Actions 默认拦下。",
-  "en_title": "pull_request_target enforcement begins December 2",
-  "en_oneliner": "From December 2, workflows triggered by pull_request_target will be blocked by default in public repositories that have no allow policy configured."
- },
  "https://mistral.ai/news/keyrings-textorca-watermark": {
   "zh_title": "Mistral 发布 Keyrings 与 TextOrca：无损水印与更强检测器",
   "zh_oneliner": "Mistral 推出无失真水印 Keyrings 与检测器 TextOrca，在不牺牲生成质量与多样性的前提下检出水印文本，并兼容推测解码。",
@@ -7763,12 +7703,6 @@
   "en_title": "v2.78.0 (2026-12-02)",
   "en_oneliner": "Pydantic AI ships v2.78.0, letting capability functions hand a workspace to for_run so it can access ctx.workspace."
  },
- "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column": {
-  "zh_title": "Copilot 用量报告新增用户 ID 列",
-  "zh_oneliner": "用量报告在用户名旁新增 user_id 列，每条用量都能对应到具体账号，包括机器人账号。",
-  "en_title": "Usage reports now include a user ID column",
-  "en_oneliner": "Copilot usage reports now add a user_id column next to the username, so each usage entry can be traced to the account behind it, bot accounts included."
- },
  "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {
   "zh_title": "Gemini 4 Live 与 Gemini 4 Live Translate 发布",
   "zh_oneliner": "谷歌推出新一代实时对话功能，支持边聊边翻译，让跨语言交流更自然流畅。",
@@ -7781,12 +7715,6 @@
   "en_title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
   "en_oneliner": "Zhipu's latest model arrives on Mistral's cloud platform with image input and an extra-long context window, plus stronger reasoning."
  },
- "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months": {
-  "zh_title": "账单用量报告 API 仅保留过去 24 个月数据",
-  "zh_oneliner": "GitHub 宣布自 2027 年起，账单用量报告接口只返回近两年的数据，与其他同类接口的保留期保持一致。",
-  "en_title": "Billing usage report API limited to the past 24 months",
-  "en_oneliner": "GitHub says that from 2027, its billing usage report endpoints will only return data from the last two years, matching the retention of similar endpoints."
- },
  "https://devin.ai/blog/devin-gets-a-gpu": {
   "zh_title": "Devin 获得 GPU 支持",
   "zh_oneliner": "Devin 的云虚拟机现已支持 GPU，图形、游戏开发、机器学习与科学计算团队可以直接调用 NVIDIA T4。",
@@ -7798,12 +7726,6 @@
   "zh_oneliner": "LangChain 用自家文档智能体的生产轨迹微调了 GLM 5.3 Flash，基准成绩接近 GPT-6.1 Sol，成本低 83%，现已投入生产使用。",
   "en_title": "Fine-tuning an open model on our docs agent's traces",
   "en_oneliner": "LangChain trained GLM 5.3 Flash on real traces from its docs agent in production, reaching nearly the same benchmark score as GPT-6.1 Sol for 83% less cost, and the model is now serving live traffic."
- },
- "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": {
-  "zh_title": "GitHub AI 用量 REST API 新增按模型拆分 token 统计",
-  "zh_oneliner": "GitHub 的 AI 用量接口现在可以按模型分别返回 token 消耗量，团队能清楚看到每个模型各用了多少 AI 额度。",
-  "en_title": "Per-model token breakdown in the AI usage REST API",
-  "en_oneliner": "GitHub's AI usage API can now return token consumption broken down by model, so teams can see exactly how much AI credit each model used."
  },
  "https://openai.com/index/the-demand-for-frontier-intelligence": {
   "zh_title": "前沿智能的需求",
@@ -7913,12 +7835,6 @@
   "en_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
   "en_oneliner": "AllenAI releases Molmo 3, an open-weight vision-language model that adds 3D spatial skills such as depth estimation, surface orientation, and cross-view pointing, with 4B and 8B versions plus training data and code."
  },
- "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview": {
-  "zh_title": "SHA-256 Git 仓库现已公开预览",
-  "zh_oneliner": "GitHub 开放 SHA-256 仓库公开预览，新仓库可用更安全的哈希算法替代 SHA-1。",
-  "en_title": "SHA-256 Git repositories are now in public preview",
-  "en_oneliner": "GitHub opens public preview for SHA-256 repositories, letting new repos use a more secure hash algorithm instead of SHA-1."
- },
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates": {
   "zh_title": "Gemini API 支持对话中途下达指令",
   "zh_oneliner": "Gemini API 新增对话中途调整指令与工具的能力，开发者可在会话进行中改动设定，无需重新开始。",
@@ -7955,12 +7871,6 @@
   "en_title": "2.1.336",
   "en_oneliner": "Enterprise admins can now configure hooks and a status line centrally in the console, and Claude Code applies them under the organization's policy."
  },
- "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview": {
-  "zh_title": "GitHub 推出聚焦式议题时间线公开预览",
-  "zh_oneliner": "议题页新增聚焦时间线，追踪讨论不用再反复滚动或点加载更多，关键进展一目了然。",
-  "en_title": "Focused issue timeline in public preview",
-  "en_oneliner": "Issues now offer a focused timeline in public preview, so catching up on a discussion no longer means endless scrolling or repeated Load more clicks."
- },
  "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot": {
   "zh_title": "Copilot 新增 17 个服务连接器，覆盖 Azure DevOps 与 Trello 等",
   "zh_oneliner": "Copilot 接入 17 个经 GitHub 验证的 MCP 连接器，Azure DevOps、Trello、Cypress 等服务现可直接连进 Copilot。",
@@ -7978,12 +7888,6 @@
   "zh_oneliner": "Copilot 代码审查现在能在合并前指出拉取请求引入的高风险依赖和许可证合规问题，两项扫描均处于公开预览阶段。",
   "en_title": "Copilot code review: Dependency vulnerability and license compliance scans",
   "en_oneliner": "Copilot code review now spots risky dependencies and license compliance issues in a pull request before merge, with both scans in public preview."
- },
- "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview": {
-  "zh_title": "PR 概览页更新：评论与评审更易浏览",
-  "zh_oneliner": "GitHub 在 PR 概览页加入分支更新与合并队列管理等改进，浏览评论与评审更顺手。",
-  "en_title": "Pull request Overview updates for comments and reviews",
-  "en_oneliner": "GitHub improves the pull request Overview page with branch updates and merge queue management, making comments and reviews easier to scan."
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.174.0": {
   "zh_title": "Codex rust-v0.174.0 发布",
@@ -8033,12 +7937,6 @@
   "en_title": "Understanding the business value of Claude Code",
   "en_oneliner": "A look at how Claude Code pays off for teams — where it saves time and money, and how to judge whether it is worth adopting."
  },
- "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk": {
-  "zh_title": "CodeQL 2.27.5/6 提升检测精度并更新内置 JDK",
-  "zh_oneliner": "GitHub 代码扫描的静态分析引擎 CodeQL 推出 2.27.5 和 2.27.6，检测更准、误报更少，并升级了随附的 JDK。",
-  "en_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-  "en_oneliner": "The 2.27.5 and 2.27.6 releases make CodeQL's findings more accurate with fewer false positives, and refresh the JDK bundled with GitHub's code scanning engine."
- },
  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
   "zh_title": "Ash：为边缘端而生的领先物理 AI 模型",
   "zh_oneliner": "Multiverse Computing 用 CompactifAI 技术把开源机器人模型 π0.5 压缩约六成，推出 Ash-Droid 与 Ash-Libero 两个版本，体积更小、基准分数反而更高，还能在原模型装不下的 Jetson Orin Nano 边缘板上跑起来。",
@@ -8056,12 +7954,6 @@
   "zh_oneliner": "Pydantic AI 发布 v2.79.0，新增文件格式自动转换与媒体体积上限，Coder 默认开启循环检测与上限收尾，并支持加载用户全局指令文件。",
   "en_title": "v2.79.0 (2026-12-04)",
   "en_oneliner": "Pydantic AI ships v2.79.0, adding automatic file-format conversion and a media size cap, turning on loop detection and limit wrap-up by default in Coder, plus support for loading user-global instruction files."
- },
- "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview": {
-  "zh_title": "GitHub 仓库代码覆盖率视图进入公开预览",
-  "zh_oneliner": "GitHub Code Quality 为每个仓库新增代码覆盖率视图，可以直观看到测试覆盖了哪些源代码行，现已公开预览。",
-  "en_title": "Repository code coverage view is now in public preview",
-  "en_oneliner": "GitHub Code Quality now offers a per-repository coverage view showing which lines your tests actually run, now in public preview."
  },
  "https://code.claude.com/docs/en/changelog#2-1-337": {
   "zh_title": "Claude Code 2.1.337 发布",
@@ -8087,16 +7979,10 @@
   "en_title": "Copilot usage metrics API adds user pull request activity",
   "en_oneliner": "The Copilot usage metrics API now adds pull request activity to user-level reporting, with 1-day and 28-day views for enterprises and organizations."
  },
- "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
-  "zh_title": "新注册 GitHub 应用与 OAuth 应用须使用过期用户令牌",
-  "zh_oneliner": "2027 年 1 月 5 日起，新注册的 GitHub App 与 OAuth 应用只支持带有效期的用户访问令牌，此前签发的令牌不受影响。",
-  "en_title": "New GitHub Apps and OAuth apps require expiring user tokens",
-  "en_oneliner": "Starting in early 2027, user tokens for newly created GitHub Apps and OAuth apps must carry an expiry date; tokens already issued keep working as before."
- },
- "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification": {
-  "zh_title": "账单联系邮箱验证功能上线",
-  "zh_oneliner": "组织与企业账号现在可以验证账单联系邮箱，帮助管理员确认该邮箱确实可用。",
-  "en_title": "Billing contact email verification is now available",
-  "en_oneliner": "Organizations and enterprise accounts can now verify their billing contact email addresses, giving admins confirmation that the addresses are reachable."
+ "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience": {
+  "zh_title": "GitHub 即将推出平台用量上限，保障客户体验",
+  "zh_oneliner": "GitHub 宣布自 2027 年 1 月 5 日起，对企业与组织的关键功能设置平台用量上限，以保障平台的稳定、可用与性能表现。",
+  "en_title": "Upcoming GitHub platform limits protect the customer experience",
+  "en_oneliner": "From January 5, 2027, GitHub plans caps on core enterprise and organization features to safeguard stability, availability, and performance."
  }
 }

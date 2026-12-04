@@ -62,7 +62,10 @@
    "name": "GitHub Copilot Changelog",
    "tier": "T1",
    "url": "https://github.blog/changelog/label/copilot/feed/",
-   "category_hint": "agent"
+   "category_hint": "agent",
+   "require_keywords": [
+    "copilot"
+   ]
   },
   {
    "id": "devin-blog",

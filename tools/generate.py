@@ -308,6 +308,8 @@ def _is_excluded(item, cfg, src=None):
     OpenAI×ServiceNow 合作），只查标题不影响摘要里含 workflow 的正当条目。
     单源排除见 src 参数：2026-11-26 起 sources.json 某源可自带
     exclude_keywords / exclude_title_keywords，只对该源生效。
+    单源必含见 src.require_keywords（2026-12-05）：标题+摘要一个
+    必含词都不命中即丢弃，防标签 feed 混入无关平台动态。
     """
     sc = cfg.get("scoring", {})
     title = (item.get("title") or "").lower()
@@ -341,6 +343,18 @@ def _is_excluded(item, cfg, src=None):
         src_title_terms = src.get("exclude_title_keywords") or []
         if src_title_terms:
             if any(t.lower() in title for t in src_title_terms):
+                return True
+        # 单源必含词（2026-12-05 把关）：标签类聚合 feed 的标签过滤并不
+        # 严格——GitHub Copilot 标签 feed 实测 10 条里 6 条完全不提
+        # Copilot（账单、OAuth、代码覆盖率、CodeQL 等平台动态），其中
+        # CodeQL 一条以 95 分冲进日报第 4 与热点第 5。某源配了
+        # require_keywords 后，标题+摘要一个都不命中即丢弃；只对该源
+        # 生效。校验：30 天库内该源 45 条里不提 copilot 的 20 条全是
+        # 平台动态，无一条是真正的 Copilot 更新，误伤为零。
+        req_terms = src.get("require_keywords") or []
+        if req_terms:
+            text = title + " " + (item.get("summary") or "").lower()
+            if not any(t.lower() in text for t in req_terms):
                 return True
     return False
 

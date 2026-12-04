@@ -5,8 +5,8 @@
  "date": "2026年12月05日",
  "date_iso": "2026-12-05",
  "issue": 3,
- "generated_at": "2026-12-04T22:10:28.091948+00:00",
- "summary": "过去 7 天共收录 110 条动态，精选 10 条（主流智能体 8 条、模型发布 2 条）。头条：Qwen Code 发布 v0.29.2。",
+ "generated_at": "2026-12-04T23:54:12.536594+00:00",
+ "summary": "过去 7 天共收录 97 条动态，精选 10 条（主流智能体 8 条、模型发布 2 条）。头条：Qwen Code 发布 v0.29.2。",
  "items": [
   {
    "id": "5429a95aa1395016c928c62d2f2b81fe521af545",
@@ -29,7 +29,7 @@
    "reason": "官方来源 · 涉及模型与智能体",
    "is_new": false,
    "trend": "same",
-   "hot_score": 52.5,
+   "hot_score": 51.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -53,9 +53,9 @@
    "reason": "官方来源 · 涉及智能体与发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 82.4,
-   "prev_rank": 4,
-   "prev_hot_score": 83.2
+   "hot_score": 81.1,
+   "prev_rank": 5,
+   "prev_hot_score": 81.1
   },
   {
    "id": "5eba25451d737db3e803a452aa0bc5820e2355f6",
@@ -78,9 +78,9 @@
    "reason": "官方来源 · 涉及智能体与发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 53.6,
-   "prev_rank": 18,
-   "prev_hot_score": 54.1
+   "hot_score": 52.8,
+   "prev_rank": 19,
+   "prev_hot_score": 52.8
   },
   {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
@@ -103,9 +103,9 @@
    "reason": "官方来源 · 涉及Gemini与工具",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.1,
-   "prev_rank": 8,
-   "prev_hot_score": 73.8
+   "hot_score": 71.9,
+   "prev_rank": 9,
+   "prev_hot_score": 72.0
   },
   {
    "id": "30cf7eb35d27d1e5a6e2ecf6c6ab696a4fb6be15",
@@ -126,32 +126,9 @@
    "reason": "官方来源 · 涉及智能体 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 80.1,
+   "hot_score": 78.8,
    "prev_rank": 6,
-   "prev_hot_score": 80.8
-  },
-  {
-   "id": "ff92ea1a43f36e4f56aeffe7ae97fca3df21ce13",
-   "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-   "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-   "source": "GitHub Copilot Changelog",
-   "source_id": "github-copilot-changelog",
-   "published": "2026-12-04T09:57:29+00:00",
-   "zh_title": "CodeQL 2.27.5/6 提升检测精度并更新内置 JDK",
-   "zh_oneliner": "GitHub 代码扫描的静态分析引擎 CodeQL 推出 2.27.5 和 2.27.6，检测更准、误报更少，并升级了随附的 JDK。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "发布"
-   ],
-   "score": 95,
-   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 84.8,
-   "prev_rank": 3,
-   "prev_hot_score": 85.6
+   "prev_hot_score": 78.8
   },
   {
    "id": "dd96d80960802e7591f3bf80e78f5a3fa86fdd24",
@@ -170,19 +147,19 @@
    "reason": "官方来源 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 92.7,
+   "hot_score": 91.2,
    "prev_rank": 1,
-   "prev_hot_score": 93.5
+   "prev_hot_score": 91.2
   },
   {
-   "id": "4e1167d84fcb68609726a0b156147e09a97fb89c",
-   "title": "2.1.334",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-334",
+   "id": "d770204f33b77d5ee3730e470049d7e193377885",
+   "title": "2.1.335",
+   "link": "https://code.claude.com/docs/en/changelog#2-1-335",
    "source": "Claude Code Changelog",
    "source_id": "claude-code-changelog",
-   "published": "2026-12-01T22:18:52+00:00",
-   "zh_title": "Claude Code 2.1.334",
-   "zh_oneliner": "模型列表超过 25 个时，/model 命令新增搜索框，可按名称与模型 ID 匹配筛选。",
+   "published": "2026-12-03T00:23:43+00:00",
+   "zh_title": "Claude Code 2.1.335 发布",
+   "zh_oneliner": "Claude Code 2.1.335 新增 claude mcp add --web，可从终端把远程 MCP 服务器接为 claude.ai 连接器，并为斜杠命令参数补上 Tab 补全，宽屏全屏下点击文件路径可并排查看文件。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
@@ -194,9 +171,9 @@
    "reason": "官方来源 · 涉及模型与Claude",
    "is_new": false,
    "trend": "same",
-   "hot_score": 46.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 57.9,
+   "prev_rank": 16,
+   "prev_hot_score": 57.9
   },
   {
    "id": "d7c31a933606cbdfee2e991b9224c2903ecc6df5",
@@ -218,9 +195,9 @@
    "reason": "官方来源 · 涉及模型与Hugging Face",
    "is_new": false,
    "trend": "same",
-   "hot_score": 60.1,
-   "prev_rank": 14,
-   "prev_hot_score": 60.7
+   "hot_score": 59.2,
+   "prev_rank": 15,
+   "prev_hot_score": 59.2
   },
   {
    "id": "9d249009f4cc6fda251c3c951c52f0086188a39f",
@@ -241,9 +218,32 @@
    "reason": "官方来源 · 涉及发布 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 88.9,
-   "prev_rank": 2,
-   "prev_hot_score": 89.8
+   "hot_score": 87.5,
+   "prev_rank": 4,
+   "prev_hot_score": 87.6
+  },
+  {
+   "id": "ab223233937cfb7bec83de5f9fabc2fc56d992b6",
+   "title": "v2.4.5",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-04T22:23:13+00:00",
+   "zh_title": "OpenCode v2.4.5 发布",
+   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.5，本次未附详细更新说明。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "发布"
+   ],
+   "score": 90,
+   "reason": "涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 88.7,
+   "prev_rank": 3,
+   "prev_hot_score": 88.8
   }
  ]
 }
