@@ -8002,5 +8002,17 @@
   "zh_oneliner": "GitHub Copilot 的服务间认证正式上线，十月公开预览后转正，基于 Copilot SDK 搭建的服务与智能体可用短期凭证安全调用。",
   "en_title": "GitHub Copilot server-to-server authentication is now generally available",
   "en_oneliner": "Copilot's machine-to-machine login has left preview: services and agents built on its SDK can now authenticate with short-lived credentials."
+ },
+ "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+  "zh_title": "Qwen4-35B-A3B 发布",
+  "zh_oneliner": "通义千问发布 Qwen4 系列新模型 Qwen4-35B-A3B，采用混合专家架构，总参数 350 亿、激活参数 30 亿，权重已在 Hugging Face 开源，支持 Transformers 直接加载。",
+  "en_title": "Qwen/Qwen4-35B-A3B",
+  "en_oneliner": "Qwen has released Qwen4-35B-A3B, a new mixture-of-experts model with 35 billion total parameters and 3 billion activated per inference; its weights are open on Hugging Face and load directly with Transformers."
+ },
+ "https://huggingface.co/blog/qwen4": {
+  "zh_title": "Qwen 4 上线：端侧前沿智能",
+  "zh_oneliner": "Hugging Face 发文介绍 Qwen 4 系列，强调其在端侧设备上的前沿智能表现，开发者可直接在平台上试用与部署。",
+  "en_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "en_oneliner": "Hugging Face introduces the Qwen 4 series, highlighting cutting-edge intelligence running on-device, ready for developers to try and deploy on the platform."
  }
 }
