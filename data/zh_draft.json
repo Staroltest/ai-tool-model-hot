@@ -8056,5 +8056,11 @@
   "zh_oneliner": "Pydantic AI 发布 v2.79.0，新增文件格式自动转换与媒体体积上限，Coder 默认开启循环检测与上限收尾，并支持加载用户全局指令文件。",
   "en_title": "v2.79.0 (2026-12-04)",
   "en_oneliner": "Pydantic AI ships v2.79.0, adding automatic file-format conversion and a media size cap, turning on loop detection and limit wrap-up by default in Coder, plus support for loading user-global instruction files."
+ },
+ "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview": {
+  "zh_title": "GitHub 仓库代码覆盖率视图进入公开预览",
+  "zh_oneliner": "GitHub Code Quality 为每个仓库新增代码覆盖率视图，可以直观看到测试覆盖了哪些源代码行，现已公开预览。",
+  "en_title": "Repository code coverage view is now in public preview",
+  "en_oneliner": "GitHub Code Quality now offers a per-repository coverage view showing which lines your tests actually run, now in public preview."
  }
 }
