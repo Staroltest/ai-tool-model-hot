@@ -8032,5 +8032,11 @@
   "zh_oneliner": "从投入产出角度拆解 Claude Code 如何为团队提效、省成本，帮决策者判断是否值得引入。",
   "en_title": "Understanding the business value of Claude Code",
   "en_oneliner": "A look at how Claude Code pays off for teams — where it saves time and money, and how to judge whether it is worth adopting."
+ },
+ "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk": {
+  "zh_title": "CodeQL 2.27.5/6 提升检测精度并更新内置 JDK",
+  "zh_oneliner": "GitHub 代码扫描的静态分析引擎 CodeQL 推出 2.27.5 和 2.27.6，检测更准、误报更少，并升级了随附的 JDK。",
+  "en_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+  "en_oneliner": "The 2.27.5 and 2.27.6 releases make CodeQL's findings more accurate with fewer false positives, and refresh the JDK bundled with GitHub's code scanning engine."
  }
 }
