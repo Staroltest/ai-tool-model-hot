@@ -8086,5 +8086,17 @@
   "zh_oneliner": "Copilot 用量指标 API 的用户级 1 天与 28 天报告现已纳入拉取请求活动，企业与组织可在每位用户的行数据中查看相关统计。",
   "en_title": "Copilot usage metrics API adds user pull request activity",
   "en_oneliner": "The Copilot usage metrics API now adds pull request activity to user-level reporting, with 1-day and 28-day views for enterprises and organizations."
+ },
+ "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": {
+  "zh_title": "新注册 GitHub 应用与 OAuth 应用须使用过期用户令牌",
+  "zh_oneliner": "2027 年 1 月 5 日起，新注册的 GitHub App 与 OAuth 应用只支持带有效期的用户访问令牌，此前签发的令牌不受影响。",
+  "en_title": "New GitHub Apps and OAuth apps require expiring user tokens",
+  "en_oneliner": "Starting in early 2027, user tokens for newly created GitHub Apps and OAuth apps must carry an expiry date; tokens already issued keep working as before."
+ },
+ "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification": {
+  "zh_title": "账单联系邮箱验证功能上线",
+  "zh_oneliner": "组织与企业账号现在可以验证账单联系邮箱，帮助管理员确认该邮箱确实可用。",
+  "en_title": "Billing contact email verification is now available",
+  "en_oneliner": "Organizations and enterprise accounts can now verify their billing contact email addresses, giving admins confirmation that the addresses are reachable."
  }
 }
