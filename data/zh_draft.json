@@ -8026,5 +8026,11 @@
   "zh_oneliner": "v1.0 预览版第四个 alpha：自定义指令可替换 Codex 基础提示词，新增 JSON Schema 结果校验、工具策略与 MCP 连接等能力，并给出从 v0 迁移的升级指引。",
   "en_title": "OpenAI Agents SDK v1.0.0-alpha.4",
   "en_oneliner": "The fourth v1.0 alpha: custom instructions can replace the Codex base prompt, with JSON Schema answer validation, tool policies, MCP connections, and migration guidance from v0."
+ },
+ "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
+  "zh_title": "理解 Claude Code 的商业价值",
+  "zh_oneliner": "从投入产出角度拆解 Claude Code 如何为团队提效、省成本，帮决策者判断是否值得引入。",
+  "en_title": "Understanding the business value of Claude Code",
+  "en_oneliner": "A look at how Claude Code pays off for teams — where it saves time and money, and how to judge whether it is worth adopting."
  }
 }
