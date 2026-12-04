@@ -8062,5 +8062,11 @@
   "zh_oneliner": "GitHub Code Quality 为每个仓库新增代码覆盖率视图，可以直观看到测试覆盖了哪些源代码行，现已公开预览。",
   "en_title": "Repository code coverage view is now in public preview",
   "en_oneliner": "GitHub Code Quality now offers a per-repository coverage view showing which lines your tests actually run, now in public preview."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-337": {
+  "zh_title": "Claude Code 2.1.337 发布",
+  "zh_oneliner": "Claude Code 2.1.337 新增从 Git 地址直接安装插件的命令，并优化了插件面板滚动、快捷键解绑与进度提示等界面细节。",
+  "en_title": "2.1.337",
+  "en_oneliner": "Claude Code 2.1.337 adds a command to install a plugin straight from a Git address, and polishes interface details such as mod-pane scrolling, keybinding unbinding, and progress spinners."
  }
 }
