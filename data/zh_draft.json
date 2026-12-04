@@ -8014,5 +8014,11 @@
   "zh_oneliner": "Hugging Face 发文介绍 Qwen 4 系列，强调其在端侧设备上的前沿智能表现，开发者可直接在平台上试用与部署。",
   "en_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
   "en_oneliner": "Hugging Face introduces the Qwen 4 series, highlighting cutting-edge intelligence running on-device, ready for developers to try and deploy on the platform."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45": {
+  "zh_title": "Qwen Code TypeScript SDK v0.1.45 发布",
+  "zh_oneliner": "Qwen Code 发布 TypeScript SDK v0.1.45，内置 CLI 0.29.4，方便开发者在自己的项目里直接调用 Qwen Code 的能力。",
+  "en_title": "SDK TypeScript Release v0.1.45",
+  "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.45, bundling CLI 0.29.4 so developers can call on Qwen Code from their own projects."
  }
 }
