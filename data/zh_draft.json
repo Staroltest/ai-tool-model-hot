@@ -8044,5 +8044,11 @@
   "zh_oneliner": "Multiverse Computing 用 CompactifAI 技术把开源机器人模型 π0.5 压缩约六成，推出 Ash-Droid 与 Ash-Libero 两个版本，体积更小、基准分数反而更高，还能在原模型装不下的 Jetson Orin Nano 边缘板上跑起来。",
   "en_title": "Ash: a leading Physical AI model built for the edge",
   "en_oneliner": "Multiverse Computing compressed the open robot model π0.5 by about 60% with its CompactifAI technique, releasing Ash-Droid and Ash-Libero — smaller models that score higher on benchmarks and run on a Jetson Orin Nano edge board where the original does not fit."
+ },
+ "https://openai.com/index/expanding-ai-access-california-government": {
+  "zh_title": "OpenAI 扩大加州政府雇员的 AI 使用权限",
+  "zh_oneliner": "加州符合条件的州及地方机构可免费用 ChatGPT Enterprise，按量费用享五折优惠，并可申请报价。",
+  "en_title": "Expanding AI access for California’s public servants",
+  "en_oneliner": "California state and local agencies that qualify can use ChatGPT Enterprise free of the per-user platform fee, with usage billed at half price, and request a quote."
  }
 }
