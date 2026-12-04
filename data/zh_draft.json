@@ -7978,5 +7978,17 @@
   "zh_oneliner": "Copilot 代码审查现在能在合并前指出拉取请求引入的高风险依赖和许可证合规问题，两项扫描均处于公开预览阶段。",
   "en_title": "Copilot code review: Dependency vulnerability and license compliance scans",
   "en_oneliner": "Copilot code review now spots risky dependencies and license compliance issues in a pull request before merge, with both scans in public preview."
+ },
+ "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview": {
+  "zh_title": "PR 概览页更新：评论与评审更易浏览",
+  "zh_oneliner": "GitHub 在 PR 概览页加入分支更新与合并队列管理等改进，浏览评论与评审更顺手。",
+  "en_title": "Pull request Overview updates for comments and reviews",
+  "en_oneliner": "GitHub improves the pull request Overview page with branch updates and merge queue management, making comments and reviews easier to scan."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0": {
+  "zh_title": "Codex rust-v0.174.0 发布",
+  "zh_oneliner": "Codex 发布 rust-v0.174.0 版本。",
+  "en_title": "rust-v0.174.0",
+  "en_oneliner": "Codex ships rust-v0.174.0."
  }
 }
