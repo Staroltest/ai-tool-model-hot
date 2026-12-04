@@ -8038,5 +8038,11 @@
   "zh_oneliner": "GitHub 代码扫描的静态分析引擎 CodeQL 推出 2.27.5 和 2.27.6，检测更准、误报更少，并升级了随附的 JDK。",
   "en_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
   "en_oneliner": "The 2.27.5 and 2.27.6 releases make CodeQL's findings more accurate with fewer false positives, and refresh the JDK bundled with GitHub's code scanning engine."
+ },
+ "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+  "zh_title": "Ash：为边缘端而生的领先物理 AI 模型",
+  "zh_oneliner": "Multiverse Computing 用 CompactifAI 技术把开源机器人模型 π0.5 压缩约六成，推出 Ash-Droid 与 Ash-Libero 两个版本，体积更小、基准分数反而更高，还能在原模型装不下的 Jetson Orin Nano 边缘板上跑起来。",
+  "en_title": "Ash: a leading Physical AI model built for the edge",
+  "en_oneliner": "Multiverse Computing compressed the open robot model π0.5 by about 60% with its CompactifAI technique, releasing Ash-Droid and Ash-Libero — smaller models that score higher on benchmarks and run on a Jetson Orin Nano edge board where the original does not fit."
  }
 }
