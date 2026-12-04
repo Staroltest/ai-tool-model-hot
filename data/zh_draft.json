@@ -8080,5 +8080,11 @@
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.5，本次未附详细更新说明。",
   "en_title": "v2.4.5",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.4.5, with no detailed release notes attached this time."
+ },
+ "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports": {
+  "zh_title": "Copilot 用量指标 API 新增用户拉取请求活动数据",
+  "zh_oneliner": "Copilot 用量指标 API 的用户级 1 天与 28 天报告现已纳入拉取请求活动，企业与组织可在每位用户的行数据中查看相关统计。",
+  "en_title": "Copilot usage metrics API adds user pull request activity",
+  "en_oneliner": "The Copilot usage metrics API now adds pull request activity to user-level reporting, with 1-day and 28-day views for enterprises and organizations."
  }
 }
