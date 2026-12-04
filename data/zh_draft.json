@@ -8074,5 +8074,11 @@
   "zh_oneliner": "汇总 11 月随 VS Code 四个版本陆续上线的 Copilot 更新，回顾本月新增的能力与改进。",
   "en_title": "GitHub Copilot in VS Code, November 2026 releases",
   "en_oneliner": "A roundup of the Copilot updates that shipped with four VS Code releases through November, recapping the month's new capabilities and improvements."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.4.5": {
+  "zh_title": "OpenCode v2.4.5 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.5，本次未附详细更新说明。",
+  "en_title": "v2.4.5",
+  "en_oneliner": "Open-source terminal agent OpenCode ships v2.4.5, with no detailed release notes attached this time."
  }
 }
