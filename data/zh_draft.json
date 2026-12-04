@@ -7972,5 +7972,11 @@
   "zh_oneliner": "Amp 的智能体 Orbs 现在可以替用户上网办事：订购印有公司标志的名片、制作贺卡，或创建与生产环境完全隔离的测试账号。",
   "en_title": "Web Use in Orbs",
   "en_oneliner": "Amp's Orbs can now browse the web on your behalf — ordering branded business cards, preparing holiday cards, or spinning up test accounts fully isolated from production."
+ },
+ "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans": {
+  "zh_title": "Copilot 代码审查新增依赖漏洞与许可证合规扫描",
+  "zh_oneliner": "Copilot 代码审查现在能在合并前指出拉取请求引入的高风险依赖和许可证合规问题，两项扫描均处于公开预览阶段。",
+  "en_title": "Copilot code review: Dependency vulnerability and license compliance scans",
+  "en_oneliner": "Copilot code review now spots risky dependencies and license compliance issues in a pull request before merge, with both scans in public preview."
  }
 }
