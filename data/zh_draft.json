@@ -7990,5 +7990,17 @@
   "zh_oneliner": "Codex 发布 rust-v0.174.0 版本。",
   "en_title": "rust-v0.174.0",
   "en_oneliner": "Codex ships rust-v0.174.0."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4": {
+  "zh_title": "Qwen Code v0.29.4 发布",
+  "zh_oneliner": "托管 Agent 的内部监听支持原生 TLS 与双向 TLS，Web Shell 迎来任务建议，ACP 会话默认走事件总线内核，守护进程间还可通过链接授权互相启动子会话。",
+  "en_title": "Release v0.29.4",
+  "en_oneliner": "The managed agent's internal listener gains native and mutual TLS, Web Shell adds task suggestions, ACP sessions now use the event-bus kernel as the default runtime, and daemons can authorize each other to launch sub-sessions via link grants."
+ },
+ "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available": {
+  "zh_title": "GitHub Copilot 服务间认证正式可用",
+  "zh_oneliner": "GitHub Copilot 的服务间认证正式上线，十月公开预览后转正，基于 Copilot SDK 搭建的服务与智能体可用短期凭证安全调用。",
+  "en_title": "GitHub Copilot server-to-server authentication is now generally available",
+  "en_oneliner": "Copilot's machine-to-machine login has left preview: services and agents built on its SDK can now authenticate with short-lived credentials."
  }
 }
