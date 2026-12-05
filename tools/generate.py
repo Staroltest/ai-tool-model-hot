@@ -4787,6 +4787,13 @@ def main():
             _add_sitemap(_fn, today_iso)
     for _l, slug, _n in tag_counts:
         _add_sitemap("topics/" + slug + ".html", today_iso)
+    # 主题页磁盘兜底：标签无 live 条目时主题页不再重写，但旧文件仍在磁盘上
+    # 且仍有详情页链接到它；磁盘扫描补入 sitemap，否则 geo-audit 报漏页
+    for _topics_dir, _prefix in ((topics_dir, "topics/"), (en_topics_dir, "en/topics/")):
+        if os.path.isdir(_topics_dir):
+            for _fn in sorted(os.listdir(_topics_dir)):
+                if _fn.endswith(".html"):
+                    _add_sitemap(_prefix + _fn, today_iso)
     _pub_dates = {}
     for _it in live:
         _pub_dates[_it["id"]] = _it["_pub"].astimezone(CST).date().isoformat()
