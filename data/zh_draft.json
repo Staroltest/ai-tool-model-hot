@@ -7984,5 +7984,23 @@
   "zh_oneliner": "GitHub 宣布自 2027 年 1 月 5 日起，对企业与组织的关键功能设置平台用量上限，以保障平台的稳定、可用与性能表现。",
   "en_title": "Upcoming GitHub platform limits protect the customer experience",
   "en_oneliner": "From January 5, 2027, GitHub plans caps on core enterprise and organization features to safeguard stability, availability, and performance."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5": {
+  "zh_title": "Qwen Code v0.29.5 发布",
+  "zh_oneliner": "Qwen Code 0.29.5 带来会话级 JavaScript REPL 工具模式，同一会话内的多次调用共享一个 QuickJS 运行时；托管智能体会话还可启用受限 Shell 配置来隔离命令执行。",
+  "en_title": "Release v0.29.5",
+  "en_oneliner": "Qwen Code 0.29.5 adds a session-scoped JavaScript REPL tool mode that shares one QuickJS runtime across calls in a live session, plus a confined shell option that isolates commands in hosted agent sessions."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.46",
+  "zh_oneliner": "TypeScript SDK 同步到 v0.1.46，内置的命令行工具更新到 0.29.5。",
+  "en_title": "SDK TypeScript Release v0.1.46",
+  "en_oneliner": "The TypeScript SDK reaches v0.1.46, bundling CLI version 0.29.5."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5": {
+  "zh_title": "Qwen Code 桌面版 v0.29.5",
+  "zh_oneliner": "桌面版同步到 0.29.5，旧版转录渲染器的请求改走代理与 npm 镜像缓存，会话技能也向托管智能体公开了调用接口。",
+  "en_title": "Qwen Code Desktop v0.29.5",
+  "en_oneliner": "Qwen Code Desktop reaches 0.29.5, routing legacy transcript renderer fetches through a proxy and npm mirror cache, and exposing Session Skills to managed agents."
  }
 }
