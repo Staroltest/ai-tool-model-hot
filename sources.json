@@ -61,7 +61,7 @@
    "id": "github-copilot-changelog",
    "name": "GitHub Copilot Changelog",
    "tier": "T1",
-   "url": "https://github.blog/changelog/label/copilot/feed/",
+   "url": "https://blog.github.com/changelog/feed/",
    "category_hint": "agent",
    "require_keywords": [
     "copilot"
@@ -129,7 +129,7 @@
   {
    "id": "opencode-releases",
    "name": "OpenCode Releases",
-   "url": "https://github.com/sst/opencode/releases.atom",
+   "url": "https://github.com/anomalyco/opencode/releases.atom",
    "tier": "T2",
    "category_hint": "agent"
   },
