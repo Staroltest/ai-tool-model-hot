@@ -1,58 +1,60 @@
 {
  "kind": "daily",
- "key": "2026-12-06",
- "label": "2026年12月06日",
- "date": "2026年12月06日",
- "date_iso": "2026-12-06",
- "issue": 20,
- "generated_at": "2026-12-05T22:10:26.651400+00:00",
- "summary": "过去 24 小时共收录 2 条动态，精选 2 条（主流智能体 2 条）。头条：OpenCode v2.4.5 发布。",
+ "key": "2026-12-07",
+ "label": "2026年12月07日",
+ "date": "2026年12月07日",
+ "date_iso": "2026-12-07",
+ "issue": 21,
+ "generated_at": "2026-12-06T22:10:15.157139+00:00",
+ "summary": "过去 24 小时共收录 3 条动态，精选 2 条（主流智能体 2 条）。头条：Qwen Code v0.29.5 发布。",
  "items": [
   {
-   "id": "ab223233937cfb7bec83de5f9fabc2fc56d992b6",
-   "title": "v2.4.5",
-   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
-   "source": "OpenCode Releases",
-   "source_id": "opencode-releases",
-   "published": "2026-12-04T22:23:13+00:00",
-   "zh_title": "OpenCode v2.4.5 发布",
-   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.5，本次未附详细更新说明。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
-   "tags": [
-    "发布"
-   ],
-   "score": 85,
-   "reason": "涉及发布 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 68.1,
-   "prev_rank": 3,
-   "prev_hot_score": 77.6
-  },
-  {
-   "id": "f0140765b5465893cadd8bc2303fba334e2cb986",
-   "title": "Copilot usage metrics API adds user pull request activity",
-   "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-   "source": "GitHub Copilot Changelog",
-   "source_id": "github-copilot-changelog",
-   "published": "2026-12-04T22:38:42+00:00",
-   "zh_title": "Copilot 用量指标 API 新增用户拉取请求活动数据",
-   "zh_oneliner": "Copilot 用量指标 API 的用户级 1 天与 28 天报告现已纳入拉取请求活动，企业与组织可在每位用户的行数据中查看相关统计。",
+   "id": "7a2b1010ef7b120e9f294c53075bc8191aa3fe68",
+   "title": "Release v0.29.5",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-06T15:14:00+00:00",
+   "zh_title": "Qwen Code v0.29.5 发布",
+   "zh_oneliner": "Qwen Code 0.29.5 带来会话级 JavaScript REPL 工具模式，同一会话内的多次调用共享一个 QuickJS 运行时；托管智能体会话还可启用受限 Shell 配置来隔离命令执行。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
    "tags": [
-    "API"
+    "智能体",
+    "发布",
+    "工具"
    ],
-   "score": 85,
-   "reason": "官方来源 · 涉及API · 24 小时内发布",
+   "score": 100,
+   "reason": "官方来源 · 涉及智能体与发布 · 24 小时内发布",
+   "is_new": false,
+   "trend": "up",
+   "hot_score": 93.8,
+   "prev_rank": 3,
+   "prev_hot_score": 99.6
+  },
+  {
+   "id": "2bd15cf1ab3ea06f93f0b650df613048539f36a3",
+   "title": "SDK TypeScript Release v0.1.46",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-06T15:36:43+00:00",
+   "zh_title": "Qwen Code SDK TypeScript v0.1.46",
+   "zh_oneliner": "TypeScript SDK 同步到 v0.1.46，内置的命令行工具更新到 0.29.5。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.3,
+   "hot_score": 89.4,
    "prev_rank": 2,
-   "prev_hot_score": 77.8
+   "prev_hot_score": 99.9
   }
  ]
 }
