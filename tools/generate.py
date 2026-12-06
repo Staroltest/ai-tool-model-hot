@@ -381,13 +381,17 @@ def score(item, cfg, now):
     # 访谈/随笔/隐私开关/展示文混进日报；标题既无版本号/发布动词/模型名+版本，
     # 又无模型家族名与智能体产品名时，视为无发布信号）：
     title_l = title.lower()
+    # 窄口径试行豁免（2026-12-07）：标题含 deep agent / langsmith 的帖子
+    # 是 LangChain 自家产品的功能发布，不扣无发布信号分；只按标题短语
+    # 匹配，全库 11 条命中且全部来自 LangChain Blog，无其他源误伤。
+    exempt = any(p in title_l for p in ("deep agent", "langsmith"))
     has_release_signal = (
         _RELEASE_TITLE_RE.search(title)
         or _MODEL_RELEASE_RE.search(title)
         or _MODEL_FAMILY_RE.search(title)
         or any(name in title_l for name in _AGENT_PRODUCT_NAMES)
     )
-    if not has_release_signal:
+    if not has_release_signal and not exempt:
         total -= sc.get("no_release_penalty", 0)
     return max(0, min(100, total))
 
