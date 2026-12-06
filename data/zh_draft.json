@@ -8002,5 +8002,11 @@
   "zh_oneliner": "桌面版同步到 0.29.5，旧版转录渲染器的请求改走代理与 npm 镜像缓存，会话技能也向托管智能体公开了调用接口。",
   "en_title": "Qwen Code Desktop v0.29.5",
   "en_oneliner": "Qwen Code Desktop reaches 0.29.5, routing legacy transcript renderer fetches through a proxy and npm mirror cache, and exposing Session Skills to managed agents."
+ },
+ "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents": {
+  "zh_title": "工单系统对智能体为何出奇有效",
+  "zh_oneliner": "LangChain 创始人 Harrison Chase 探讨工单系统为何能让智能体高效协作，关键在于工单由谁创建、由谁执行。",
+  "en_title": "The unreasonable effectiveness of ticketing systems for agents",
+  "en_oneliner": "LangChain founder Harrison Chase explores why ticketing systems help agents collaborate efficiently, and how it hinges on who creates the tickets and who carries them out."
  }
 }
