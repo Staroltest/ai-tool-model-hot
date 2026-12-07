@@ -8014,5 +8014,11 @@
   "zh_oneliner": "Cursor 的云端智能体默认支持多人协作与实时指挥，可接入 Slack、Teams、Linear、GitHub 与 Jira，以团队服务账号身份运行并区分每位成员的操作。",
   "en_title": "Multiplayer Agents Everywhere you Work",
   "en_oneliner": "Cursor's Cloud Agents now support multiplayer teamwork and live steering by default, plugging into Slack, Teams, Linear, GitHub and Jira as team service accounts that attribute each member's actions."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1": {
+  "zh_title": "Gemini CLI v0.72.1 发布",
+  "zh_oneliner": "Gemini CLI 推出 v0.72.1 补丁版本，在 v0.72.0 基础上合入一处修复，版本号小幅递进。",
+  "en_title": "Release v0.72.1",
+  "en_oneliner": "Gemini CLI ships v0.72.1, a patch release that folds one fix into v0.72.0 and bumps the version number slightly."
  }
 }
