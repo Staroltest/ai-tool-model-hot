@@ -8056,5 +8056,11 @@
   "zh_oneliner": "执行器现在会把 DOCKER_HOST 这类环境变量交给沙箱命令与命令钩子，创建或恢复会话时给 Sandbox 传 inherit_env=\"all\" 即可开启。",
   "en_title": "OpenAI Agents SDK v1.0.0-alpha.5",
   "en_oneliner": "The executor now exposes variables like DOCKER_HOST to sandbox commands and command hooks; pass inherit_env=\"all\" when creating or restoring a Sandbox session."
+ },
+ "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027": {
+  "zh_title": "Google 与 Kaggle 联合推出全新 AI 评估强化课程",
+  "zh_oneliner": "Google 与 Kaggle 联合开设一门 AI 评估强化课，2027 年 1 月开课，系统讲授如何评测 AI 系统的表现。",
+  "en_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "en_oneliner": "Google and Kaggle are launching a joint AI Evaluation Intensive, starting in January 2027, teaching how to systematically assess AI system performance."
  }
 }
