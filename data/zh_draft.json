@@ -8032,5 +8032,11 @@
   "zh_oneliner": "Hugging Face 公开了一套为 Inkling 2 Mini 等开源模型训练的轻量适配器，让模型在 Pi、Codex CLI 等智能体工具里少走弯路、少耗 token，训练方法与配方也一并开源。",
   "en_title": "Harness Adapters for All, Now!",
   "en_oneliner": "Hugging Face released lightweight adapters trained for open-weight models like Inkling 2 Mini, helping them work more smoothly inside agent harnesses such as Pi and Codex CLI while using fewer tokens, with the training recipes open-sourced as well."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6": {
+  "zh_title": "Qwen Code v0.29.6 发布",
+  "zh_oneliner": "本轮主打托管 Harness 的稳固与提速：扩展子代理可声明带编译期校验的轮次上限，失效会话的排队提示立即关闭，会话目录扫描与冷恢复更快，VS Code 伴侣与桌面 RPM 打包也有一批修复。",
+  "en_title": "Release v0.29.6",
+  "en_oneliner": "This round focuses on making Hosted Harness steadier and faster: extension subagents can declare a compile-time-checked turn cap, queued prompts from dead sessions close at once, session catalog scanning and cold restore get quicker, and the VS Code companion and desktop RPM packaging pick up a batch of fixes."
  }
 }
