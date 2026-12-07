@@ -8008,5 +8008,11 @@
   "zh_oneliner": "LangChain 创始人 Harrison Chase 探讨工单系统为何能让智能体高效协作，关键在于工单由谁创建、由谁执行。",
   "en_title": "The unreasonable effectiveness of ticketing systems for agents",
   "en_oneliner": "LangChain founder Harrison Chase explores why ticketing systems help agents collaborate efficiently, and how it hinges on who creates the tickets and who carries them out."
+ },
+ "https://cursor.com/changelog/multiplayer-slack": {
+  "zh_title": "Cursor 云端智能体全面支持多人协作",
+  "zh_oneliner": "Cursor 的云端智能体默认支持多人协作与实时指挥，可接入 Slack、Teams、Linear、GitHub 与 Jira，以团队服务账号身份运行并区分每位成员的操作。",
+  "en_title": "Multiplayer Agents Everywhere you Work",
+  "en_oneliner": "Cursor's Cloud Agents now support multiplayer teamwork and live steering by default, plugging into Slack, Teams, Linear, GitHub and Jira as team service accounts that attribute each member's actions."
  }
 }
