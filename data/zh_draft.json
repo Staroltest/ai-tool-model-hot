@@ -8026,5 +8026,11 @@
   "zh_oneliner": "Devin 推出红队测试功能并全面开放：自主智能体像攻击者一样探测线上系统，逐一验证发现的问题，并直接提交修复代码的拉取请求。",
   "en_title": "Introducing Devin Red Teaming: Attack Yourself First",
   "en_oneliner": "Devin's Red Teaming is now generally available: autonomous agents probe live systems the way attackers would, confirm every issue they find, and file pull requests carrying the fixes."
+ },
+ "https://huggingface.co/blog/harness-adapters-for-all": {
+  "zh_title": "Harness Adapter 全面开放，人人都能用",
+  "zh_oneliner": "Hugging Face 公开了一套为 Inkling 2 Mini 等开源模型训练的轻量适配器，让模型在 Pi、Codex CLI 等智能体工具里少走弯路、少耗 token，训练方法与配方也一并开源。",
+  "en_title": "Harness Adapters for All, Now!",
+  "en_oneliner": "Hugging Face released lightweight adapters trained for open-weight models like Inkling 2 Mini, helping them work more smoothly inside agent harnesses such as Pi and Codex CLI while using fewer tokens, with the training recipes open-sourced as well."
  }
 }

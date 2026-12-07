@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-08",
  "site": "https://ai-tool-model-hot.pages.dev",
  "summary": {
   "total": 11,
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 1007 条 URL，磁盘 1004 个 HTML 页全部在列"
+   "detail": "共 1009 条 URL，磁盘 1006 个 HTML 页全部在列"
   },
   {
    "key": "llms",
@@ -72,7 +72,7 @@
    "key": "feed",
    "label": "feed.xml 正常",
    "status": "pass",
-   "detail": "RSS 2.0 正常，中英各含 7 / 7 条"
+   "detail": "RSS 2.0 正常，中英各含 8 / 8 条"
   }
  ]
 }
