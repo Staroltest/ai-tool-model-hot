@@ -8020,5 +8020,11 @@
   "zh_oneliner": "Gemini CLI 推出 v0.72.1 补丁版本，在 v0.72.0 基础上合入一处修复，版本号小幅递进。",
   "en_title": "Release v0.72.1",
   "en_oneliner": "Gemini CLI ships v0.72.1, a patch release that folds one fix into v0.72.0 and bumps the version number slightly."
+ },
+ "https://devin.ai/blog/red-teaming": {
+  "zh_title": "Devin 红队测试正式上线：先让智能体攻击自己",
+  "zh_oneliner": "Devin 推出红队测试功能并全面开放：自主智能体像攻击者一样探测线上系统，逐一验证发现的问题，并直接提交修复代码的拉取请求。",
+  "en_title": "Introducing Devin Red Teaming: Attack Yourself First",
+  "en_oneliner": "Devin's Red Teaming is now generally available: autonomous agents probe live systems the way attackers would, confirm every issue they find, and file pull requests carrying the fixes."
  }
 }
