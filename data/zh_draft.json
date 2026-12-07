@@ -8038,5 +8038,17 @@
   "zh_oneliner": "本轮主打托管 Harness 的稳固与提速：扩展子代理可声明带编译期校验的轮次上限，失效会话的排队提示立即关闭，会话目录扫描与冷恢复更快，VS Code 伴侣与桌面 RPM 打包也有一批修复。",
   "en_title": "Release v0.29.6",
   "en_oneliner": "This round focuses on making Hosted Harness steadier and faster: extension subagents can declare a compile-time-checked turn cap, queued prompts from dead sessions close at once, session catalog scanning and cold restore get quicker, and the VS Code companion and desktop RPM packaging pick up a batch of fixes."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.47 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.47，内置命令行工具 0.29.6 版本。",
+  "en_title": "SDK TypeScript Release v0.1.47",
+  "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.47, shipping with CLI version 0.29.6 built in."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.6": {
+  "zh_title": "Qwen Code Desktop v0.29.6 发布",
+  "zh_oneliner": "Qwen Code 桌面版更新到 v0.29.6，托管智能体的轮次上限与提示词投递得到优化。",
+  "en_title": "Qwen Code Desktop v0.29.6",
+  "en_oneliner": "Qwen Code Desktop updates to v0.29.6, improving turn limits and prompt delivery for managed agents."
  }
 }
