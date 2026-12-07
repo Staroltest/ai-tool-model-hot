@@ -5,32 +5,9 @@
  "date": "2026年12月08日",
  "date_iso": "2026-12-08",
  "issue": 22,
- "generated_at": "2026-12-07T22:10:36.276779+00:00",
- "summary": "过去 24 小时共收录 11 条动态，精选 6 条（主流智能体 6 条）。头条：Devin 红队测试正式上线：先让智能体攻击自己。",
+ "generated_at": "2026-12-07T23:43:35.272055+00:00",
+ "summary": "过去 24 小时共收录 10 条动态，精选 6 条（主流智能体 6 条）。头条：Qwen Code v0.29.6 发布。",
  "items": [
-  {
-   "id": "ca91497a29e60f8c9f93a08624db1170e6a1ffeb",
-   "title": "Introducing Devin Red Teaming: Attack Yourself First",
-   "link": "https://devin.ai/blog/red-teaming",
-   "source": "Devin Blog",
-   "source_id": "devin-blog",
-   "published": "2026-12-07T17:00:00+00:00",
-   "zh_title": "Devin 红队测试正式上线：先让智能体攻击自己",
-   "zh_oneliner": "Devin 推出红队测试功能并全面开放：自主智能体像攻击者一样探测线上系统，逐一验证发现的问题，并直接提交修复代码的拉取请求。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "智能体"
-   ],
-   "score": 100,
-   "reason": "官方来源 · 涉及智能体 · 6 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 95.3,
-   "prev_rank": 3,
-   "prev_hot_score": 95.7
-  },
   {
    "id": "a46d7b53eb295de83a98ef99a04266370aa1c3ea",
    "title": "Release v0.29.6",
@@ -49,35 +26,12 @@
     "发布"
    ],
    "score": 100,
-   "reason": "官方来源 · 涉及模型与智能体 · 6 小时内发布",
+   "reason": "官方来源 · 涉及模型与智能体 · 24 小时内发布",
    "is_new": true,
-   "trend": "same",
-   "hot_score": 94.6,
+   "trend": "up",
+   "hot_score": 93.3,
    "prev_rank": 6,
-   "prev_hot_score": 95.1
-  },
-  {
-   "id": "48b5c419929ea980cbd0f602f3f4195f0de8bd71",
-   "title": "SDK TypeScript Release v0.1.47",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-07T16:47:03+00:00",
-   "zh_title": "Qwen Code SDK TypeScript v0.1.47 发布",
-   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.47，内置命令行工具 0.29.6 版本。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "发布"
-   ],
-   "score": 100,
-   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 95.1,
-   "prev_rank": 5,
-   "prev_hot_score": 95.5
+   "prev_hot_score": 94.6
   },
   {
    "id": "3a0d12dfa8d745173b2cd410a93559d2a22f8ab6",
@@ -98,9 +52,9 @@
    "reason": "官方来源 · 涉及智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 97.2,
+   "hot_score": 95.8,
    "prev_rank": 2,
-   "prev_hot_score": 97.6
+   "prev_hot_score": 97.2
   },
   {
    "id": "725b40ecda9cfc4a5a61b997986669424c865bac",
@@ -121,9 +75,55 @@
    "reason": "官方来源 · 涉及模型 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 99.3,
+   "hot_score": 97.9,
    "prev_rank": 1,
-   "prev_hot_score": 99.8
+   "prev_hot_score": 99.3
+  },
+  {
+   "id": "ca91497a29e60f8c9f93a08624db1170e6a1ffeb",
+   "title": "Introducing Devin Red Teaming: Attack Yourself First",
+   "link": "https://devin.ai/blog/red-teaming",
+   "source": "Devin Blog",
+   "source_id": "devin-blog",
+   "published": "2026-12-07T17:00:00+00:00",
+   "zh_title": "Devin 红队测试正式上线：先让智能体攻击自己",
+   "zh_oneliner": "Devin 推出红队测试功能并全面开放：自主智能体像攻击者一样探测线上系统，逐一验证发现的问题，并直接提交修复代码的拉取请求。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "智能体"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及智能体 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 89.2,
+   "prev_rank": 3,
+   "prev_hot_score": 95.3
+  },
+  {
+   "id": "48b5c419929ea980cbd0f602f3f4195f0de8bd71",
+   "title": "SDK TypeScript Release v0.1.47",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-07T16:47:03+00:00",
+   "zh_title": "Qwen Code SDK TypeScript v0.1.47 发布",
+   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.47，内置命令行工具 0.29.6 版本。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 89.1,
+   "prev_rank": 5,
+   "prev_hot_score": 95.1
   },
   {
    "id": "d2bec29511143c12936e6472c6e736179fdb86a0",
@@ -145,9 +145,9 @@
    "reason": "涉及Gemini与发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 79.8,
+   "hot_score": 78.7,
    "prev_rank": 7,
-   "prev_hot_score": 80.2
+   "prev_hot_score": 79.8
   }
  ]
 }
