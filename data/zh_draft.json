@@ -8050,5 +8050,11 @@
   "zh_oneliner": "Qwen Code 桌面版更新到 v0.29.6，托管智能体的轮次上限与提示词投递得到优化。",
   "en_title": "Qwen Code Desktop v0.29.6",
   "en_oneliner": "Qwen Code Desktop updates to v0.29.6, improving turn limits and prompt delivery for managed agents."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5": {
+  "zh_title": "OpenAI Agents SDK v1.0.0-alpha.5",
+  "zh_oneliner": "执行器现在会把 DOCKER_HOST 这类环境变量交给沙箱命令与命令钩子，创建或恢复会话时给 Sandbox 传 inherit_env=\"all\" 即可开启。",
+  "en_title": "OpenAI Agents SDK v1.0.0-alpha.5",
+  "en_oneliner": "The executor now exposes variables like DOCKER_HOST to sandbox commands and command hooks; pass inherit_env=\"all\" when creating or restoring a Sandbox session."
  }
 }
