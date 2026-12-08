@@ -8098,5 +8098,35 @@
   "zh_oneliner": "用 Rust 重写的 OpenCode 终端客户端发布预览版，界面与操作与原版 TUI 一致，自带服务端，开箱即用。",
   "en_title": "opencode-native 0.1.0-preview.2",
   "en_oneliner": "A Rust-based terminal client for OpenCode ships as a preview, mirroring the original TUI's look and feel while bundling the server for out-of-the-box use."
+ },
+ "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+  "zh_title": "Nano Banana 3 让图像创作实现更精准的控制",
+  "zh_oneliner": "谷歌发布新一代图像模型 Nano Banana 3，主打更精准的分步编辑与细节控制。",
+  "en_title": "Nano Banana 3 brings precise creative control to your images",
+  "en_oneliner": "Google's new image model Nano Banana 3 offers finer step-by-step editing and more precise creative control."
+ },
+ "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": {
+  "zh_title": "在搜索中用 Nano Banana 3 创建和编辑图片",
+  "zh_oneliner": "谷歌搜索接入 Nano Banana 3，用户可直接在搜索里生成和编辑图片，还支持透明背景。",
+  "en_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "en_oneliner": "Google Search now lets you generate and edit images with Nano Banana 3, including transparent backgrounds."
+ },
+ "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
+  "zh_title": "用 Google Analytics 的 Ask Advisor 复盘 2026、规划 2027",
+  "zh_oneliner": "谷歌分析推出 Ask Advisor，用对话式 Gemini 洞察帮你复盘 2026 年表现、诊断问题。",
+  "en_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "en_oneliner": "Google Analytics' Ask Advisor uses conversational Gemini insights to review your 2026 results and diagnose performance before you plan 2027."
+ },
+ "https://www.langchain.com/blog/building-persistent-agents": {
+  "zh_title": "构建持久化智能体",
+  "zh_oneliner": "LangChain 分享如何设计、观察与治理长期运行、持续改进的持久化智能体。",
+  "en_title": "Building Persistent Agents",
+  "en_oneliner": "LangChain explains how to design, observe, and govern persistent agents that keep working toward goals over time."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7": {
+  "zh_title": "Qwen Code v0.29.7 发布",
+  "zh_oneliner": "Qwen Code 发布 v0.29.7，大体积 Hook 输入改为分块或外部引用，临时运行器管理器新增远程控制能力。",
+  "en_title": "Release v0.29.7",
+  "en_oneliner": "Qwen Code v0.29.7 chunks large Hook inputs over 60 KiB and gives the ephemeral runner manager remote control."
  }
 }
