@@ -8134,5 +8134,11 @@
   "zh_oneliner": "TypeScript SDK v0.1.48 发布，内含 CLI 0.29.3 到 0.29.7 的打包版本，可直接在 TypeScript 项目中集成调用。",
   "en_title": "SDK TypeScript Release v0.1.48",
   "en_oneliner": "The TypeScript SDK v0.1.48 is out, bundling CLI versions 0.29.3 through 0.29.7 for direct use in TypeScript projects."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7-preview.0": {
+  "zh_title": "Qwen Code v0.29.7-preview.0 发布",
+  "zh_oneliner": "Qwen Code 推出 v0.29.7 预览版，托管代理的大体积 Hook 输入改为分块处理，并为临时运行器管理加入远程 SSH Docker 控制。",
+  "en_title": "Release v0.29.7-preview.0",
+  "en_oneliner": "Qwen Code ships v0.29.7 preview, chunking large hosted-hook inputs for managed agents and adding remote SSH Docker control for short-lived runner setups."
  }
 }
