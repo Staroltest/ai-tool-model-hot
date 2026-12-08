@@ -8080,5 +8080,17 @@
   "zh_oneliner": "Anthropic 工程师分享他们把一个想法一步步做成可用 AI 智能体的做法与经验。",
   "en_title": "How Anthropic's engineers turn ideas into AI agents",
   "en_oneliner": "Anthropic engineers share how they turn an idea step by step into a working AI agent, and what they learned along the way."
+ },
+ "https://openai.com/index/millennium-expands-openai-access": {
+  "zh_title": "Millennium 扩大 OpenAI 模型与专家资源接入",
+  "zh_oneliner": "投资公司 Millennium 与 OpenAI 签署多年协议，扩大 ChatGPT 与 Codex 的内部使用范围，OpenAI 工程师将继续与其团队合作。",
+  "en_title": "Millennium expands access to OpenAI models and expertise",
+  "en_oneliner": "Investment firm Millennium signed a multiyear agreement with OpenAI to expand internal access to ChatGPT and Codex, with OpenAI engineers continuing to work alongside its teams."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1": {
+  "zh_title": "opencode-native 0.1.0-preview.1 发布",
+  "zh_oneliner": "OpenCode 推出 Rust 编写的全新终端客户端 opencode-native，外观与操作与原版 TUI 一致，共用同一服务器并随下载一并提供，目前为预览版。",
+  "en_title": "opencode-native 0.1.0-preview.1",
+  "en_oneliner": "OpenCode released opencode-native, a new Rust terminal client that looks and works like the original TUI, shares the same server, and ships with it included; this is a preview release."
  }
 }
