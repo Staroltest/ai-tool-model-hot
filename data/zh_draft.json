@@ -8092,5 +8092,11 @@
   "zh_oneliner": "OpenCode 推出 Rust 编写的全新终端客户端 opencode-native，外观与操作与原版 TUI 一致，共用同一服务器并随下载一并提供，目前为预览版。",
   "en_title": "opencode-native 0.1.0-preview.1",
   "en_oneliner": "OpenCode released opencode-native, a new Rust terminal client that looks and works like the original TUI, shares the same server, and ships with it included; this is a preview release."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2": {
+  "zh_title": "opencode-native 0.1.0-preview.2 发布 Rust 终端客户端预览版",
+  "zh_oneliner": "用 Rust 重写的 OpenCode 终端客户端发布预览版，界面与操作与原版 TUI 一致，自带服务端，开箱即用。",
+  "en_title": "opencode-native 0.1.0-preview.2",
+  "en_oneliner": "A Rust-based terminal client for OpenCode ships as a preview, mirroring the original TUI's look and feel while bundling the server for out-of-the-box use."
  }
 }
