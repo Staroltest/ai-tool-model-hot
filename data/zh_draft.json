@@ -8164,5 +8164,17 @@
   "zh_oneliner": "NASA JPL 参与其中，OpenMBEE 社区仅用 10 周就交付了 SysML v2 的首个开源运行时，近八成提交由 Devin 完成。",
   "en_title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
   "en_oneliner": "Working with NASA JPL, the OpenMBEE community shipped SysML v2's first open runtime in only 10 weeks, with Devin behind nearly 80% of all commits."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-340": {
+  "zh_title": "Claude Code 2.1.340 发布",
+  "zh_oneliner": "管理员可在托管设置中锁定组织的工作强度级别；使用 Vertex AI 且由 Anthropic 管理的组织现可在登录页使用 Google 账号登录。",
+  "en_title": "2.1.340",
+  "en_oneliner": "Admins can pin a fixed effort level for the whole organization in managed settings, while Vertex AI organizations managed by Anthropic gain Google sign-in on /login."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0": {
+  "zh_title": "Gemini CLI v0.74.0-preview.0 发布",
+  "zh_oneliner": "联网搜索新增超时限制，中止后不再重试；Docker 镜像改用干净的多阶段 Node 22 运行时打包 CLI。",
+  "en_title": "Release v0.74.0-preview.0",
+  "en_oneliner": "Web search now has a time limit and stops retrying once aborted; the Docker image now bundles the CLI on a fresh multi-stage Node 22 runtime."
  }
 }
