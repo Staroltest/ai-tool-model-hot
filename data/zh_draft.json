@@ -8068,5 +8068,11 @@
   "zh_oneliner": "Claude Code 2.1.339 把 Haiku 5.5 加入 Bedrock、Vertex 与 Foundry 的模型切换，并在对话跨账号或组织继续前于终端弹出确认提示。",
   "en_title": "2.1.339",
   "en_oneliner": "Claude Code 2.1.339 adds Haiku 5.5 to the /model picker on Bedrock, Vertex, and Foundry, and prompts for confirmation in the terminal before a chat continues under another account or organization."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.4.6": {
+  "zh_title": "OpenCode v2.4.6 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.6 版本，带来新一轮常规更新。",
+  "en_title": "v2.4.6",
+  "en_oneliner": "Open-source terminal agent OpenCode ships version 2.4.6 with another round of routine updates."
  }
 }
