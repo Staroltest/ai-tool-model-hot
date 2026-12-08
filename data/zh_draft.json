@@ -8142,15 +8142,21 @@
   "en_oneliner": "Qwen Code ships v0.29.7 preview, chunking large hosted-hook inputs for managed agents and adding remote SSH Docker control for short-lived runner setups."
  },
  "https://huggingface.co/blog/allenai/specter3": {
- "zh_title": "SPECTER3：面向科研检索与专利检索的嵌入模型",
- "zh_oneliner": "AllenAI 推出 SPECTER3 嵌入模型家族，覆盖 270M 至 4B 四个尺寸，专为论文与专利检索训练，支持最长 3.2 万词元全文，并配套 SPECTER-Bench 评测集。",
- "en_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
- "en_oneliner": "AllenAI released the SPECTER3 embedding model family in four sizes from 270M to 4B parameters, trained for paper and patent retrieval with up to 32,000-token full-text support, alongside the SPECTER-Bench evaluation suite."
+  "zh_title": "SPECTER3：面向科研检索与专利检索的嵌入模型",
+  "zh_oneliner": "AllenAI 推出 SPECTER3 嵌入模型家族，覆盖 270M 至 4B 四个尺寸，专为论文与专利检索训练，支持最长 3.2 万词元全文，并配套 SPECTER-Bench 评测集。",
+  "en_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "en_oneliner": "AllenAI released the SPECTER3 embedding model family in four sizes from 270M to 4B parameters, trained for paper and patent retrieval with up to 32,000-token full-text support, alongside the SPECTER-Bench evaluation suite."
  },
  "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3": {
- "zh_title": "opencode-native 0.1.0-preview.3 发布 Rust 终端客户端预览版",
- "zh_oneliner": "用 Rust 重写的 OpenCode 终端客户端推出第三个预览版，界面与操作与原版 TUI 一致，自带服务端，开箱即用。",
- "en_title": "opencode-native 0.1.0-preview.3",
- "en_oneliner": "A Rust-based terminal client for OpenCode reaches its third preview, mirroring the original TUI's look and feel while bundling the server for out-of-the-box use."
+  "zh_title": "opencode-native 0.1.0-preview.3 发布 Rust 终端客户端预览版",
+  "zh_oneliner": "用 Rust 重写的 OpenCode 终端客户端推出第三个预览版，界面与操作与原版 TUI 一致，自带服务端，开箱即用。",
+  "en_title": "opencode-native 0.1.0-preview.3",
+  "en_oneliner": "A Rust-based terminal client for OpenCode reaches its third preview, mirroring the original TUI's look and feel while bundling the server for out-of-the-box use."
+ },
+ "https://openai.com/index/vulnerability-response-with-ai": {
+  "zh_title": "规模化协调应对关键漏洞",
+  "zh_oneliner": "OpenAI 披露以 Codex 统筹关键漏洞响应流程，在补丁就绪前完成风险评估与防御验证。",
+  "en_title": "Scaling a coordinated response to critical vulnerabilities",
+  "en_oneliner": "OpenAI explains how Codex coordinates the response to critical vulnerabilities, assessing risks and validating defenses before patches are ready."
  }
 }
