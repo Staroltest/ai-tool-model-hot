@@ -8176,5 +8176,11 @@
   "zh_oneliner": "联网搜索新增超时限制，中止后不再重试；Docker 镜像改用干净的多阶段 Node 22 运行时打包 CLI。",
   "en_title": "Release v0.74.0-preview.0",
   "en_oneliner": "Web search now has a time limit and stops retrying once aborted; the Docker image now bundles the CLI on a fresh multi-stage Node 22 runtime."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0": {
+  "zh_title": "Gemini CLI 发布 v0.73.0",
+  "zh_oneliner": "Gemini CLI 发布 v0.73.0，本次更新以核心修复和版本迭代为主，适合日常使用该命令行工具的开发者升级跟进。",
+  "en_title": "Release v0.73.0",
+  "en_oneliner": "Gemini CLI ships v0.73.0, a maintenance release focused on core fixes and version updates for developers using the command-line tool daily."
  }
 }
