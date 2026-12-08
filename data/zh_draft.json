@@ -8128,5 +8128,11 @@
   "zh_oneliner": "Qwen Code 发布 v0.29.7，大体积 Hook 输入改为分块或外部引用，临时运行器管理器新增远程控制能力。",
   "en_title": "Release v0.29.7",
   "en_oneliner": "Qwen Code v0.29.7 chunks large Hook inputs over 60 KiB and gives the ephemeral runner manager remote control."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.48": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.48 发布",
+  "zh_oneliner": "TypeScript SDK v0.1.48 发布，内含 CLI 0.29.3 到 0.29.7 的打包版本，可直接在 TypeScript 项目中集成调用。",
+  "en_title": "SDK TypeScript Release v0.1.48",
+  "en_oneliner": "The TypeScript SDK v0.1.48 is out, bundling CLI versions 0.29.3 through 0.29.7 for direct use in TypeScript projects."
  }
 }
