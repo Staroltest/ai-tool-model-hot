@@ -8158,5 +8158,11 @@
   "zh_oneliner": "OpenAI 披露以 Codex 统筹关键漏洞响应流程，在补丁就绪前完成风险评估与防御验证。",
   "en_title": "Scaling a coordinated response to critical vulnerabilities",
   "en_oneliner": "OpenAI explains how Codex coordinates the response to critical vulnerabilities, assessing risks and validating defenses before patches are ready."
+ },
+ "https://devin.ai/blog/opensysml": {
+  "zh_title": "Devin 携手 NASA JPL 与 OpenMBEE，以全新速度推进系统工程",
+  "zh_oneliner": "NASA JPL 参与其中，OpenMBEE 社区仅用 10 周就交付了 SysML v2 的首个开源运行时，近八成提交由 Devin 完成。",
+  "en_title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin",
+  "en_oneliner": "Working with NASA JPL, the OpenMBEE community shipped SysML v2's first open runtime in only 10 weeks, with Devin behind nearly 80% of all commits."
  }
 }
