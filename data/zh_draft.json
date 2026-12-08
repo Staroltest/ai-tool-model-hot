@@ -8074,5 +8074,11 @@
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.4.6 版本，带来新一轮常规更新。",
   "en_title": "v2.4.6",
   "en_oneliner": "Open-source terminal agent OpenCode ships version 2.4.6 with another round of routine updates."
+ },
+ "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+  "zh_title": "Anthropic 工程师如何把想法变成 AI 智能体",
+  "zh_oneliner": "Anthropic 工程师分享他们把一个想法一步步做成可用 AI 智能体的做法与经验。",
+  "en_title": "How Anthropic's engineers turn ideas into AI agents",
+  "en_oneliner": "Anthropic engineers share how they turn an idea step by step into a working AI agent, and what they learned along the way."
  }
 }
