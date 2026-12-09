@@ -8302,5 +8302,11 @@
   "zh_oneliner": "OpenAI 首次系统测算了 ChatGPT 和 Codex 单次回答背后的耗电、耗水与碳排放，并公开了测算方法和适用边界。",
   "en_title": "How much water and electricity does AI use?",
   "en_oneliner": "OpenAI has measured, for the first time in a systematic way, the electricity, water and carbon emissions behind a single ChatGPT or Codex answer, and published both its method and its limits."
+ },
+ "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+  "zh_title": "Google AI Ultra 订阅可在指定编程智能体中使用",
+  "zh_oneliner": "Google AI Ultra 订阅现已打通多款编程智能体，订阅用户可在 Amp Code、OpenCode 等工具内直接调用 Gemini 4。",
+  "en_title": "Try your Google AI Ultra plan in eligible coding agents",
+  "en_oneliner": "Google AI Ultra subscribers can now use their plan inside participating coding agents such as Amp Code and OpenCode, with direct access to Gemini 4."
  }
 }
