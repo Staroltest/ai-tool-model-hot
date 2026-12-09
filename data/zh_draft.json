@@ -8308,5 +8308,11 @@
   "zh_oneliner": "Google AI Ultra 订阅现已打通多款编程智能体，订阅用户可在 Amp Code、OpenCode 等工具内直接调用 Gemini 4。",
   "en_title": "Try your Google AI Ultra plan in eligible coding agents",
   "en_oneliner": "Google AI Ultra subscribers can now use their plan inside participating coding agents such as Amp Code and OpenCode, with direct access to Gemini 4."
+ },
+ "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga": {
+  "zh_title": "GitHub Copilot 代码评审新增严重程度筛选",
+  "zh_oneliner": "Copilot 代码评审新增按严重程度筛选评论的仓库设置，开发者可自行决定哪些级别的评论出现在拉取请求中。",
+  "en_title": "Severity filters for GitHub Copilot code review",
+  "en_oneliner": "Copilot code review gains a repository setting to filter review comments by severity, letting developers choose which levels appear on pull requests."
  }
 }
