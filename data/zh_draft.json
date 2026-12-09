@@ -8284,5 +8284,11 @@
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.5.1，本次未附详细更新说明。",
   "en_title": "v2.5.1",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.5.1, with no detailed release notes attached this time."
+ },
+ "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+  "zh_title": "24 小时内，用小语言模型在联想 ThinkStation PGX（NVIDIA GB10）上能做出什么",
+  "zh_oneliner": "一篇黑客松实录，记录开发者在搭载 NVIDIA GB10 的联想 ThinkStation PGX 工作站上，用小语言模型在一天内做出的东西。",
+  "en_title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "en_oneliner": "A hackathon write-up on what developers built in a day with small language models on a Lenovo ThinkStation PGX workstation powered by NVIDIA GB10."
  }
 }
