@@ -8290,5 +8290,11 @@
   "zh_oneliner": "一篇黑客松实录，记录开发者在搭载 NVIDIA GB10 的联想 ThinkStation PGX 工作站上，用小语言模型在一天内做出的东西。",
   "en_title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
   "en_oneliner": "A hackathon write-up on what developers built in a day with small language models on a Lenovo ThinkStation PGX workstation powered by NVIDIA GB10."
+ },
+ "https://openai.com/index/violence-interventions-in-chatgpt": {
+  "zh_title": "OpenAI 与 Moonshot 合作，在 ChatGPT 中引入更早干预以预防暴力相关伤害",
+  "zh_oneliner": "OpenAI 与 Moonshot 合作，在 ChatGPT 中加入更早的安全干预——聊天内提醒与短期封号，力求在暴力相关伤害发生前及时拦下。",
+  "en_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "en_oneliner": "OpenAI is working with Moonshot on earlier safety steps inside ChatGPT — on-screen alerts and short account suspensions — aimed at stopping violence-related harm before it escalates."
  }
 }
