@@ -8164,5 +8164,23 @@
   "zh_oneliner": "Gemini CLI 发布 v0.73.0，本次更新以核心修复和版本迭代为主，适合日常使用该命令行工具的开发者升级跟进。",
   "en_title": "Release v0.73.0",
   "en_oneliner": "Gemini CLI ships v0.73.0, a maintenance release focused on core fixes and version updates for developers using the command-line tool daily."
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0": {
+  "zh_title": "Pydantic AI v2.80.0：Pax 新增 CDPBrowser 插件与 /model 决策指令",
+  "zh_oneliner": "Pydantic AI 发布 v2.80.0，Pax 新增可选的 CDPBrowser 内置插件，并支持用 /model 指令选择决策模型。",
+  "en_title": "v2.80.0 (2026-12-08)",
+  "en_oneliner": "Pydantic AI releases v2.80.0, adding an opt-in CDPBrowser plugin for Pax and a /model command to choose the decision model."
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12": {
+  "zh_title": "Pydantic AI v1.107.12 补丁版本发布",
+  "zh_oneliner": "Pydantic AI 发布 v1.107.12 补丁版本，修复上一版本的问题，建议用户升级。",
+  "en_title": "v1.107.12 (2026-12-08)",
+  "en_oneliner": "Pydantic AI ships the v1.107.12 patch release with fixes over the previous version."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0": {
+  "zh_title": "Codex Rust 版 v0.175.0 发布",
+  "zh_oneliner": "OpenAI 发布 Codex Rust 版 v0.175.0，例行版本更新。",
+  "en_title": "rust-v0.175.0",
+  "en_oneliner": "OpenAI releases Codex Rust v0.175.0 as a routine version update."
  }
 }
