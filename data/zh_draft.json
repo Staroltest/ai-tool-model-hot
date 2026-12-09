@@ -8272,5 +8272,17 @@
   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.49，此版本捆绑了新版命令行工具。",
   "en_title": "SDK TypeScript Release v0.1.49",
   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.49, bundling a newer command-line tool."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0": {
+  "zh_title": "OpenAI Agents SDK v0.27.0 发布",
+  "zh_oneliner": "Agents SDK 发布 0.27.0，实时会话的工具调用起止事件现在会带上调用 ID，追踪处理器也可以选择接入函数工具调用 ID。",
+  "en_title": "v0.27.0",
+  "en_oneliner": "Agents SDK 0.27.0 attaches the call ID to realtime tool-call start and end events, and gives tracing processors a switch for receiving function tool call IDs."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.5.1": {
+  "zh_title": "OpenCode v2.5.1 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.5.1，本次未附详细更新说明。",
+  "en_title": "v2.5.1",
+  "en_oneliner": "Open-source terminal agent OpenCode ships v2.5.1, with no detailed release notes attached this time."
  }
 }
