@@ -5,8 +5,8 @@
  "date": "December 10, 2026",
  "date_iso": "2026-12-10",
  "issue": 2,
- "generated_at": "2026-12-09T22:10:24.068455+00:00",
- "summary": "397 items collected in the past 30 days, 10 picks (Leading agents 9, Model releases 1). Headline: OpenAI Agents SDK v1.0.0-alpha.6.",
+ "generated_at": "2026-12-09T23:50:06.849628+00:00",
+ "summary": "391 items collected in the past 30 days, 10 picks (Leading agents 8, Model releases 2). Headline: OpenAI Agents SDK v1.0.0-alpha.6.",
  "items": [
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -29,9 +29,9 @@
    "reason": "Official source · Covers model and GPT · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.0,
+   "hot_score": 84.7,
    "prev_rank": 6,
-   "prev_hot_score": 86.4
+   "prev_hot_score": 85.2
   },
   {
    "id": "491263717f56b9a504cb60480dd8be0ac460b4ac",
@@ -50,35 +50,12 @@
     "release"
    ],
    "score": 100,
-   "reason": "Official source · Covers Agent and release · Published within 6 hours",
+   "reason": "Official source · Covers Agent and release · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 93.9,
    "prev_rank": 3,
-   "prev_hot_score": 95.8
-  },
-  {
-   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
-   "title": "SDK TypeScript Release v0.1.49",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-09T17:45:50+00:00",
-   "en_title": "SDK TypeScript Release v0.1.49",
-   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.49, bundling a newer command-line tool.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [
-    "release"
-   ],
-   "score": 100,
-   "reason": "Official source · Covers release · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 96.0,
-   "prev_rank": 2,
-   "prev_hot_score": 96.4
+   "prev_hot_score": 94.5
   },
   {
    "id": "ea98d07294a16a45f1b8f874bbbccba4720588f2",
@@ -99,9 +76,34 @@
    "reason": "Official source · Covers Tools · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.6,
+   "hot_score": 95.2,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.7
+  },
+  {
+   "id": "a46d7b53eb295de83a98ef99a04266370aa1c3ea",
+   "title": "Release v0.29.6",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-07T16:15:07+00:00",
+   "en_title": "Release v0.29.6",
+   "en_oneliner": "This round focuses on making Hosted Harness steadier and faster: extension subagents can declare a compile-time-checked turn cap, queued prompts from dead sessions close at once, session catalog scanning and cold restore get quicker, and the VS Code companion and desktop RPM packaging pick up a batch of fixes.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "model",
+    "Agent",
+    "release"
+   ],
+   "score": 95,
+   "reason": "Official source · Covers model and Agent",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 56.7,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "4d8420e87a332eb261014b9da42a23358bbc8f32",
@@ -123,54 +125,9 @@
    "reason": "Official source · Covers model and Agent · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 91.3,
+   "hot_score": 89.9,
    "prev_rank": 4,
-   "prev_hot_score": 91.7
-  },
-  {
-   "id": "327dc75f9a2238af9a30497b3de1c670c3b97994",
-   "title": "2.1.340",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-340",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-08T22:10:59+00:00",
-   "en_title": "2.1.340",
-   "en_oneliner": "Admins can pin a fixed effort level for the whole organization in managed settings, while Vertex AI organizations managed by Anthropic gain Google sign-in on /login.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [],
-   "score": 90,
-   "reason": "Official source · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.0,
-   "prev_rank": 9,
-   "prev_hot_score": 72.3
-  },
-  {
-   "id": "cf46d2242193ab91b5c2e2d0dec07ddee0bb0333",
-   "title": "Release v0.74.0-preview.0",
-   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
-   "source": "Gemini CLI Releases",
-   "source_id": "gemini-cli-releases",
-   "published": "2026-12-08T22:33:52+00:00",
-   "en_title": "Release v0.74.0-preview.0",
-   "en_oneliner": "Web search now has a time limit and stops retrying once aborted; the Docker image now bundles the CLI on a fresh multi-stage Node 22 runtime.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T2",
-   "tags": [
-    "release",
-    "API"
-   ],
-   "score": 90,
-   "reason": "Covers release and API · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.3,
-   "prev_rank": 7,
-   "prev_hot_score": 72.6
+   "prev_hot_score": 90.4
   },
   {
    "id": "12b248f684abb9f7262701630b0155bc8ba6b4cb",
@@ -191,9 +148,9 @@
    "reason": "Covers release · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.1,
+   "hot_score": 85.7,
    "prev_rank": 5,
-   "prev_hot_score": 87.5
+   "prev_hot_score": 86.3
   },
   {
    "id": "96ff71f54c6e7b4da47668acaa4a513b0085cd1a",
@@ -239,6 +196,56 @@
    ],
    "score": 85,
    "reason": "Official source · Covers Gemini and Agent",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 85,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "b00f82b6db94c2e5b3b683ce3a1ae5d0e73a5a6b",
+   "title": "Introducing Tool Retrieval in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+   "source": "Google AI Blog",
+   "source_id": "google-ai-blog",
+   "published": "2026-11-19T18:00:00+00:00",
+   "en_title": "Introducing Tool Retrieval in the Gemini API",
+   "en_oneliner": "Google has added Tool Retrieval to the Gemini API in preview, letting agents keep a large tool library on standby and load parameter schemas only when needed, cutting input tokens while keeping tool selection accurate.",
+   "category": "model",
+   "category_label": "Model releases",
+   "tier": "T1",
+   "tags": [
+    "Gemini",
+    "Tools",
+    "API"
+   ],
+   "score": 85,
+   "reason": "Official source · Covers Gemini and Tools",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 85,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "2f0cb1ef8ee36bf8a11d74aee2bd4f9a9730101b",
+   "title": "Gemini 4 Neon is now available in Devin",
+   "link": "https://devin.ai/blog/gemini-4-neon",
+   "source": "Devin Blog",
+   "source_id": "devin-blog",
+   "published": "2026-11-18T22:00:00+00:00",
+   "en_title": "Gemini 4 Neon is now available in Devin",
+   "en_oneliner": "Devin's desktop and command-line apps now support Gemini 4 Neon, which posts a 46.2% score on the FrontierCode 2.0 benchmark — the strongest showing yet from a Google model, at roughly a third of Claude Opus 5.5's cost.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "model",
+    "Claude",
+    "Gemini"
+   ],
+   "score": 85,
+   "reason": "Official source · Covers model and Claude",
    "is_new": false,
    "trend": "same",
    "hot_score": 85,

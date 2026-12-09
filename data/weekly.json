@@ -5,8 +5,8 @@
  "date": "2026年12月10日",
  "date_iso": "2026-12-10",
  "issue": 4,
- "generated_at": "2026-12-09T22:10:24.068455+00:00",
- "summary": "过去 7 天共收录 87 条动态，精选 10 条（主流智能体 9 条、模型发布 1 条）。头条：OpenAI Agents SDK v1.0.0-alpha.6。",
+ "generated_at": "2026-12-09T23:50:06.849628+00:00",
+ "summary": "过去 7 天共收录 88 条动态，精选 10 条（主流智能体 9 条、模型发布 1 条）。头条：OpenAI Agents SDK v1.0.0-alpha.6。",
  "items": [
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -29,9 +29,9 @@
    "reason": "官方来源 · 涉及模型与GPT · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.0,
+   "hot_score": 84.7,
    "prev_rank": 6,
-   "prev_hot_score": 86.4
+   "prev_hot_score": 85.2
   },
   {
    "id": "491263717f56b9a504cb60480dd8be0ac460b4ac",
@@ -50,35 +50,12 @@
     "发布"
    ],
    "score": 100,
-   "reason": "官方来源 · 涉及智能体与发布 · 6 小时内发布",
+   "reason": "官方来源 · 涉及智能体与发布 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 93.9,
    "prev_rank": 3,
-   "prev_hot_score": 95.8
-  },
-  {
-   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
-   "title": "SDK TypeScript Release v0.1.49",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-09T17:45:50+00:00",
-   "zh_title": "Qwen Code SDK TypeScript v0.1.49 发布",
-   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.49，此版本捆绑了新版命令行工具。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "发布"
-   ],
-   "score": 100,
-   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 96.0,
-   "prev_rank": 2,
-   "prev_hot_score": 96.4
+   "prev_hot_score": 94.5
   },
   {
    "id": "ea98d07294a16a45f1b8f874bbbccba4720588f2",
@@ -99,9 +76,34 @@
    "reason": "官方来源 · 涉及工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.6,
+   "hot_score": 95.2,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.7
+  },
+  {
+   "id": "a46d7b53eb295de83a98ef99a04266370aa1c3ea",
+   "title": "Release v0.29.6",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-07T16:15:07+00:00",
+   "zh_title": "Qwen Code v0.29.6 发布",
+   "zh_oneliner": "本轮主打托管 Harness 的稳固与提速：扩展子代理可声明带编译期校验的轮次上限，失效会话的排队提示立即关闭，会话目录扫描与冷恢复更快，VS Code 伴侣与桌面 RPM 打包也有一批修复。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "模型",
+    "智能体",
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及模型与智能体",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 56.7,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "4d8420e87a332eb261014b9da42a23358bbc8f32",
@@ -123,54 +125,9 @@
    "reason": "官方来源 · 涉及模型与智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 91.3,
+   "hot_score": 89.9,
    "prev_rank": 4,
-   "prev_hot_score": 91.7
-  },
-  {
-   "id": "327dc75f9a2238af9a30497b3de1c670c3b97994",
-   "title": "2.1.340",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-340",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-08T22:10:59+00:00",
-   "zh_title": "Claude Code 2.1.340 发布",
-   "zh_oneliner": "管理员可在托管设置中锁定组织的工作强度级别；使用 Vertex AI 且由 Anthropic 管理的组织现可在登录页使用 Google 账号登录。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [],
-   "score": 90,
-   "reason": "官方来源 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.0,
-   "prev_rank": 9,
-   "prev_hot_score": 72.3
-  },
-  {
-   "id": "cf46d2242193ab91b5c2e2d0dec07ddee0bb0333",
-   "title": "Release v0.74.0-preview.0",
-   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
-   "source": "Gemini CLI Releases",
-   "source_id": "gemini-cli-releases",
-   "published": "2026-12-08T22:33:52+00:00",
-   "zh_title": "Gemini CLI v0.74.0-preview.0 发布",
-   "zh_oneliner": "联网搜索新增超时限制，中止后不再重试；Docker 镜像改用干净的多阶段 Node 22 运行时打包 CLI。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
-   "tags": [
-    "发布",
-    "API"
-   ],
-   "score": 90,
-   "reason": "涉及发布与API · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.3,
-   "prev_rank": 7,
-   "prev_hot_score": 72.6
+   "prev_hot_score": 90.4
   },
   {
    "id": "12b248f684abb9f7262701630b0155bc8ba6b4cb",
@@ -191,9 +148,9 @@
    "reason": "涉及发布 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.1,
+   "hot_score": 85.7,
    "prev_rank": 5,
-   "prev_hot_score": 87.5
+   "prev_hot_score": 86.3
   },
   {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
@@ -216,7 +173,7 @@
    "reason": "官方来源 · 涉及Gemini与工具",
    "is_new": false,
    "trend": "same",
-   "hot_score": 21.4,
+   "hot_score": 21.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -239,9 +196,55 @@
    "reason": "官方来源 · 涉及智能体",
    "is_new": false,
    "trend": "same",
-   "hot_score": 51.8,
+   "hot_score": 51.1,
    "prev_rank": null,
    "prev_hot_score": null
+  },
+  {
+   "id": "725b40ecda9cfc4a5a61b997986669424c865bac",
+   "title": "2.1.339",
+   "link": "https://code.claude.com/docs/en/changelog#2-1-339",
+   "source": "Claude Code Changelog",
+   "source_id": "claude-code-changelog",
+   "published": "2026-12-07T21:28:23+00:00",
+   "zh_title": "Claude Code 2.1.339 发布",
+   "zh_oneliner": "Claude Code 2.1.339 把 Haiku 5.5 加入 Bedrock、Vertex 与 Foundry 的模型切换，并在对话跨账号或组织继续前于终端弹出确认提示。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "模型"
+   ],
+   "score": 85,
+   "reason": "官方来源 · 涉及模型",
+   "is_new": false,
+   "trend": "new",
+   "hot_score": 53.2,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "eec1393437a5dc8142538edfefda562a7d42b051",
+   "title": "v2.80.0 (2026-12-08)",
+   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "source": "Pydantic AI Releases",
+   "source_id": "pydantic-ai-releases",
+   "published": "2026-12-09T00:06:06+00:00",
+   "zh_title": "Pydantic AI v2.80.0：Pax 新增 CDPBrowser 插件与 /model 决策指令",
+   "zh_oneliner": "Pydantic AI 发布 v2.80.0，Pax 新增可选的 CDPBrowser 内置插件，并支持用 /model 指令选择决策模型。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "模型"
+   ],
+   "score": 85,
+   "reason": "涉及模型 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 68.2,
+   "prev_rank": 12,
+   "prev_hot_score": 68.6
   }
  ]
 }

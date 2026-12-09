@@ -5,8 +5,8 @@
  "date": "2026年12月10日",
  "date_iso": "2026-12-10",
  "issue": 24,
- "generated_at": "2026-12-09T22:10:24.068455+00:00",
- "summary": "过去 24 小时共收录 23 条动态，精选 10 条（主流智能体 10 条）。头条：OpenAI Agents SDK v1.0.0-alpha.6。",
+ "generated_at": "2026-12-09T23:50:06.849628+00:00",
+ "summary": "过去 24 小时共收录 22 条动态，精选 10 条（主流智能体 10 条）。头条：OpenAI Agents SDK v1.0.0-alpha.6。",
  "items": [
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -29,9 +29,9 @@
    "reason": "官方来源 · 涉及模型与GPT · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.0,
+   "hot_score": 84.7,
    "prev_rank": 6,
-   "prev_hot_score": 86.4
+   "prev_hot_score": 85.2
   },
   {
    "id": "491263717f56b9a504cb60480dd8be0ac460b4ac",
@@ -50,35 +50,12 @@
     "发布"
    ],
    "score": 100,
-   "reason": "官方来源 · 涉及智能体与发布 · 6 小时内发布",
+   "reason": "官方来源 · 涉及智能体与发布 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 93.9,
    "prev_rank": 3,
-   "prev_hot_score": 95.8
-  },
-  {
-   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
-   "title": "SDK TypeScript Release v0.1.49",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-09T17:45:50+00:00",
-   "zh_title": "Qwen Code SDK TypeScript v0.1.49 发布",
-   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.49，此版本捆绑了新版命令行工具。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "发布"
-   ],
-   "score": 100,
-   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 96.0,
-   "prev_rank": 2,
-   "prev_hot_score": 96.4
+   "prev_hot_score": 94.5
   },
   {
    "id": "ea98d07294a16a45f1b8f874bbbccba4720588f2",
@@ -99,9 +76,9 @@
    "reason": "官方来源 · 涉及工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.6,
+   "hot_score": 95.2,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.7
   },
   {
    "id": "4d8420e87a332eb261014b9da42a23358bbc8f32",
@@ -123,54 +100,32 @@
    "reason": "官方来源 · 涉及模型与智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 91.3,
+   "hot_score": 89.9,
    "prev_rank": 4,
-   "prev_hot_score": 91.7
+   "prev_hot_score": 90.4
   },
   {
-   "id": "327dc75f9a2238af9a30497b3de1c670c3b97994",
-   "title": "2.1.340",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-340",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-08T22:10:59+00:00",
-   "zh_title": "Claude Code 2.1.340 发布",
-   "zh_oneliner": "管理员可在托管设置中锁定组织的工作强度级别；使用 Vertex AI 且由 Anthropic 管理的组织现可在登录页使用 Google 账号登录。",
+   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
+   "title": "SDK TypeScript Release v0.1.49",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-09T17:45:50+00:00",
+   "zh_title": "Qwen Code SDK TypeScript v0.1.49 发布",
+   "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.49，此版本捆绑了新版命令行工具。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
-   "tags": [],
-   "score": 90,
-   "reason": "官方来源 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.0,
-   "prev_rank": 9,
-   "prev_hot_score": 72.3
-  },
-  {
-   "id": "cf46d2242193ab91b5c2e2d0dec07ddee0bb0333",
-   "title": "Release v0.74.0-preview.0",
-   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
-   "source": "Gemini CLI Releases",
-   "source_id": "gemini-cli-releases",
-   "published": "2026-12-08T22:33:52+00:00",
-   "zh_title": "Gemini CLI v0.74.0-preview.0 发布",
-   "zh_oneliner": "联网搜索新增超时限制，中止后不再重试；Docker 镜像改用干净的多阶段 Node 22 运行时打包 CLI。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
    "tags": [
-    "发布",
-    "API"
+    "发布"
    ],
-   "score": 90,
-   "reason": "涉及发布与API · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.3,
-   "prev_rank": 7,
-   "prev_hot_score": 72.6
+   "score": 95,
+   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
+   "is_new": true,
+   "trend": "down",
+   "hot_score": 89.8,
+   "prev_rank": 2,
+   "prev_hot_score": 95.1
   },
   {
    "id": "12b248f684abb9f7262701630b0155bc8ba6b4cb",
@@ -191,9 +146,9 @@
    "reason": "涉及发布 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.1,
+   "hot_score": 85.7,
    "prev_rank": 5,
-   "prev_hot_score": 87.5
+   "prev_hot_score": 86.3
   },
   {
    "id": "eec1393437a5dc8142538edfefda562a7d42b051",
@@ -214,9 +169,9 @@
    "reason": "涉及模型 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.2,
-   "prev_rank": 13,
-   "prev_hot_score": 69.5
+   "hot_score": 68.2,
+   "prev_rank": 12,
+   "prev_hot_score": 68.6
   },
   {
    "id": "81d4384605be2a524a794c6efa4b1f718caf8bb8",
@@ -237,9 +192,55 @@
    "reason": "涉及发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.3,
-   "prev_rank": 12,
-   "prev_hot_score": 69.6
+   "hot_score": 68.2,
+   "prev_rank": 13,
+   "prev_hot_score": 68.6
+  },
+  {
+   "id": "ccd817f2929d6c26bb7f3c1aba251d100d0c9fcb",
+   "title": "v2.5.0",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-09T04:04:33+00:00",
+   "zh_title": "OpenCode v2.5.0 发布",
+   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.5.0，本次未附详细更新说明。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "发布"
+   ],
+   "score": 85,
+   "reason": "涉及发布 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 70.7,
+   "prev_rank": 10,
+   "prev_hot_score": 71.2
+  },
+  {
+   "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface-blog",
+   "published": "2026-12-09T00:00:00+00:00",
+   "zh_title": "智能体的记忆能找到答案吗？HF 推出 recall-eval 评测",
+   "zh_oneliner": "Hugging Face 发布 recall-eval 评测集，用 676 道问题检验记忆工具能否从真实编程智能体会话记录中找回过去的决策与结论，并附带评分脚本与基线工具。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "智能体"
+   ],
+   "score": 85,
+   "reason": "涉及智能体 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 68.1,
+   "prev_rank": 14,
+   "prev_hot_score": 68.5
   }
  ]
 }

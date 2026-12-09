@@ -5,8 +5,8 @@
  "date": "December 10, 2026",
  "date_iso": "2026-12-10",
  "issue": 4,
- "generated_at": "2026-12-09T22:10:24.068455+00:00",
- "summary": "87 items collected in the past 7 days, 10 picks (Leading agents 9, Model releases 1). Headline: OpenAI Agents SDK v1.0.0-alpha.6.",
+ "generated_at": "2026-12-09T23:50:06.849628+00:00",
+ "summary": "88 items collected in the past 7 days, 10 picks (Leading agents 9, Model releases 1). Headline: OpenAI Agents SDK v1.0.0-alpha.6.",
  "items": [
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -29,9 +29,9 @@
    "reason": "Official source · Covers model and GPT · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.0,
+   "hot_score": 84.7,
    "prev_rank": 6,
-   "prev_hot_score": 86.4
+   "prev_hot_score": 85.2
   },
   {
    "id": "491263717f56b9a504cb60480dd8be0ac460b4ac",
@@ -50,35 +50,12 @@
     "release"
    ],
    "score": 100,
-   "reason": "Official source · Covers Agent and release · Published within 6 hours",
+   "reason": "Official source · Covers Agent and release · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 93.9,
    "prev_rank": 3,
-   "prev_hot_score": 95.8
-  },
-  {
-   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
-   "title": "SDK TypeScript Release v0.1.49",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-09T17:45:50+00:00",
-   "en_title": "SDK TypeScript Release v0.1.49",
-   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.49, bundling a newer command-line tool.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [
-    "release"
-   ],
-   "score": 100,
-   "reason": "Official source · Covers release · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 96.0,
-   "prev_rank": 2,
-   "prev_hot_score": 96.4
+   "prev_hot_score": 94.5
   },
   {
    "id": "ea98d07294a16a45f1b8f874bbbccba4720588f2",
@@ -99,9 +76,34 @@
    "reason": "Official source · Covers Tools · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.6,
+   "hot_score": 95.2,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.7
+  },
+  {
+   "id": "a46d7b53eb295de83a98ef99a04266370aa1c3ea",
+   "title": "Release v0.29.6",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-07T16:15:07+00:00",
+   "en_title": "Release v0.29.6",
+   "en_oneliner": "This round focuses on making Hosted Harness steadier and faster: extension subagents can declare a compile-time-checked turn cap, queued prompts from dead sessions close at once, session catalog scanning and cold restore get quicker, and the VS Code companion and desktop RPM packaging pick up a batch of fixes.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "model",
+    "Agent",
+    "release"
+   ],
+   "score": 95,
+   "reason": "Official source · Covers model and Agent",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 56.7,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "4d8420e87a332eb261014b9da42a23358bbc8f32",
@@ -123,54 +125,9 @@
    "reason": "Official source · Covers model and Agent · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 91.3,
+   "hot_score": 89.9,
    "prev_rank": 4,
-   "prev_hot_score": 91.7
-  },
-  {
-   "id": "327dc75f9a2238af9a30497b3de1c670c3b97994",
-   "title": "2.1.340",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-340",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-08T22:10:59+00:00",
-   "en_title": "2.1.340",
-   "en_oneliner": "Admins can pin a fixed effort level for the whole organization in managed settings, while Vertex AI organizations managed by Anthropic gain Google sign-in on /login.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [],
-   "score": 90,
-   "reason": "Official source · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.0,
-   "prev_rank": 9,
-   "prev_hot_score": 72.3
-  },
-  {
-   "id": "cf46d2242193ab91b5c2e2d0dec07ddee0bb0333",
-   "title": "Release v0.74.0-preview.0",
-   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
-   "source": "Gemini CLI Releases",
-   "source_id": "gemini-cli-releases",
-   "published": "2026-12-08T22:33:52+00:00",
-   "en_title": "Release v0.74.0-preview.0",
-   "en_oneliner": "Web search now has a time limit and stops retrying once aborted; the Docker image now bundles the CLI on a fresh multi-stage Node 22 runtime.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T2",
-   "tags": [
-    "release",
-    "API"
-   ],
-   "score": 90,
-   "reason": "Covers release and API · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.3,
-   "prev_rank": 7,
-   "prev_hot_score": 72.6
+   "prev_hot_score": 90.4
   },
   {
    "id": "12b248f684abb9f7262701630b0155bc8ba6b4cb",
@@ -191,9 +148,9 @@
    "reason": "Covers release · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.1,
+   "hot_score": 85.7,
    "prev_rank": 5,
-   "prev_hot_score": 87.5
+   "prev_hot_score": 86.3
   },
   {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
@@ -216,7 +173,7 @@
    "reason": "Official source · Covers Gemini and Tools",
    "is_new": false,
    "trend": "same",
-   "hot_score": 21.4,
+   "hot_score": 21.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -239,9 +196,55 @@
    "reason": "Official source · Covers Agent",
    "is_new": false,
    "trend": "same",
-   "hot_score": 51.8,
+   "hot_score": 51.1,
    "prev_rank": null,
    "prev_hot_score": null
+  },
+  {
+   "id": "725b40ecda9cfc4a5a61b997986669424c865bac",
+   "title": "2.1.339",
+   "link": "https://code.claude.com/docs/en/changelog#2-1-339",
+   "source": "Claude Code Changelog",
+   "source_id": "claude-code-changelog",
+   "published": "2026-12-07T21:28:23+00:00",
+   "en_title": "2.1.339",
+   "en_oneliner": "Claude Code 2.1.339 adds Haiku 5.5 to the /model picker on Bedrock, Vertex, and Foundry, and prompts for confirmation in the terminal before a chat continues under another account or organization.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "model"
+   ],
+   "score": 85,
+   "reason": "Official source · Covers model",
+   "is_new": false,
+   "trend": "new",
+   "hot_score": 53.2,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "eec1393437a5dc8142538edfefda562a7d42b051",
+   "title": "v2.80.0 (2026-12-08)",
+   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "source": "Pydantic AI Releases",
+   "source_id": "pydantic-ai-releases",
+   "published": "2026-12-09T00:06:06+00:00",
+   "en_title": "v2.80.0 (2026-12-08)",
+   "en_oneliner": "Pydantic AI releases v2.80.0, adding an opt-in CDPBrowser plugin for Pax and a /model command to choose the decision model.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T2",
+   "tags": [
+    "model"
+   ],
+   "score": 85,
+   "reason": "Covers model · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 68.2,
+   "prev_rank": 12,
+   "prev_hot_score": 68.6
   }
  ]
 }

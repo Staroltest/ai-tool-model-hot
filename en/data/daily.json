@@ -5,8 +5,8 @@
  "date": "December 10, 2026",
  "date_iso": "2026-12-10",
  "issue": 24,
- "generated_at": "2026-12-09T22:10:24.068455+00:00",
- "summary": "23 items collected in the past 24 hours, 10 picks (Leading agents 10). Headline: OpenAI Agents SDK v1.0.0-alpha.6.",
+ "generated_at": "2026-12-09T23:50:06.849628+00:00",
+ "summary": "22 items collected in the past 24 hours, 10 picks (Leading agents 10). Headline: OpenAI Agents SDK v1.0.0-alpha.6.",
  "items": [
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -29,9 +29,9 @@
    "reason": "Official source · Covers model and GPT · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 86.0,
+   "hot_score": 84.7,
    "prev_rank": 6,
-   "prev_hot_score": 86.4
+   "prev_hot_score": 85.2
   },
   {
    "id": "491263717f56b9a504cb60480dd8be0ac460b4ac",
@@ -50,35 +50,12 @@
     "release"
    ],
    "score": 100,
-   "reason": "Official source · Covers Agent and release · Published within 6 hours",
+   "reason": "Official source · Covers Agent and release · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 93.9,
    "prev_rank": 3,
-   "prev_hot_score": 95.8
-  },
-  {
-   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
-   "title": "SDK TypeScript Release v0.1.49",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-09T17:45:50+00:00",
-   "en_title": "SDK TypeScript Release v0.1.49",
-   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.49, bundling a newer command-line tool.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [
-    "release"
-   ],
-   "score": 100,
-   "reason": "Official source · Covers release · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 96.0,
-   "prev_rank": 2,
-   "prev_hot_score": 96.4
+   "prev_hot_score": 94.5
   },
   {
    "id": "ea98d07294a16a45f1b8f874bbbccba4720588f2",
@@ -99,9 +76,9 @@
    "reason": "Official source · Covers Tools · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.6,
+   "hot_score": 95.2,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.7
   },
   {
    "id": "4d8420e87a332eb261014b9da42a23358bbc8f32",
@@ -123,54 +100,32 @@
    "reason": "Official source · Covers model and Agent · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 91.3,
+   "hot_score": 89.9,
    "prev_rank": 4,
-   "prev_hot_score": 91.7
+   "prev_hot_score": 90.4
   },
   {
-   "id": "327dc75f9a2238af9a30497b3de1c670c3b97994",
-   "title": "2.1.340",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-340",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-08T22:10:59+00:00",
-   "en_title": "2.1.340",
-   "en_oneliner": "Admins can pin a fixed effort level for the whole organization in managed settings, while Vertex AI organizations managed by Anthropic gain Google sign-in on /login.",
+   "id": "3f63f5675de396e1e93df11c72a6e49a4836d310",
+   "title": "SDK TypeScript Release v0.1.49",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-09T17:45:50+00:00",
+   "en_title": "SDK TypeScript Release v0.1.49",
+   "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.49, bundling a newer command-line tool.",
    "category": "agent",
    "category_label": "Leading agents",
    "tier": "T1",
-   "tags": [],
-   "score": 90,
-   "reason": "Official source · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.0,
-   "prev_rank": 9,
-   "prev_hot_score": 72.3
-  },
-  {
-   "id": "cf46d2242193ab91b5c2e2d0dec07ddee0bb0333",
-   "title": "Release v0.74.0-preview.0",
-   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
-   "source": "Gemini CLI Releases",
-   "source_id": "gemini-cli-releases",
-   "published": "2026-12-08T22:33:52+00:00",
-   "en_title": "Release v0.74.0-preview.0",
-   "en_oneliner": "Web search now has a time limit and stops retrying once aborted; the Docker image now bundles the CLI on a fresh multi-stage Node 22 runtime.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T2",
    "tags": [
-    "release",
-    "API"
+    "release"
    ],
-   "score": 90,
-   "reason": "Covers release and API · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 72.3,
-   "prev_rank": 7,
-   "prev_hot_score": 72.6
+   "score": 95,
+   "reason": "Official source · Covers release · Published within 24 hours",
+   "is_new": true,
+   "trend": "down",
+   "hot_score": 89.8,
+   "prev_rank": 2,
+   "prev_hot_score": 95.1
   },
   {
    "id": "12b248f684abb9f7262701630b0155bc8ba6b4cb",
@@ -191,9 +146,9 @@
    "reason": "Covers release · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.1,
+   "hot_score": 85.7,
    "prev_rank": 5,
-   "prev_hot_score": 87.5
+   "prev_hot_score": 86.3
   },
   {
    "id": "eec1393437a5dc8142538edfefda562a7d42b051",
@@ -214,9 +169,9 @@
    "reason": "Covers model · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.2,
-   "prev_rank": 13,
-   "prev_hot_score": 69.5
+   "hot_score": 68.2,
+   "prev_rank": 12,
+   "prev_hot_score": 68.6
   },
   {
    "id": "81d4384605be2a524a794c6efa4b1f718caf8bb8",
@@ -237,9 +192,55 @@
    "reason": "Covers release · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.3,
-   "prev_rank": 12,
-   "prev_hot_score": 69.6
+   "hot_score": 68.2,
+   "prev_rank": 13,
+   "prev_hot_score": 68.6
+  },
+  {
+   "id": "ccd817f2929d6c26bb7f3c1aba251d100d0c9fcb",
+   "title": "v2.5.0",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-09T04:04:33+00:00",
+   "en_title": "v2.5.0",
+   "en_oneliner": "Open-source terminal agent OpenCode ships v2.5.0, with no detailed release notes attached this time.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T2",
+   "tags": [
+    "release"
+   ],
+   "score": 85,
+   "reason": "Covers release · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 70.7,
+   "prev_rank": 10,
+   "prev_hot_score": 71.2
+  },
+  {
+   "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface-blog",
+   "published": "2026-12-09T00:00:00+00:00",
+   "en_title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "en_oneliner": "Hugging Face released recall-eval, a benchmark of 676 questions that tests whether memory tools can recover past decisions and conclusions from real coding-agent session transcripts, shipped with a scoring script and a baseline tool.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T2",
+   "tags": [
+    "Agent"
+   ],
+   "score": 85,
+   "reason": "Covers Agent · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 68.1,
+   "prev_rank": 14,
+   "prev_hot_score": 68.5
   }
  ]
 }
