@@ -8254,5 +8254,23 @@
   "zh_oneliner": "Qwen Code 发布 v0.29.8，强化冷启动目录边车的重试逻辑，优化托管智能体的外部 Shell 调用性能。",
   "en_title": "Release v0.29.8",
   "en_oneliner": "Qwen Code ships v0.29.8, hardening cold-start catalog sidecar retries and improving external shell-call performance for managed agents."
+ },
+ "https://www.langchain.com/blog/langsmith-managed-agents": {
+  "zh_title": "用 LangSmith 托管代理构建持久化智能体",
+  "zh_oneliner": "LangSmith 推出托管代理服务，团队可在任意模型厂商之上构建、部署并持续改进能长期运行的智能体，支持云端、自带云与自托管三种部署方式。",
+  "en_title": "Build persistent agents with LangSmith Managed Agents",
+  "en_oneliner": "LangSmith now offers managed agents, letting teams build, deploy and keep improving long-running agents on any model provider, in the cloud, BYOC or self-hosted."
+ },
+ "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2": {
+  "zh_title": "GitHub Copilot Visual Studio 十一月更新",
+  "zh_oneliner": "Visual Studio 中的 GitHub Copilot 在十一月更新里获得更多自定义能力，用户可以更精细地控制上下文、权限与工具。",
+  "en_title": "GitHub Copilot in Visual Studio — November update",
+  "en_oneliner": "The November update gives GitHub Copilot in Visual Studio more customization, with finer control over context, permissions and tools."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.49 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.49，此版本捆绑了新版命令行工具。",
+  "en_title": "SDK TypeScript Release v0.1.49",
+  "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.49, bundling a newer command-line tool."
  }
 }
