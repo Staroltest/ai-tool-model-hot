@@ -8242,5 +8242,17 @@
   "zh_oneliner": "谷歌正在南非与政策制定者共同设计 Policy Compass，帮助他们在草案阶段测试政策效果。",
   "en_title": "We’re co-designing an AI research assistant for policymakers.",
   "en_oneliner": "In South Africa, Google is building Policy Compass together with policymakers, a tool for testing draft policies before they take effect."
+ },
+ "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "zh_title": "会醒来的智能体：CUGA 如何监听、行动并回报告",
+  "zh_oneliner": "IBM Research 介绍 CUGA 智能体：它能持续监听环境变化、自主采取行动，并在完成后主动回报告进展。",
+  "en_title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "en_oneliner": "IBM Research introduces CUGA agents that keep listening to their environment, act on their own, and report back when done."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8": {
+  "zh_title": "Qwen Code v0.29.8 发布",
+  "zh_oneliner": "Qwen Code 发布 v0.29.8，强化冷启动目录边车的重试逻辑，优化托管智能体的外部 Shell 调用性能。",
+  "en_title": "Release v0.29.8",
+  "en_oneliner": "Qwen Code ships v0.29.8, hardening cold-start catalog sidecar retries and improving external shell-call performance for managed agents."
  }
 }
