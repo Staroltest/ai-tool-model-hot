@@ -8296,5 +8296,11 @@
   "zh_oneliner": "OpenAI 与 Moonshot 合作，在 ChatGPT 中加入更早的安全干预——聊天内提醒与短期封号，力求在暴力相关伤害发生前及时拦下。",
   "en_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
   "en_oneliner": "OpenAI is working with Moonshot on earlier safety steps inside ChatGPT — on-screen alerts and short account suspensions — aimed at stopping violence-related harm before it escalates."
+ },
+ "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+  "zh_title": "OpenAI 研究：回答一次 ChatGPT 查询要用多少水和电",
+  "zh_oneliner": "OpenAI 首次系统测算了 ChatGPT 和 Codex 单次回答背后的耗电、耗水与碳排放，并公开了测算方法和适用边界。",
+  "en_title": "How much water and electricity does AI use?",
+  "en_oneliner": "OpenAI has measured, for the first time in a systematic way, the electricity, water and carbon emissions behind a single ChatGPT or Codex answer, and published both its method and its limits."
  }
 }
