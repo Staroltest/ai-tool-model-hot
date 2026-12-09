@@ -8224,5 +8224,11 @@
   "zh_oneliner": "Claude Tag 在 Slack 中正式全面上线，团队可以在 Slack 对话里直接用上 Claude。",
   "en_title": "Claude Tag is now generally available in Slack",
   "en_oneliner": "Claude Tag is now generally available in Slack, letting teams bring Claude into their Slack conversations."
+ },
+ "https://huggingface.co/blog/recall-eval": {
+  "zh_title": "智能体的记忆能找到答案吗？HF 推出 recall-eval 评测",
+  "zh_oneliner": "Hugging Face 发布 recall-eval 评测集，用 676 道问题检验记忆工具能否从真实编程智能体会话记录中找回过去的决策与结论，并附带评分脚本与基线工具。",
+  "en_title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "en_oneliner": "Hugging Face released recall-eval, a benchmark of 676 questions that tests whether memory tools can recover past decisions and conclusions from real coding-agent session transcripts, shipped with a scoring script and a baseline tool."
  }
 }
