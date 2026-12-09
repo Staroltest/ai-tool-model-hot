@@ -8212,5 +8212,11 @@
   "zh_oneliner": "新的 Alpha 版允许为每个智能体单独指定模型供应商，并支持本地 ChatGPT 登录与会话历史管理。",
   "en_title": "OpenAI Agents SDK v1.0.0-alpha.6",
   "en_oneliner": "This alpha lets each agent use its own model provider, adds local ChatGPT sign-in, and improves conversation history handling."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4": {
+  "zh_title": "opencode-native 0.1.0-preview.4",
+  "zh_oneliner": "用 Rust 编写的 OpenCode 新终端客户端，界面与操作与官方 TUI 一致，自带服务端，当前为预览版。",
+  "en_title": "opencode-native 0.1.0-preview.4",
+  "en_oneliner": "A new Rust-built terminal client for OpenCode that mirrors the official TUI and ships with its own server, now in preview."
  }
 }
