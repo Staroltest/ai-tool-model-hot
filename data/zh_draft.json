@@ -8182,5 +8182,11 @@
   "zh_oneliner": "OpenAI 发布 Codex Rust 版 v0.175.0，例行版本更新。",
   "en_title": "rust-v0.175.0",
   "en_oneliner": "OpenAI releases Codex Rust v0.175.0 as a routine version update."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.5.0": {
+  "zh_title": "OpenCode v2.5.0 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.5.0，本次未附详细更新说明。",
+  "en_title": "v2.5.0",
+  "en_oneliner": "Open-source terminal agent OpenCode ships v2.5.0, with no detailed release notes attached this time."
  }
 }
