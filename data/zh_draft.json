@@ -8188,5 +8188,11 @@
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.5.0，本次未附详细更新说明。",
   "en_title": "v2.5.0",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.5.0, with no detailed release notes attached this time."
+ },
+ "https://www.langchain.com/blog/citizen-evaluator-developer": {
+  "zh_title": "Citizen Evaluator：Citizen Developer 缺失的另一半",
+  "zh_oneliner": "LangChain 认为让智能体顺利投入生产，业务专家也需要持续评估并改进智能体表现，并把这一角色命名为 Citizen Evaluator。",
+  "en_title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+  "en_oneliner": "LangChain argues that getting agents into production also requires business experts to keep evaluating and improving agent behavior, and names this role the Citizen Evaluator."
  }
 }
