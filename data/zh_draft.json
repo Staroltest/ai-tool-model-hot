@@ -8218,5 +8218,11 @@
   "zh_oneliner": "用 Rust 编写的 OpenCode 新终端客户端，界面与操作与官方 TUI 一致，自带服务端，当前为预览版。",
   "en_title": "opencode-native 0.1.0-preview.4",
   "en_oneliner": "A new Rust-built terminal client for OpenCode that mirrors the official TUI and ships with its own server, now in preview."
+ },
+ "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+  "zh_title": "Claude Tag 现已在 Slack 全面开放",
+  "zh_oneliner": "Claude Tag 在 Slack 中正式全面上线，团队可以在 Slack 对话里直接用上 Claude。",
+  "en_title": "Claude Tag is now generally available in Slack",
+  "en_oneliner": "Claude Tag is now generally available in Slack, letting teams bring Claude into their Slack conversations."
  }
 }
