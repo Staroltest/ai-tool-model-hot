@@ -8404,5 +8404,17 @@
   "zh_oneliner": "谷歌发布 Gemini Transcribe 1 与实时版 Live 1，语音转文字更准，支持最长 8 小时音频、1000 个自定义术语与 8 人说话人区分。",
   "en_title": "Accurate, robust transcription for real-world audio",
   "en_oneliner": "Google releases Gemini Transcribe 1 and the real-time Live 1, with more accurate speech-to-text, up to 8 hours of audio, 1,000 custom terms, and speaker separation for up to 8 people."
+ },
+ "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga": {
+  "zh_title": "GitHub Copilot 图像生成功能正式全面推出",
+  "zh_oneliner": "在 Copilot 聊天中用文字描述想要的图片，就能直接得到可用于项目的文件。",
+  "en_title": "Image generation in GitHub Copilot is generally available",
+  "en_oneliner": "Describe the image you need in Copilot chat and get a file ready to use in your project."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9": {
+  "zh_title": "Qwen Code v0.29.9 发布",
+  "zh_oneliner": "Web Shell 新增磁盘空间不足提醒，会话改为由服务端管理，另有多项修复与改进。",
+  "en_title": "Release v0.29.9",
+  "en_oneliner": "Web Shell now warns about low disk space, sessions are now server-owned, plus assorted fixes and improvements."
  }
 }
