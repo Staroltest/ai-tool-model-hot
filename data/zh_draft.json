@@ -8416,5 +8416,29 @@
   "zh_oneliner": "Web Shell 新增磁盘空间不足提醒，会话改为由服务端管理，另有多项修复与改进。",
   "en_title": "Release v0.29.9",
   "en_oneliner": "Web Shell now warns about low disk space, sessions are now server-owned, plus assorted fixes and improvements."
+ },
+ "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models": {
+  "zh_title": "为什么开放模型重要，团队何时应该定制它们",
+  "zh_oneliner": "英伟达撰文探讨开放模型的价值，以及团队在什么情况下值得投入定制微调。",
+  "en_title": "Why Open Models Matter, and When Should Teams Customize Them",
+  "en_oneliner": "NVIDIA looks at why open models matter and when teams should invest in customizing them."
+ },
+ "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga": {
+  "zh_title": "GitHub Desktop 4.0：Copilot 辅助提交与按账号区分提交身份",
+  "zh_oneliner": "GitHub Desktop 4.0 正式发布，每个账号拥有独立提交身份，Copilot 还能把改动自动归组为聚焦的提交。",
+  "en_title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+  "en_oneliner": "GitHub Desktop 4.0 is out with a separate commit identity per account, while Copilot sorts your edits into focused commits."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50": {
+  "zh_title": "Qwen Code SDK TypeScript v0.1.50 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 发布 v0.1.50，内置的 CLI 版本同步更新。",
+  "en_title": "SDK TypeScript Release v0.1.50",
+  "en_oneliner": "Qwen Code's TypeScript SDK reaches v0.1.50, with the bundled CLI updated alongside."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9": {
+  "zh_title": "Qwen Code Desktop v0.29.9 发布",
+  "zh_oneliner": "Qwen Code 桌面版更新到 v0.29.9，修复托管 Hook 大输入分块等问题，并支持远程 SSH Docker 控制。",
+  "en_title": "Qwen Code Desktop v0.29.9",
+  "en_oneliner": "Qwen Code Desktop updates to v0.29.9, fixing hosted-hook chunking for large inputs and adding remote SSH Docker control."
  }
 }
