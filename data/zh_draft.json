@@ -8320,5 +8320,11 @@
   "zh_oneliner": "Anthropic 推出异步工具，Claude 不必等工具返回结果再继续，可边等测试运行边处理其他任务，现已在 Messages API 全面开放。",
   "en_title": "Keep agents working while they wait for tools",
   "en_oneliner": "Anthropic has launched async tools, letting Claude keep working on other tasks while a tool call runs instead of waiting for its result; now generally available in the Messages API."
+ },
+ "https://huggingface.co/blog/evaleval-eu-ai-office": {
+  "zh_title": "欧盟 AI 办公室有害操纵评测的开放标准化报告",
+  "zh_oneliner": "欧盟 AI 办公室发布有害操纵评测报告，Hugging Face 把其中 16 项评测以统一格式公开，覆盖 19 个基准与 10 类操纵场景，运行记录可供复核。",
+  "en_title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "en_oneliner": "The EU AI Office has published its harmful-manipulation evaluation report, and Hugging Face has released sixteen of its evaluations in a common format, spanning nineteen benchmarks and ten manipulation scenarios, with run records open for review."
  }
 }
