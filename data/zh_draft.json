@@ -8302,5 +8302,11 @@
   "zh_oneliner": "Copilot 代码评审新增按严重程度筛选评论的仓库设置，开发者可自行决定哪些级别的评论出现在拉取请求中。",
   "en_title": "Severity filters for GitHub Copilot code review",
   "en_oneliner": "Copilot code review gains a repository setting to filter review comments by severity, letting developers choose which levels appear on pull requests."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-341": {
+  "zh_title": "Claude Code 2.1.341",
+  "zh_oneliner": "本次更新为模型请求加了自定义请求头设置以适配短期令牌网关，自托管运行器新增健康检查端点与指标，沙箱命令默认不再读取已保存的登录凭据。",
+  "en_title": "Claude Code 2.1.341",
+  "en_oneliner": "This update adds a custom request-header setting for model calls to work with short-lived-token gateways, health-check endpoints and metrics for self-hosted runners, and stops sandboxed commands from reading saved logins by default."
  }
 }
