@@ -8338,5 +8338,11 @@
   "zh_oneliner": "QVAC 推出 TranscribePsy2 多语言语音识别模型，精度更高，从手机到 GPU 各类设备都能部署。",
   "en_title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
   "en_oneliner": "QVAC's TranscribePsy2 delivers more accurate multilingual speech recognition that runs on everything from phones to GPUs."
+ },
+ "https://claude.com/resources/articles/async-tools": {
+  "zh_title": "让 Claude 智能体在等待工具时继续工作",
+  "zh_oneliner": "Anthropic 推出异步工具，Claude 不必等工具返回结果再继续，可边等测试运行边处理其他任务，现已在 Messages API 全面开放。",
+  "en_title": "Keep agents working while they wait for tools",
+  "en_oneliner": "Anthropic has launched async tools, letting Claude keep working on other tasks while a tool call runs instead of waiting for its result; now generally available in the Messages API."
  }
 }
