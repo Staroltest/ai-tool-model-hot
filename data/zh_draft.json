@@ -8344,5 +8344,17 @@
   "zh_oneliner": "Ai2 预告下一代 Olmo：726 亿参数混合专家模型，每 token 仅激活 41 亿参数，在 3072 块 Cloud TPU v4 上用 17.8 天完成 14 万亿 token 预训练，效果追平 Olmo 3 32B 且训练算力省约七成，目标 2027 年初发布。",
   "en_title": "Training the next Olmo with Google Cloud TPUs",
   "en_oneliner": "Ai2 previews the next Olmo: a 72.6B-parameter mixture-of-experts model with only 4.1B parameters active per token, pretrained on 14 trillion tokens in 17.8 days across 3,072 Cloud TPU v4 chips, matching Olmo 3 32B while using roughly 70% less training compute, with release targeted for early 2027."
+ },
+ "https://openai.com/index/investing-in-san-francisco-housing": {
+  "zh_title": "OpenAI 投资旧金山住房建设",
+  "zh_oneliner": "OpenAI 向住房加速基金提供最高 1 亿美元贷款，帮助旧金山停滞的住房项目破土开工。",
+  "en_title": "Investing in San Francisco",
+  "en_oneliner": "OpenAI will lend as much as $100 million through the Housing Accelerator Fund so paused residential projects in San Francisco can start construction."
+ },
+ "https://huggingface.co/blog/phonon-15-languages": {
+  "zh_title": "Phonon 语音合成现已支持 15 种语言",
+  "zh_oneliner": "Phonon 语音合成模型把支持的语种扩展到 15 种。",
+  "en_title": "Phonon TTS now speaks 15 languages",
+  "en_oneliner": "The Phonon text-to-speech model now supports 15 languages."
  }
 }
