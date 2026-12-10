@@ -8332,5 +8332,11 @@
   "zh_oneliner": "GitHub Copilot 应用现在支持直接创建和编辑 Word、Excel 与 PowerPoint 文档，写产品计划、做发布演示或分析表格都不必离开 Copilot。",
   "en_title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
   "en_oneliner": "The GitHub Copilot app can now create and edit Word, Excel, and PowerPoint documents directly, so product plans, release decks, and spreadsheet analysis stay inside Copilot."
+ },
+ "https://huggingface.co/blog/qvac/transcribepsy2": {
+  "zh_title": "QVAC TranscribePsy2：更精准的多语言语音识别，从手机到 GPU 都能跑",
+  "zh_oneliner": "QVAC 推出 TranscribePsy2 多语言语音识别模型，精度更高，从手机到 GPU 各类设备都能部署。",
+  "en_title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "en_oneliner": "QVAC's TranscribePsy2 delivers more accurate multilingual speech recognition that runs on everything from phones to GPUs."
  }
 }
