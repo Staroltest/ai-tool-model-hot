@@ -3785,24 +3785,6 @@
   "en_title": "Ukraine’s fiber-optic drones get squeezed by AI data center demand",
   "en_oneliner": "Ukraine is competing with Russia — and with data centers — over optical fiber supply from China."
  },
- "https://deepmind.google/blog/introducing-alphaproof-code": {
-  "zh_title": "AlphaProof Code：深度验证复杂软件的突破",
-  "zh_oneliner": "AlphaProof Code 的智能体用 Lean 写了 300 万行证明，验证了 Signal 核心加密代码。",
-  "en_title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-  "en_oneliner": "AlphaProof Code's agents produced three million lines of Lean proofs to verify Signal's core encryption code."
- },
- "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
-  "zh_title": "OpenAI 帮护工把 AI 用在日常生活里",
-  "zh_oneliner": "OpenAI Academy 在美国五个城市为护工办免费 ChatGPT 实践课，帮他们掌握日常可用的 AI 技能。",
-  "en_title": "Helping caregivers use AI in everyday life",
-  "en_oneliner": "OpenAI Academy is running free hands-on ChatGPT classes for caregivers across five U.S. cities, teaching AI skills they can use day to day."
- },
- "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models": {
-  "zh_title": "DeepMind 开放 AI 天气模型背后的数据集",
-  "zh_oneliner": "降水与地球静止卫星的基础数据集开放出来，让大家更清楚地观测地球。",
-  "en_title": "Opening the datasets behind our AI weather models",
-  "en_oneliner": "Open foundational datasets on precipitation and geostationary satellites make it easier to observe the planet."
- },
  "https://www.wired.com/story/the-ai-safety-debate-has-lost-the-plot-we-asked-10-experts-what-the-real-nightmares-are": {
   "zh_title": "AI 安全辩论跑偏了，10 位专家说真正的噩梦是什么",
   "zh_oneliner": "核灾难的风险是真实的，中美主导权之争也有后果，但没必要对天网式末日恐慌，10 位专家讲了真正值得担心的事。",
@@ -6700,12 +6682,6 @@
   "zh_oneliner": "一次常规维护发布，终端组件 opencode-pty 升到 0.5.1。",
   "en_title": "process-daemon v0.5.1",
   "en_oneliner": "A routine maintenance release taking the terminal component opencode-pty to 0.5.1."
- },
- "https://github.com/anomalyco/opencode/releases/tag/v2.2.7": {
-  "zh_title": "OpenCode v2.2.7：模型选择器支持 GitHub Copilot Auto",
-  "zh_oneliner": "模型选择器新增 Auto 选项，有 Auto 额度的 Copilot 账号可让路由器按会话自动挑模型，并享受 Auto 折扣。",
-  "en_title": "v2.2.7",
-  "en_oneliner": "The model picker gains an Auto option: Copilot accounts with an Auto pool get per-session model routing from Copilot's router, billed at the Auto rate."
  },
  "https://github.com/anomalyco/opencode/releases/tag/v2.2.6": {
   "zh_title": "OpenCode v2.2.6：MCP 连接可在项目间共享",
