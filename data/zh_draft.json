@@ -8368,5 +8368,11 @@
   "zh_oneliner": "Codex 推出 0.176.0 版本，带来 Rust 侧的最新更新。",
   "en_title": "rust-v0.176.0",
   "en_oneliner": "Codex ships version 0.176.0 with the latest Rust-side updates."
+ },
+ "https://huggingface.co/blog/color-speech": {
+  "zh_title": "用开源模型加速 Color 语音助手 Beta 版开发",
+  "zh_oneliner": "Color 团队分享如何借助 Hugging Face 语音转语音框架与 Qwen3-TTS 等开源模型，搭建更灵敏的轮次检测、更轻量的语音服务与实时唇形同步，让语音助手 Beta 版开发提速。",
+  "en_title": "Accelerating Color’s beta development with open models",
+  "en_oneliner": "The Color team shares how Hugging Face's speech-to-speech framework and open models like Qwen3-TTS power snappier turn-taking, lighter voice serving, and real-time lipsync to speed up its voice assistant's beta development."
  }
 }
