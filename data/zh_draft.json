@@ -8314,5 +8314,11 @@
   "zh_oneliner": "企业版现可沿用公司已有的敏感度分级来管控 Claude 的使用：带标签的文件和邮件可在 Microsoft 365 连接器里被拦截，上传文件能实时校验标签，合规 API 还能回看标签记录。",
   "en_title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
   "en_oneliner": "Enterprise customers can now apply their existing sensitivity classifications to Claude usage: labeled files and emails can be blocked in the Microsoft 365 connector, uploads get real-time label checks, and the Compliance API surfaces label records."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5": {
+  "zh_title": "opencode-native 0.1.0-preview.5 发布",
+  "zh_oneliner": "OpenCode 发布 Rust 编写的终端客户端 opencode-native，复刻原版 TUI 的使用体验，下载包内含服务端，目前处于预览阶段。",
+  "en_title": "opencode-native 0.1.0-preview.5",
+  "en_oneliner": "OpenCode has released opencode-native, a Rust terminal client that mirrors the original TUI experience and ships with the server included, now in preview."
  }
 }
