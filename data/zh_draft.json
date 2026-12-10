@@ -8446,5 +8446,11 @@
   "zh_oneliner": "NVIDIA 详解 Nemotron 3 与 3.5 系列的训练数据来源，72 个数据集已在 Hugging Face 公开，涵盖预训练语料、指令微调与强化学习，并介绍了大规模合成数据的生成与校验方法。",
   "en_title": "The Open Data Behind Nemotron Models",
   "en_oneliner": "NVIDIA details the training data behind the Nemotron 3 and 3.5 models: 72 datasets are public on Hugging Face, covering pretraining corpora, instruction tuning and reinforcement learning, plus how its synthetic data is generated and verified at scale."
+ },
+ "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot": {
+  "zh_title": "GitHub Copilot 支持编程式工具调用",
+  "zh_oneliner": "Copilot CLI、Copilot 应用与 Copilot SDK 现已支持编程式工具调用，可公开预览启用，开发者能以代码方式让智能体按需调用外部工具。",
+  "en_title": "Programmatic tool calling in GitHub Copilot",
+  "en_oneliner": "Developers can now enable programmatic tool calling across Copilot CLI, the Copilot app and its SDK, currently in public preview, so agents can reach external tools from code on demand."
  }
 }
