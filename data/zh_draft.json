@@ -8320,5 +8320,17 @@
   "zh_oneliner": "OpenCode 发布 Rust 编写的终端客户端 opencode-native，复刻原版 TUI 的使用体验，下载包内含服务端，目前处于预览阶段。",
   "en_title": "opencode-native 0.1.0-preview.5",
   "en_oneliner": "OpenCode has released opencode-native, a Rust terminal client that mirrors the original TUI experience and ships with the server included, now in preview."
+ },
+ "https://claude.com/resources/articles/explore-artifacts": {
+  "zh_title": "发现并复用同事分享的 Artifacts",
+  "zh_oneliner": "Claude 新增 artifacts 共享发现入口，团队成员可以直接找到同事分享的 artifacts 并在此基础上继续搭建。",
+  "en_title": "Find and build on artifacts your coworkers share",
+  "en_oneliner": "Claude adds a way to discover artifacts shared by coworkers, so teammates can find them and build on top of them."
+ },
+ "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app": {
+  "zh_title": "在 GitHub Copilot 应用内处理 Word、Excel 与 PowerPoint 文件",
+  "zh_oneliner": "GitHub Copilot 应用现在支持直接创建和编辑 Word、Excel 与 PowerPoint 文档，写产品计划、做发布演示或分析表格都不必离开 Copilot。",
+  "en_title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+  "en_oneliner": "The GitHub Copilot app can now create and edit Word, Excel, and PowerPoint documents directly, so product plans, release decks, and spreadsheet analysis stay inside Copilot."
  }
 }
