@@ -8398,5 +8398,11 @@
   "zh_oneliner": "谷歌搜索的 Search Live 在语音对话中加入视觉回应，边聊边看更直观。",
   "en_title": "Search Live adds new visual responses for your voice conversations.",
   "en_oneliner": "Google Search Live now shows visual responses during voice conversations, making hands-free chats easier to follow."
+ },
+ "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+  "zh_title": "Gemini Transcribe 1：面向真实场景音频的精准转录",
+  "zh_oneliner": "谷歌发布 Gemini Transcribe 1 与实时版 Live 1，语音转文字更准，支持最长 8 小时音频、1000 个自定义术语与 8 人说话人区分。",
+  "en_title": "Accurate, robust transcription for real-world audio",
+  "en_oneliner": "Google releases Gemini Transcribe 1 and the real-time Live 1, with more accurate speech-to-text, up to 8 hours of audio, 1,000 custom terms, and speaker separation for up to 8 people."
  }
 }
