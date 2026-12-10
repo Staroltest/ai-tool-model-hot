@@ -8308,5 +8308,11 @@
   "zh_oneliner": "本次更新为模型请求加了自定义请求头设置以适配短期令牌网关，自托管运行器新增健康检查端点与指标，沙箱命令默认不再读取已保存的登录凭据。",
   "en_title": "Claude Code 2.1.341",
   "en_oneliner": "This update adds a custom request-header setting for model calls to work with short-lived-token gateways, health-check endpoints and metrics for self-hosted runners, and stops sandboxed commands from reading saved logins by default."
+ },
+ "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
+  "zh_title": "Claude Enterprise 支持 Microsoft Purview 敏感度标签（MIP）",
+  "zh_oneliner": "企业版现可沿用公司已有的敏感度分级来管控 Claude 的使用：带标签的文件和邮件可在 Microsoft 365 连接器里被拦截，上传文件能实时校验标签，合规 API 还能回看标签记录。",
+  "en_title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+  "en_oneliner": "Enterprise customers can now apply their existing sensitivity classifications to Claude usage: labeled files and emails can be blocked in the Microsoft 365 connector, uploads get real-time label checks, and the Compliance API surfaces label records."
  }
 }
