@@ -8332,5 +8332,11 @@
   "zh_oneliner": "DeepMind 推出 AlphaFold Kinome，用蛋白质三维结构绘制六个物种的细胞信号传导图谱，给药物研发和细胞生物学研究提供新的参考。",
   "en_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
   "en_oneliner": "DeepMind introduces AlphaFold Kinome, using 3D protein structures to chart cell signaling pathways across six species, offering a new reference for drug discovery and cell biology research."
+ },
+ "https://openai.com/index/honoring-human-rights-defenders": {
+  "zh_title": "致敬人权捍卫者",
+  "zh_oneliner": "世界人权日之际，OpenAI 面向使用 AI 的人权捍卫者整理了一份实用资源，涵盖账号安全、数据管理与问题反馈。",
+  "en_title": "Honoring human rights defenders",
+  "en_oneliner": "On Human Rights Day, OpenAI published a guide for rights defenders working with AI, with tips on securing accounts, handling data, and raising concerns."
  }
 }
