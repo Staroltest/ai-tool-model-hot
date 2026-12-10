@@ -8356,5 +8356,17 @@
   "zh_oneliner": "Phonon 语音合成模型把支持的语种扩展到 15 种。",
   "en_title": "Phonon TTS now speaks 15 languages",
   "en_oneliner": "The Phonon text-to-speech model now supports 15 languages."
+ },
+ "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": {
+  "zh_title": "谷歌与美国农业局合作支持美国农民",
+  "zh_oneliner": "谷歌介绍与美国农业局的合作，以 AI 与网络基础设施助力美国农民的生产经营。",
+  "en_title": "Our work with the Farm Bureau to support U.S. farmers",
+  "en_oneliner": "Google describes its partnership with the American Farm Bureau, bringing AI and network infrastructure to U.S. farmers."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0": {
+  "zh_title": "Codex 发布 rust-v0.176.0",
+  "zh_oneliner": "Codex 推出 0.176.0 版本，带来 Rust 侧的最新更新。",
+  "en_title": "rust-v0.176.0",
+  "en_oneliner": "Codex ships version 0.176.0 with the latest Rust-side updates."
  }
 }
