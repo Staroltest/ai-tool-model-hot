@@ -8452,5 +8452,17 @@
   "zh_oneliner": "Copilot CLI、Copilot 应用与 Copilot SDK 现已支持编程式工具调用，可公开预览启用，开发者能以代码方式让智能体按需调用外部工具。",
   "en_title": "Programmatic tool calling in GitHub Copilot",
   "en_oneliner": "Developers can now enable programmatic tool calling across Copilot CLI, the Copilot app and its SDK, currently in public preview, so agents can reach external tools from code on demand."
+ },
+ "https://openai.com/policies/au-privacy-information": {
+  "zh_title": "澳大利亚用户补充隐私说明",
+  "zh_oneliner": "OpenAI 针对澳大利亚用户补充了隐私说明，讲清其程序会用到哪些个人信息来管理账户和提供个性化服务。",
+  "en_title": "Additional privacy information for Australian users",
+  "en_oneliner": "OpenAI published extra privacy details for people in Australia, covering how account data is handled and services are tailored."
+ },
+ "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+  "zh_title": "用 AI 重建分子结构",
+  "zh_oneliner": "OpenAI 与 Ligo Biosciences 推出冷冻电镜评测 CryoAnalysisBench，用 100 项任务检验 AI 解析分子结构的能力，GPT-6.2 Astra 在部分较简单的结构上达到了专家水平。",
+  "en_title": "Reconstructing molecular structures with AI",
+  "en_oneliner": "OpenAI and Ligo Biosciences released CryoAnalysisBench, a benchmark of 100 cryo-EM tasks for testing AI on molecular structure analysis, with GPT-6.2 Astra matching expert results on some simpler structures."
  }
 }
