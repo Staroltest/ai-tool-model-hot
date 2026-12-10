@@ -8326,5 +8326,11 @@
   "zh_oneliner": "欧盟 AI 办公室发布有害操纵评测报告，Hugging Face 把其中 16 项评测以统一格式公开，覆盖 19 个基准与 10 类操纵场景，运行记录可供复核。",
   "en_title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
   "en_oneliner": "The EU AI Office has published its harmful-manipulation evaluation report, and Hugging Face has released sixteen of its evaluations in a common format, spanning nineteen benchmarks and ten manipulation scenarios, with run records open for review."
+ },
+ "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+  "zh_title": "AlphaFold Kinome：绘制细胞内部信号网络",
+  "zh_oneliner": "DeepMind 推出 AlphaFold Kinome，用蛋白质三维结构绘制六个物种的细胞信号传导图谱，给药物研发和细胞生物学研究提供新的参考。",
+  "en_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "en_oneliner": "DeepMind introduces AlphaFold Kinome, using 3D protein structures to chart cell signaling pathways across six species, offering a new reference for drug discovery and cell biology research."
  }
 }
