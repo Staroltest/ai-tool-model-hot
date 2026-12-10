@@ -8464,5 +8464,11 @@
   "zh_oneliner": "OpenAI 与 Ligo Biosciences 推出冷冻电镜评测 CryoAnalysisBench，用 100 项任务检验 AI 解析分子结构的能力，GPT-6.2 Astra 在部分较简单的结构上达到了专家水平。",
   "en_title": "Reconstructing molecular structures with AI",
   "en_oneliner": "OpenAI and Ligo Biosciences released CryoAnalysisBench, a benchmark of 100 cryo-EM tasks for testing AI on molecular structure analysis, with GPT-6.2 Astra matching expert results on some simpler structures."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.0": {
+  "zh_title": "Codex 发布 Rust 0.177.0",
+  "zh_oneliner": "OpenAI 的终端智能体 Codex 推出 Rust 0.177.0 例行版本更新。",
+  "en_title": "rust-v0.177.0",
+  "en_oneliner": "OpenAI's terminal agent Codex ships its routine Rust 0.177.0 release."
  }
 }
