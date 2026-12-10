@@ -8440,5 +8440,11 @@
   "zh_oneliner": "Qwen Code 桌面版更新到 v0.29.9，修复托管 Hook 大输入分块等问题，并支持远程 SSH Docker 控制。",
   "en_title": "Qwen Code Desktop v0.29.9",
   "en_oneliner": "Qwen Code Desktop updates to v0.29.9, fixing hosted-hook chunking for large inputs and adding remote SSH Docker control."
+ },
+ "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+  "zh_title": "Nemotron 模型背后的开放训练数据",
+  "zh_oneliner": "NVIDIA 详解 Nemotron 3 与 3.5 系列的训练数据来源，72 个数据集已在 Hugging Face 公开，涵盖预训练语料、指令微调与强化学习，并介绍了大规模合成数据的生成与校验方法。",
+  "en_title": "The Open Data Behind Nemotron Models",
+  "en_oneliner": "NVIDIA details the training data behind the Nemotron 3 and 3.5 models: 72 datasets are public on Hugging Face, covering pretraining corpora, instruction tuning and reinforcement learning, plus how its synthetic data is generated and verified at scale."
  }
 }
