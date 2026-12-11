@@ -8542,5 +8542,11 @@
   "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.177.3 补丁版本，延续其 Rust 实现的高频小步迭代。",
   "en_title": "rust-v0.177.3",
   "en_oneliner": "OpenAI's coding agent Codex ships the rust-v0.177.3 patch release, keeping up the frequent small-step iteration of its Rust build."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1": {
+  "zh_title": "OpenCode process-daemon v0.6.1 发布",
+  "zh_oneliner": "OpenCode 更新其 process-daemon 组件至 0.6.1 版，属例行维护发布。",
+  "en_title": "process-daemon-v0.6.1",
+  "en_oneliner": "OpenCode bumps its process-daemon component to version 0.6.1 in a routine maintenance release."
  }
 }
