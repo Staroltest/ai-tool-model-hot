@@ -8530,5 +8530,11 @@
   "zh_oneliner": "OpenCode 推出用 Rust 重写的原生终端客户端预览版，界面与操作沿用原有 TUI 并内置同一套服务端，本版重点改进子智能体弹窗与滚动布局。",
   "en_title": "opencode-native 0.1.0-preview.6",
   "en_oneliner": "OpenCode ships a preview of its Rust-built native terminal client, keeping the familiar TUI look and bundled server while reworking the subagent popup and scroll layout."
+ },
+ "https://devin.ai/blog/gpt-6-3-astra": {
+  "zh_title": "GPT-6.3 Astra 现已登陆 Devin",
+  "zh_oneliner": "Devin 桌面端与命令行工具已接入 GPT-6.3 Astra，其 FrontierCode 2.0 得分与上一代持平，成本约为其四分之三。",
+  "en_title": "GPT-6.3 Astra is now available in Devin",
+  "en_oneliner": "Devin's desktop app and CLI now offer GPT-6.3 Astra, matching its predecessor on FrontierCode 2.0 at roughly three-quarters of the cost."
  }
 }
