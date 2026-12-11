@@ -8375,12 +8375,6 @@
   "en_title": "Accelerating Color’s beta development with open models",
   "en_oneliner": "The Color team shares how Hugging Face's speech-to-speech framework and open models like Qwen3-TTS power snappier turn-taking, lighter voice serving, and real-time lipsync to speed up its voice assistant's beta development."
  },
- "https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-transcribe-1": {
-  "zh_title": "Gemini Transcribe 上线：为真实场景音频带来准确稳健的转录",
-  "zh_oneliner": "DeepMind 推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1，主打真实场景音频的准确转录与稳健表现。",
-  "en_title": "Accurate, robust transcription for real-world audio",
-  "en_oneliner": "DeepMind releases Gemini Transcribe Live 1 and Gemini Transcribe 1, aiming for accurate, robust transcription of real-world audio."
- },
  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
   "zh_title": "SynthID Detector 更新：支持 C2PA 内容凭证并推出 Verify AI API",
   "zh_oneliner": "谷歌升级 SynthID Detector，可核验 C2PA 内容凭证，同时推出 Verify AI API，帮助辨别 AI 生成内容。",

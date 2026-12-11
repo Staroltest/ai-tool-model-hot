@@ -2763,9 +2763,14 @@ def group_similar(items):
                 mnorm = _norm_title(m.get("zh_title") or m["title"])
                 if len(mnorm) < 10:
                     continue
+                # 2026-12-11 把关：原文标题归一化后完全相同也算同事件（源站改
+                # slug 重发同一文章时，两条中文标题各自翻译不同，上面拦不住）
+                en_norm = _norm_title(it.get("title"))
+                en_mnorm = _norm_title(m.get("title"))
                 if norm == mnorm or (
                         (norm.startswith(mnorm) or mnorm.startswith(norm))
-                        and min(len(norm), len(mnorm)) / max(len(norm), len(mnorm)) >= 0.8):
+                        and min(len(norm), len(mnorm)) / max(len(norm), len(mnorm)) >= 0.8) or (
+                        len(en_norm) >= 10 and en_norm == en_mnorm):
                     g["extra"].append(it)
                     merged = True
                     break
@@ -2774,15 +2779,36 @@ def group_similar(items):
     return groups
 
 
+def _pub_day(it):
+    """条目发布日（YYYY-MM-DD），供同事件判定用：优先内存里的 _pub。"""
+    p = it.get("_pub")
+    if p is not None:
+        try:
+            return p.strftime("%Y-%m-%d")
+        except AttributeError:
+            pass
+    return (it.get("published") or "")[:10]
+
+
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增）：归一化标题一短一长、
     短者是长者的前缀且至少 10 字 -> 同一事件（如两家媒体同报 UE 5.9 预览）。
     只用于精选/热点/日报的取前 N 去重，时间线不受影响。"""
     na = _norm_title(a.get("zh_title") or a["title"])
     nb = _norm_title(b.get("zh_title") or b["title"])
-    if len(na) < 10 or len(nb) < 10:
-        return False
-    return na.startswith(nb) or nb.startswith(na)
+    if len(na) >= 10 and len(nb) >= 10:
+        if na.startswith(nb) or nb.startswith(na):
+            return True
+    # 2026-12-11 把关：原文标题归一化后完全相同且同源同日 -> 同一文章换
+    # slug 重发（如 DeepMind 将 Gemini Transcribe 一文改 slug 后 feed 又
+    # 推一遍；两条中文标题各自翻译不同，中文前缀规则拦不住）。同源 + 同
+    # 日双条件，避免不同产品撞同名版本号被误并。
+    ea = _norm_title(a.get("title"))
+    eb = _norm_title(b.get("title"))
+    if len(ea) >= 10 and ea == eb and a.get("source_id") == b.get("source_id"):
+        if _pub_day(a) and _pub_day(a) == _pub_day(b):
+            return True
+    return False
 
 
 def dedup_topics(items):
