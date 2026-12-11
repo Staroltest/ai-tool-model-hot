@@ -8506,5 +8506,11 @@
   "zh_oneliner": "Google DeepMind 推出 CANOS-PST 与 CANOS-Switch，帮助电网运营方在毫秒级缓解输电拥堵。",
   "en_title": "Easing power grid congestion",
   "en_oneliner": "Google DeepMind's CANOS-PST and CANOS-Switch help operators ease transmission congestion within milliseconds."
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0": {
+  "zh_title": "Pydantic AI v2.81.0 发布",
+  "zh_oneliner": "Pydantic AI 发布 v2.81.0，工具异常可回传给模型处理，新增 Bedrock AgentCore 沙箱工作区，Pax 还能即时加载自己刚写的插件。",
+  "en_title": "v2.81.0 (2026-12-11)",
+  "en_oneliner": "Pydantic AI ships v2.81.0, letting tool errors go back to the model, adding a Bedrock AgentCore sandbox workspace, and allowing Pax to hot-load plugins it authored moments earlier."
  }
 }
