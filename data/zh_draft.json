@@ -8476,5 +8476,11 @@
   "zh_oneliner": "OpenAI 的终端智能体 Codex 推出 Rust 0.177.1 版本更新。",
   "en_title": "rust-v0.177.1",
   "en_oneliner": "OpenAI's terminal agent Codex ships Rust version 0.177.1."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.1": {
+  "zh_title": "Codex rust-v0.176.1",
+  "zh_oneliner": "OpenAI Codex 的 Rust 版命令行工具发布 0.176.1 补丁版本。",
+  "en_title": "rust-v0.176.1",
+  "en_oneliner": "OpenAI's Codex Rust command-line tool ships patch release 0.176.1."
  }
 }
