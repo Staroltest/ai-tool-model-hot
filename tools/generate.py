@@ -2808,7 +2808,30 @@ def _same_topic(a, b):
     if len(ea) >= 10 and ea == eb and a.get("source_id") == b.get("source_id"):
         if _pub_day(a) and _pub_day(a) == _pub_day(b):
             return True
+    # 2026-12-12 把关：同一 changelog/releases 源的同产品多版本只留最新
+    # 一条进榜（Codex rust-v0.177.2 与 .3 同进日报、Claude Code 2.1.341
+    # 与 2.1.345 同占热点两席，旧版本对读者无增量）。判定：同源且源 id
+    # 含 releases/changelog、两标题都带版本号、去掉数字后字母词干相同
+    # （纯版本号标题词干为空也算同产品）。Qwen Code 主包/Desktop/SDK
+    # 词干不同，不受影响；模型发布源不在此列，不会误并两款新模型。
+    sid = a.get("source_id") or ""
+    if sid and sid == b.get("source_id") and ("releases" in sid or "changelog" in sid):
+        ta, tb = a.get("title") or "", b.get("title") or ""
+        if re.search(r"\d+\.\d+", ta) and re.search(r"\d+\.\d+", tb):
+            stem = lambda t: re.sub(r"[^a-z]", "", re.sub(r"\d+(\.\d+)*", "", t.lower()))
+            if stem(ta) == stem(tb):
+                return True
     return False
+
+
+def _rank_key(it, field="score"):
+    """榜单排序键（2026-12-12 把关）：分数封顶 100 后同分条目原按库内
+    顺序排，Pydantic AI 小版本因此压过 GPT-6.3 Astra 成日报头条。
+    同分依次比：模型发布优先、T1 官方源优先、发布时间新者优先。"""
+    pub = it.get("_pub")
+    ts = pub.timestamp() if pub is not None else 0
+    return (it.get(field, 0), it.get("category") == "model",
+            it.get("_tier") == "T1", ts)
 
 
 def dedup_topics(items):
@@ -4503,12 +4526,12 @@ def main():
         live.append(item)
 
     # 可选 LLM 重排（无 Key 时直接跳过）
-    live.sort(key=lambda x: x["score"], reverse=True)
+    live.sort(key=lambda x: _rank_key(x), reverse=True)
     live = maybe_llm_rerank(live, site)
 
     recent_48h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["selected_hours"])]
     selected = [it for it in recent_48h if it["score"] >= sc["selected_min"]]
-    selected.sort(key=lambda x: x["score"], reverse=True)
+    selected.sort(key=lambda x: _rank_key(x), reverse=True)
     selected = cap_per_source(dedup_topics(selected),
                               sc.get("daily_source_cap", 0))[:sc["daily_top"]]
 
@@ -4520,7 +4543,7 @@ def main():
     # 新鲜度一顶就把 55 分的评测/随笔/基准看板顶进榜；门槛取 65，低于
     # 日报 selected_min=70，7 天窗内的真发布不被误伤）
     hot_pool = [it for it in last_7d if it["score"] >= sc.get("hot_min", 0)]
-    hot = cap_per_source(dedup_topics(sorted(hot_pool, key=lambda x: x["hot_score"], reverse=True)),
+    hot = cap_per_source(dedup_topics(sorted(hot_pool, key=lambda x: _rank_key(x, "hot_score"), reverse=True)),
                          sc.get("hot_source_cap", 0))[:sc["hot_top"]]
     timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
 
@@ -4786,7 +4809,7 @@ def main():
         f.write(render_topics_index(site, tag_counts_en, lang="en"))
 
     # RSS / robots / sitemap / favicon（C5；每轮都写）
-    feed_items = sorted(recent_48h, key=lambda x: x["score"], reverse=True)[:20]
+    feed_items = sorted(recent_48h, key=lambda x: _rank_key(x), reverse=True)[:20]
     with open(os.path.join(root, "feed.xml"), "w", encoding="utf-8") as f:
         f.write(build_feed_xml(site, [pub_item(it) for it in feed_items]))
     with open(os.path.join(en_root, "feed.xml"), "w", encoding="utf-8") as f:
@@ -4928,7 +4951,7 @@ def main():
             # 2.1.331）；这类条目由热点榜与全部页在翻译后呈现，日报宁缺毋滥。
             eligible = [it for it in pool if it["score"] >= sc["selected_min"]
                         and it.get("zh_title")]
-            pool_sorted = sorted(eligible, key=lambda x: x["score"], reverse=True)
+            pool_sorted = sorted(eligible, key=lambda x: _rank_key(x), reverse=True)
             items = cap_per_source(dedup_topics(pool_sorted),
                                    sc.get("daily_source_cap", 0))[:sc["daily_top"]]
             per_cat = {}
@@ -4966,7 +4989,7 @@ def main():
             # 已有英文翻译的条目（2026-11-24 把关，防日报裸标题/无简介）。
             eligible = [it for it in pool if it["score"] >= sc["selected_min"]
                         and it.get("en_title")]
-            pool_sorted = sorted(eligible, key=lambda x: x["score"], reverse=True)
+            pool_sorted = sorted(eligible, key=lambda x: _rank_key(x), reverse=True)
             items = cap_per_source(dedup_topics(pool_sorted),
                                    sc.get("daily_source_cap", 0))[:sc["daily_top"]]
             per_cat = {}
@@ -5131,7 +5154,7 @@ def main():
         print(f"en daily: {daily_en['date']}, {len(daily_en['items'])} items")
 
         # --- 周报（滚动 7 天精选；每周只存一份快照）
-        last_7d_sorted = sorted(last_7d, key=lambda x: x["score"], reverse=True)
+        last_7d_sorted = sorted(last_7d, key=lambda x: _rank_key(x), reverse=True)
         weekly = build_period("weekly", last_7d_sorted, "过去 7 天")
         save_json(os.path.join(data_dir, "weekly.json"), weekly)
         weekly_data_dir = os.path.join(data_dir, "weekly")
@@ -5241,7 +5264,7 @@ def main():
         by_cat.setdefault(it["category"], []).append(it)
         by_src.setdefault(it["source_id"], []).append(it)
     for lst in list(by_cat.values()) + list(by_src.values()):
-        lst.sort(key=lambda x: x["score"], reverse=True)
+        lst.sort(key=lambda x: _rank_key(x), reverse=True)
     n_items = 0
     for it in live:
         picked = []
