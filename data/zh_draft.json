@@ -8512,5 +8512,17 @@
   "zh_oneliner": "Pydantic AI 发布 v2.81.0，工具异常可回传给模型处理，新增 Bedrock AgentCore 沙箱工作区，Pax 还能即时加载自己刚写的插件。",
   "en_title": "v2.81.0 (2026-12-11)",
   "en_oneliner": "Pydantic AI ships v2.81.0, letting tool errors go back to the model, adding a Bedrock AgentCore sandbox workspace, and allowing Pax to hot-load plugins it authored moments earlier."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.2": {
+  "zh_title": "Codex 发布 rust-v0.177.2",
+  "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.177.2 版本，延续其 Rust 实现的快速迭代节奏。",
+  "en_title": "rust-v0.177.2",
+  "en_oneliner": "OpenAI's coding agent Codex ships rust-v0.177.2, continuing the rapid iteration pace of its Rust implementation."
+ },
+ "https://openai.com/index/introducing-gpt-6-3-astra": {
+  "zh_title": "OpenAI 推出 GPT-6.3 Astra",
+  "zh_oneliner": "OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，面向最复杂的专业工作任务。",
+  "en_title": "Introducing GPT‑6.3 Astra",
+  "en_oneliner": "OpenAI unveils GPT-6.3 Astra, its latest flagship model aimed at the most demanding professional tasks."
  }
 }
