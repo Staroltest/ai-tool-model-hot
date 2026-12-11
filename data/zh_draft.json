@@ -8500,5 +8500,11 @@
   "zh_oneliner": "Hugging Face 探讨多智能体蜂群协作的适用场景，对比单体运行、留言板式沟通与 Artifactory 等方式何时真正带来收益。",
   "en_title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
   "en_oneliner": "Hugging Face explores when multi-agent swarm collaboration actually helps, comparing solo runs, messageboard-style communication, and Artifactory."
+ },
+ "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+  "zh_title": "缓解电网拥堵",
+  "zh_oneliner": "Google DeepMind 推出 CANOS-PST 与 CANOS-Switch，帮助电网运营方在毫秒级缓解输电拥堵。",
+  "en_title": "Easing power grid congestion",
+  "en_oneliner": "Google DeepMind's CANOS-PST and CANOS-Switch help operators ease transmission congestion within milliseconds."
  }
 }
