@@ -8482,5 +8482,11 @@
   "zh_oneliner": "OpenAI Codex 的 Rust 版命令行工具发布 0.176.1 补丁版本。",
   "en_title": "rust-v0.176.1",
   "en_oneliner": "OpenAI's Codex Rust command-line tool ships patch release 0.176.1."
+ },
+ "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+  "zh_title": "工作有了新节奏：Claude Duet 取消等候名单全面开放",
+  "zh_oneliner": "Anthropic 的主动式工作助手 Claude Duet 结束研究预览、取消等候名单，面向 Pro、Max、Ultra 与 Team 订阅用户开放：它会主动查看邮件与日程，每天早上推送工作简报，并在后台把任务推进到可交付的状态。",
+  "en_title": "Work has a new rhythm with Claude Duet",
+  "en_oneliner": "Anthropic's proactive work assistant Claude Duet has left research preview and dropped its waitlist, opening to Pro, Max, Ultra, and Team subscribers: it checks email and calendar on its own, sends a morning work brief each day, and pushes tasks forward in the background until they're ready to review."
  }
 }
