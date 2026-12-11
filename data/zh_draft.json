@@ -8524,5 +8524,11 @@
   "zh_oneliner": "OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，面向最复杂的专业工作任务。",
   "en_title": "Introducing GPT‑6.3 Astra",
   "en_oneliner": "OpenAI unveils GPT-6.3 Astra, its latest flagship model aimed at the most demanding professional tasks."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6": {
+  "zh_title": "OpenCode 原生终端客户端 0.1.0-preview.6 发布",
+  "zh_oneliner": "OpenCode 推出用 Rust 重写的原生终端客户端预览版，界面与操作沿用原有 TUI 并内置同一套服务端，本版重点改进子智能体弹窗与滚动布局。",
+  "en_title": "opencode-native 0.1.0-preview.6",
+  "en_oneliner": "OpenCode ships a preview of its Rust-built native terminal client, keeping the familiar TUI look and bundled server while reworking the subagent popup and scroll layout."
  }
 }
