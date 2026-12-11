@@ -8536,5 +8536,11 @@
   "zh_oneliner": "Devin 桌面端与命令行工具已接入 GPT-6.3 Astra，其 FrontierCode 2.0 得分与上一代持平，成本约为其四分之三。",
   "en_title": "GPT-6.3 Astra is now available in Devin",
   "en_oneliner": "Devin's desktop app and CLI now offer GPT-6.3 Astra, matching its predecessor on FrontierCode 2.0 at roughly three-quarters of the cost."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.3": {
+  "zh_title": "Codex 发布 rust-v0.177.3",
+  "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.177.3 补丁版本，延续其 Rust 实现的高频小步迭代。",
+  "en_title": "rust-v0.177.3",
+  "en_oneliner": "OpenAI's coding agent Codex ships the rust-v0.177.3 patch release, keeping up the frequent small-step iteration of its Rust build."
  }
 }
