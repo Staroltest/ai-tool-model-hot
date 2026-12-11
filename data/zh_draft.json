@@ -8494,5 +8494,11 @@
   "zh_oneliner": "Hugging Face 推出面向 PB 级数据的流式复制方案，可将 Amazon S3 中的数据直接迁移到 Hugging Face Buckets。",
   "en_title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
   "en_oneliner": "Hugging Face introduced a streaming copy option for petabyte-scale data, moving content directly from Amazon S3 into Hugging Face Buckets."
+ },
+ "https://huggingface.co/blog/training-swarms-part-2": {
+  "zh_title": "蜂群、单体、留言板与 Artifactory：让蜂群互相交流何时才有帮助？",
+  "zh_oneliner": "Hugging Face 探讨多智能体蜂群协作的适用场景，对比单体运行、留言板式沟通与 Artifactory 等方式何时真正带来收益。",
+  "en_title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "en_oneliner": "Hugging Face explores when multi-agent swarm collaboration actually helps, comparing solo runs, messageboard-style communication, and Artifactory."
  }
 }
