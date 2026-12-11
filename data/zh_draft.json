@@ -8488,5 +8488,11 @@
   "zh_oneliner": "Anthropic 的主动式工作助手 Claude Duet 结束研究预览、取消等候名单，面向 Pro、Max、Ultra 与 Team 订阅用户开放：它会主动查看邮件与日程，每天早上推送工作简报，并在后台把任务推进到可交付的状态。",
   "en_title": "Work has a new rhythm with Claude Duet",
   "en_oneliner": "Anthropic's proactive work assistant Claude Duet has left research preview and dropped its waitlist, opening to Pro, Max, Ultra, and Team subscribers: it checks email and calendar on its own, sends a morning work brief each day, and pushes tasks forward in the background until they're ready to review."
+ },
+ "https://huggingface.co/blog/hf-s3ream": {
+  "zh_title": "从 Amazon S3 向 Hugging Face Buckets 流式复制 PB 级数据",
+  "zh_oneliner": "Hugging Face 推出面向 PB 级数据的流式复制方案，可将 Amazon S3 中的数据直接迁移到 Hugging Face Buckets。",
+  "en_title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "en_oneliner": "Hugging Face introduced a streaming copy option for petabyte-scale data, moving content directly from Amazon S3 into Hugging Face Buckets."
  }
 }
