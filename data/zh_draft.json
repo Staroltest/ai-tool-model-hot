@@ -8554,5 +8554,17 @@
   "zh_oneliner": "macOS 沙箱新增 allowNewRepositories 开关，开启后沙箱命令可在项目内克隆或新建 git 仓库；插件卸载新增残留选项与密钥提醒，OpenTelemetry 追踪补上系统提示词与错误类型等字段。",
   "en_title": "2.1.346",
   "en_oneliner": "On macOS, a new sandbox option lets sandboxed commands clone or create git repositories inside the project; plugin uninstall now warns about leftover options or secrets, and OpenTelemetry traces gain system-prompt and error-type fields."
+ },
+ "https://www.langchain.com/blog/november-2026-langchain-newsletter": {
+  "zh_title": "LangChain 2026 年 11 月简报：3 亿美元 C 轮融资与智能体下一步",
+  "zh_oneliner": "LangChain 本月简报汇总了由 CapitalG 领投的 3 亿美元 C 轮融资，并预告了与 Harrison 探讨智能体未来的直播以及 Managed Agents 新课程",
+  "en_title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+  "en_oneliner": "LangChain's monthly update covers its $300M Series C led by CapitalG, plus a live session with Harrison on where agents are heading and a new Managed Agents course"
+ },
+ "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga": {
+  "zh_title": "GitHub Copilot 用量报告改进",
+  "zh_oneliner": "GitHub 修复了把 Copilot 代码审查误计为云端智能体活动的统计错误，并改为每次审查只计一次，相关用量数字可能因此下降",
+  "en_title": "Improvements to GitHub Copilot usage reporting",
+  "en_oneliner": "GitHub fixed a counting error that treated Copilot code review as cloud agent activity and now counts each review once, so reported usage may drop"
  }
 }
