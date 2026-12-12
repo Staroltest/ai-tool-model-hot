@@ -8608,5 +8608,11 @@
   "zh_oneliner": "LangChain 分享用 LangSmith 优化智能体运行开销的经验，称成本降了四成多且效果未打折。",
   "en_title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
   "en_oneliner": "LangChain shares how it used LangSmith to trim agent running costs by over 40% while keeping output quality intact."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.4": {
+  "zh_title": "Codex 发布 rust-v0.177.4",
+  "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.177.4 补丁版本，延续其 Rust 实现的高频小步迭代",
+  "en_title": "rust-v0.177.4",
+  "en_oneliner": "OpenAI's coding agent Codex ships the rust-v0.177.4 patch update, keeping up the frequent small-step iteration of its Rust build"
  }
 }
