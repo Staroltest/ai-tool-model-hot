@@ -8590,5 +8590,17 @@
   "zh_oneliner": "Qwen Code 更新 Web Shell，活跃的拉取请求优先展示，并新增提示词置顶、流式状态与守护进程诊断等改进",
   "en_title": "Release v0.29.10",
   "en_oneliner": "Qwen Code updates its Web Shell to surface active pull requests first, adding prompt pinning, streaming status, and daemon diagnostics"
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51": {
+  "zh_title": "Qwen Code TypeScript SDK v0.1.51 发布",
+  "zh_oneliner": "Qwen Code 的 TypeScript SDK 更新到 v0.1.51，内含同分支构建的 CLI 0.29.10，方便在自有应用里嵌入调用",
+  "en_title": "SDK TypeScript Release v0.1.51",
+  "en_oneliner": "Qwen Code's TypeScript SDK moves to v0.1.51, bundling CLI 0.29.10 built from the same branch for embedding in your own apps"
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10": {
+  "zh_title": "Qwen Code Desktop v0.29.10 发布",
+  "zh_oneliner": "Qwen Code 桌面版更新到 v0.29.10，修了托管智能体消息排队与 OpenTelemetry 审查跟进等问题",
+  "en_title": "Qwen Code Desktop v0.29.10",
+  "en_oneliner": "Qwen Code's desktop app reaches v0.29.10, fixing managed-agent message queuing and OpenTelemetry review follow-ups"
  }
 }
