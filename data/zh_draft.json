@@ -8614,5 +8614,11 @@
   "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.177.4 补丁版本，延续其 Rust 实现的高频小步迭代",
   "en_title": "rust-v0.177.4",
   "en_oneliner": "OpenAI's coding agent Codex ships the rust-v0.177.4 patch update, keeping up the frequent small-step iteration of its Rust build"
+ },
+ "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk": {
+  "zh_title": "GitHub Copilot 推出决策模型",
+  "zh_oneliner": "GitHub 为 Copilot SDK 与各客户端开放决策模型的程序化调用，目前处于公开预览阶段，方便开发者在应用中按需接入这类模型能力。",
+  "en_title": "Decision models in GitHub Copilot",
+  "en_oneliner": "GitHub has opened programmatic access to decision models across the Copilot SDK and its clients in public preview, letting developers wire this model capability into their apps as needed."
  }
 }
