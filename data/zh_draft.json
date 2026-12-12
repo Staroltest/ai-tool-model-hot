@@ -8602,5 +8602,11 @@
   "zh_oneliner": "Qwen Code 桌面版更新到 v0.29.10，修了托管智能体消息排队与 OpenTelemetry 审查跟进等问题",
   "en_title": "Qwen Code Desktop v0.29.10",
   "en_oneliner": "Qwen Code's desktop app reaches v0.29.10, fixing managed-agent message queuing and OpenTelemetry review follow-ups"
+ },
+ "https://www.langchain.com/blog/second-frontier-of-intelligence": {
+  "zh_title": "LangChain 谈智能体第二前沿的落地成本",
+  "zh_oneliner": "LangChain 分享用 LangSmith 优化智能体运行开销的经验，称成本降了四成多且效果未打折。",
+  "en_title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+  "en_oneliner": "LangChain shares how it used LangSmith to trim agent running costs by over 40% while keeping output quality intact."
  }
 }
