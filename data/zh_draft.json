@@ -8650,5 +8650,11 @@
   "zh_oneliner": "/diff 全屏视图新增鼠标支持，可点击与滚轮浏览。",
   "en_title": "1.5.21",
   "en_oneliner": "Mouse support arrives in /diff, with clickable tabs and wheel scrolling."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0": {
+  "zh_title": "Qwen Code v0.30.0 发布",
+  "zh_oneliner": "Qwen Code 升至 v0.30.0，Web Shell 侧边栏重命名可按需生成 AI 标题并展示绑定的 PR 状态，同时修复多处稳定性问题。",
+  "en_title": "Release v0.30.0",
+  "en_oneliner": "Qwen Code reaches v0.30.0, adding on-demand AI titles when renaming in the web-shell sidebar plus bound PR status display, alongside stability fixes."
  }
 }
