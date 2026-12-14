@@ -8704,5 +8704,11 @@
   "zh_oneliner": "OpenAI 推出 Skydive，用户可用打字或语音指挥 ChatGPT 查看 Mac 屏幕并动手操作，执行过程中可随时引导",
   "en_title": "Meet Skydive",
   "en_oneliner": "OpenAI's Skydive lets ChatGPT view a Mac screen and operate it under typed or spoken direction, with the user able to steer it throughout."
+ },
+ "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents": {
+  "zh_title": "我们如何为 Deep Agents 构建评测",
+  "zh_oneliner": "LangChain 分享 Deep Agents 评测的构建方法，涵盖数据准备、指标设计与测试策略，旨在提升智能体表现的可靠性。",
+  "en_title": "How we build evals for Deep Agents",
+  "en_oneliner": "LangChain shares how it builds evaluations for Deep Agents, covering data preparation, metric design, and testing approaches aimed at making agent behavior more reliable."
  }
 }
