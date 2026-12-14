@@ -1,0 +1,106 @@
+{
+ "kind": "daily",
+ "key": "2026-12-15",
+ "label": "2026年12月15日",
+ "date": "2026年12月15日",
+ "date_iso": "2026-12-15",
+ "issue": 29,
+ "generated_at": "2026-12-14T22:12:57.244618+00:00",
+ "summary": "过去 24 小时共收录 14 条动态，精选 4 条（主流智能体 3 条、模型发布 1 条）。头条：推出 Polly：你的 AI 智能体工程师。",
+ "items": [
+  {
+   "id": "be5e71558b054d184df34192e1bf97c607c94aee",
+   "title": "Introducing Polly: Your AI Agent Engineer",
+   "link": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+   "source": "LangChain Blog",
+   "source_id": "langchain-blog",
+   "published": "2026-12-14T21:55:39+00:00",
+   "zh_title": "推出 Polly：你的 AI 智能体工程师",
+   "zh_oneliner": "LangChain 发布嵌入 LangSmith 的 Polly，可分析轨迹与对话、优化提示词，帮助团队更快交付更可靠的智能体。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "智能体"
+   ],
+   "score": 100,
+   "reason": "官方来源 · 涉及智能体 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 99.7,
+   "prev_rank": 1,
+   "prev_hot_score": 99.8
+  },
+  {
+   "id": "98eebc6beaea3febe453ef998e1b0e5eecaddd71",
+   "title": "OpenAI Agents SDK v1.0.0-alpha.7",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+   "source": "OpenAI Agents SDK Releases",
+   "source_id": "openai-agents-sdk",
+   "published": "2026-12-14T18:56:50+00:00",
+   "zh_title": "OpenAI Agents SDK v1.0.0-alpha.7 发布",
+   "zh_oneliner": "Python 版 Agents SDK 更新至 alpha.7，Code Mode 支持已存储的 Responses，可让选定函数不进入代码单元，并流式展示工具参数的到达进度",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "智能体",
+    "工具"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及智能体与工具 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 92.2,
+   "prev_rank": 2,
+   "prev_hot_score": 92.2
+  },
+  {
+   "id": "fa6119b526d988e60ab860ee018b31ec3a6b985f",
+   "title": "What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions",
+   "link": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+   "source": "LangChain Blog",
+   "source_id": "langchain-blog",
+   "published": "2026-12-14T18:08:55+00:00",
+   "zh_title": "Managed Deep Agents 更新：定时跟进、单次运行配置与 Slack 表情回应",
+   "zh_oneliner": "LangChain 为 Managed Deep Agents 新增定时跟进、每次运行重新配置自身，以及对 Slack 消息作出表情回应的能力。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "智能体",
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及智能体与发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 91.5,
+   "prev_rank": 3,
+   "prev_hot_score": 91.5
+  },
+  {
+   "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI News",
+   "source_id": "openai-news",
+   "published": "2026-12-14T20:00:00+00:00",
+   "zh_title": "OpenAI 与 NORAD 为“NORAD Tracks Santa”带来更多节日玩法",
+   "zh_oneliner": "OpenAI 与 NORAD 在 ChatGPT 里上线三项节日互动，用户可以设计精灵造型、把玩具想法变成填色页，或生成一篇节日故事。",
+   "category": "model",
+   "category_label": "模型发布",
+   "tier": "T1",
+   "tags": [
+    "GPT"
+   ],
+   "score": 70,
+   "reason": "官方来源 · 涉及GPT · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 68.6,
+   "prev_rank": 5,
+   "prev_hot_score": 68.6
+  }
+ ]
+}

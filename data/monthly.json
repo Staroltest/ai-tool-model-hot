@@ -2,57 +2,82 @@
  "kind": "monthly",
  "key": "2026-12",
  "label": "2026年12月",
- "date": "2026年12月14日",
- "date_iso": "2026-12-14",
+ "date": "2026年12月15日",
+ "date_iso": "2026-12-15",
  "issue": 2,
- "generated_at": "2026-12-13T22:10:08.730950+00:00",
- "summary": "过去 30 天共收录 374 条动态，精选 10 条（主流智能体 6 条、模型发布 4 条）。头条：Qwen Code Desktop v0.30.0 发布。",
+ "generated_at": "2026-12-14T22:12:57.244618+00:00",
+ "summary": "过去 30 天共收录 389 条动态，精选 10 条（主流智能体 7 条、模型发布 3 条）。头条：推出 Polly：你的 AI 智能体工程师。",
  "items": [
   {
-   "id": "35b5fc5e701e9ecbedb90283de2897f6c62b3599",
-   "title": "Qwen Code Desktop v0.30.0",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-13T20:01:25+00:00",
-   "zh_title": "Qwen Code Desktop v0.30.0 发布",
-   "zh_oneliner": "Qwen Code 桌面版更新到 v0.30.0，本次以测试与发布流程的稳定性修复为主。",
+   "id": "be5e71558b054d184df34192e1bf97c607c94aee",
+   "title": "Introducing Polly: Your AI Agent Engineer",
+   "link": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+   "source": "LangChain Blog",
+   "source_id": "langchain-blog",
+   "published": "2026-12-14T21:55:39+00:00",
+   "zh_title": "推出 Polly：你的 AI 智能体工程师",
+   "zh_oneliner": "LangChain 发布嵌入 LangSmith 的 Polly，可分析轨迹与对话、优化提示词，帮助团队更快交付更可靠的智能体。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
    "tags": [
-    "发布"
+    "智能体"
    ],
    "score": 100,
-   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
+   "reason": "官方来源 · 涉及智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 98.0,
+   "hot_score": 99.7,
    "prev_rank": 1,
-   "prev_hot_score": 99.9
+   "prev_hot_score": 99.8
   },
   {
-   "id": "8f9aa9c7feae62be90c04c15dbd514165c90ba71",
-   "title": "Release v0.30.0",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-13T18:52:48+00:00",
-   "zh_title": "Qwen Code v0.30.0 发布",
-   "zh_oneliner": "Qwen Code 升至 v0.30.0，Web Shell 侧边栏重命名可按需生成 AI 标题并展示绑定的 PR 状态，同时修复多处稳定性问题。",
+   "id": "98eebc6beaea3febe453ef998e1b0e5eecaddd71",
+   "title": "OpenAI Agents SDK v1.0.0-alpha.7",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+   "source": "OpenAI Agents SDK Releases",
+   "source_id": "openai-agents-sdk",
+   "published": "2026-12-14T18:56:50+00:00",
+   "zh_title": "OpenAI Agents SDK v1.0.0-alpha.7 发布",
+   "zh_oneliner": "Python 版 Agents SDK 更新至 alpha.7，Code Mode 支持已存储的 Responses，可让选定函数不进入代码单元，并流式展示工具参数的到达进度",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
    "tags": [
-    "发布"
+    "智能体",
+    "工具"
    ],
-   "score": 100,
-   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
+   "score": 95,
+   "reason": "官方来源 · 涉及智能体与工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 97.0,
+   "hot_score": 92.2,
    "prev_rank": 2,
-   "prev_hot_score": 98.8
+   "prev_hot_score": 92.2
+  },
+  {
+   "id": "fa6119b526d988e60ab860ee018b31ec3a6b985f",
+   "title": "What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions",
+   "link": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+   "source": "LangChain Blog",
+   "source_id": "langchain-blog",
+   "published": "2026-12-14T18:08:55+00:00",
+   "zh_title": "Managed Deep Agents 更新：定时跟进、单次运行配置与 Slack 表情回应",
+   "zh_oneliner": "LangChain 为 Managed Deep Agents 新增定时跟进、每次运行重新配置自身，以及对 Slack 消息作出表情回应的能力。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "智能体",
+    "发布"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及智能体与发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 91.5,
+   "prev_rank": 3,
+   "prev_hot_score": 91.5
   },
   {
    "id": "7b467ee777e9df43b98346b65c0b81f16f5a7519",
@@ -75,33 +100,9 @@
    "reason": "官方来源 · 涉及模型与GPT",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.2,
-   "prev_rank": 4,
-   "prev_hot_score": 63.4
-  },
-  {
-   "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
-   "title": "Introducing GPT‑6.3 Astra",
-   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI News",
-   "source_id": "openai-news",
-   "published": "2026-12-11T19:00:00+00:00",
-   "zh_title": "OpenAI 推出 GPT-6.3 Astra",
-   "zh_oneliner": "OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，面向最复杂的专业工作任务。",
-   "category": "model",
-   "category_label": "模型发布",
-   "tier": "T1",
-   "tags": [
-    "模型",
-    "GPT"
-   ],
-   "score": 90,
-   "reason": "官方来源 · 涉及模型与GPT",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 55.9,
-   "prev_rank": 6,
-   "prev_hot_score": 57.0
+   "hot_score": 49.7,
+   "prev_rank": 9,
+   "prev_hot_score": 49.7
   },
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -124,9 +125,34 @@
    "reason": "官方来源 · 涉及模型与GPT",
    "is_new": false,
    "trend": "same",
-   "hot_score": 31.7,
-   "prev_rank": 13,
-   "prev_hot_score": 32.3
+   "hot_score": 25.4,
+   "prev_rank": 19,
+   "prev_hot_score": 25.4
+  },
+  {
+   "id": "5429a95aa1395016c928c62d2f2b81fe521af545",
+   "title": "Release v0.29.2",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-02T00:55:24+00:00",
+   "zh_title": "Qwen Code 发布 v0.29.2",
+   "zh_oneliner": "新增只读接口，可查询会话中可调用的技能列表与说明；网页端设置也支持按模型分别配置。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "模型",
+    "智能体",
+    "发布"
+   ],
+   "score": 90,
+   "reason": "官方来源 · 涉及模型与智能体",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 90,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
@@ -204,50 +230,27 @@
    "prev_hot_score": null
   },
   {
-   "id": "1e00402b9693608e007fe4aded19711d8fec288d",
-   "title": "2.1.346",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-346",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-12T00:09:59+00:00",
-   "zh_title": "Claude Code 2.1.346 发布",
-   "zh_oneliner": "macOS 沙箱新增 allowNewRepositories 开关，开启后沙箱命令可在项目内克隆或新建 git 仓库；插件卸载新增残留选项与密钥提醒，OpenTelemetry 追踪补上系统提示词与错误类型等字段。",
+   "id": "35b5fc5e701e9ecbedb90283de2897f6c62b3599",
+   "title": "Qwen Code Desktop v0.30.0",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-13T20:01:25+00:00",
+   "zh_title": "Qwen Code Desktop v0.30.0 发布",
+   "zh_oneliner": "Qwen Code 桌面版更新到 v0.30.0，本次以测试与发布流程的稳定性修复为主。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
    "tags": [
-    "Claude"
+    "发布"
    ],
    "score": 85,
-   "reason": "官方来源 · 涉及Claude",
+   "reason": "官方来源 · 涉及发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 55.4,
-   "prev_rank": 7,
-   "prev_hot_score": 56.5
-  },
-  {
-   "id": "3e5f5304b3c493cb8fc571d10b9b5df7a846b192",
-   "title": "GPT-6.3 Astra is now available in Devin",
-   "link": "https://devin.ai/blog/gpt-6-3-astra",
-   "source": "Devin Blog",
-   "source_id": "devin-blog",
-   "published": "2026-12-11T19:00:00+00:00",
-   "zh_title": "GPT-6.3 Astra 现已登陆 Devin",
-   "zh_oneliner": "Devin 桌面端与命令行工具已接入 GPT-6.3 Astra，其 FrontierCode 2.0 得分与上一代持平，成本约为其四分之三。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "GPT"
-   ],
-   "score": 85,
-   "reason": "官方来源 · 涉及GPT",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 52.8,
-   "prev_rank": 8,
-   "prev_hot_score": 53.8
+   "hot_score": 66.6,
+   "prev_rank": 6,
+   "prev_hot_score": 66.6
   }
  ]
 }

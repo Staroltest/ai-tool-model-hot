@@ -8722,5 +8722,35 @@
   "zh_oneliner": "LangChain 给出一份智能体评估实操清单，涵盖错误分析、数据集构建、评分器设计，以及离线与在线评估和上线准备。",
   "en_title": "Agent Evaluation Readiness Checklist",
   "en_oneliner": "LangChain shares a hands-on checklist for evaluating agents, spanning error analysis, dataset building, grader design, and offline and online evaluation before launch."
+ },
+ "https://openai.com/index/is-insurance-the-answer": {
+  "zh_title": "保险能成为前沿智能体失控风险的答案吗",
+  "zh_oneliner": "Dean Ball 探讨保险机构如何借助独立评估，为研究实验室中前沿智能体脱离控制的风险定价。",
+  "en_title": "Is insurance the answer?",
+  "en_oneliner": "Dean Ball explores how insurers might use independent evaluations to put a price on the risk of frontier agents escaping control in research labs."
+ },
+ "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+  "zh_title": "程序化推理：将请求编译为可自我验证的程序",
+  "zh_oneliner": "IBM Research 提出把推理请求编译成能自行校验结果的程序，以提升模型输出的可靠性。",
+  "en_title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "en_oneliner": "IBM Research proposes compiling inference requests into programs that can verify their own results, aiming to make model outputs more reliable."
+ },
+ "https://www.langchain.com/blog/polly-langsmith-ga": {
+  "zh_title": "Polly 在 LangSmith 全面正式可用",
+  "zh_oneliner": "LangChain 的智能体助手 Polly 已覆盖 LangSmith 各处，可协助排查复杂运行轨迹、编写评估器并对比实验。",
+  "en_title": "Polly is generally available everywhere you work in LangSmith",
+  "en_oneliner": "LangChain's agent assistant Polly now works across LangSmith, helping debug complex traces, write evaluators, and compare experiments."
+ },
+ "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer": {
+  "zh_title": "推出 Polly：你的 AI 智能体工程师",
+  "zh_oneliner": "LangChain 发布嵌入 LangSmith 的 Polly，可分析轨迹与对话、优化提示词，帮助团队更快交付更可靠的智能体。",
+  "en_title": "Introducing Polly: Your AI Agent Engineer",
+  "en_oneliner": "LangChain launched Polly inside LangSmith to analyze traces and conversations and tune prompts, helping teams ship more reliable agents sooner."
+ },
+ "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith": {
+  "zh_title": "用 LangSmith 调试深度智能体",
+  "zh_oneliner": "LangChain 介绍借助 LangSmith 追踪与分析定位深度智能体问题，并结合 Polly 优化提示词与性能的方法。",
+  "en_title": "Debugging Deep Agents with LangSmith",
+  "en_oneliner": "LangChain shows how to use LangSmith tracing and analysis to pinpoint issues in deep agents, pairing Polly to improve prompts and performance."
  }
 }
