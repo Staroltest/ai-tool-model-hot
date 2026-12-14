@@ -8692,5 +8692,11 @@
   "zh_oneliner": "Devin 为其 Bots 加入目标与预算控制，用户可指定要达成的结果（如把 CI 中位时长压到五分钟内）并限定可消耗的额度。",
   "en_title": "Outcomes and Budgets",
   "en_oneliner": "Devin adds goal and budget controls for its Bots, letting users set a target result, such as cutting median CI time below five minutes, and cap how much the Bot can spend."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7": {
+  "zh_title": "OpenAI Agents SDK v1.0.0-alpha.7 发布",
+  "zh_oneliner": "Python 版 Agents SDK 更新至 alpha.7，Code Mode 支持已存储的 Responses，可让选定函数不进入代码单元，并流式展示工具参数的到达进度",
+  "en_title": "OpenAI Agents SDK v1.0.0-alpha.7",
+  "en_oneliner": "The Python Agents SDK reaches alpha.7, bringing stored Responses support to Code Mode, keeping chosen functions outside code cells, and streaming tool-argument progress as it arrives"
  }
 }
