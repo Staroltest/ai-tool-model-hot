@@ -8662,5 +8662,11 @@
   "zh_oneliner": "Qwen Code 桌面版更新到 v0.30.0，本次以测试与发布流程的稳定性修复为主。",
   "en_title": "Qwen Code Desktop v0.30.0",
   "en_oneliner": "Qwen Code Desktop moves to v0.30.0, with this release focused on test reliability and release-process fixes."
+ },
+ "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+  "zh_title": "DeepSeek-V4.1-Flash-1214 发布",
+  "zh_oneliner": "DeepSeek 推出 V4.1-Flash 的 1214 升级版，针对此前版本的短板做了系统改进，基准表现进一步提升。",
+  "en_title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "en_oneliner": "DeepSeek ships the 1214 refresh of V4.1-Flash, systematically fixing earlier shortcomings with stronger benchmark results."
  }
 }
