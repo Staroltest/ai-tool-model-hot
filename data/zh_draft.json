@@ -8698,5 +8698,11 @@
   "zh_oneliner": "Python 版 Agents SDK 更新至 alpha.7，Code Mode 支持已存储的 Responses，可让选定函数不进入代码单元，并流式展示工具参数的到达进度",
   "en_title": "OpenAI Agents SDK v1.0.0-alpha.7",
   "en_oneliner": "The Python Agents SDK reaches alpha.7, bringing stored Responses support to Code Mode, keeping chosen functions outside code cells, and streaming tool-argument progress as it arrives"
+ },
+ "https://openai.com/index/meet-skydive": {
+  "zh_title": "Meet Skydive：ChatGPT 可实时查看并操作 Mac",
+  "zh_oneliner": "OpenAI 推出 Skydive，用户可用打字或语音指挥 ChatGPT 查看 Mac 屏幕并动手操作，执行过程中可随时引导",
+  "en_title": "Meet Skydive",
+  "en_oneliner": "OpenAI's Skydive lets ChatGPT view a Mac screen and operate it under typed or spoken direction, with the user able to steer it throughout."
  }
 }
