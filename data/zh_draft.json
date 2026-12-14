@@ -8710,5 +8710,17 @@
   "zh_oneliner": "LangChain 分享 Deep Agents 评测的构建方法，涵盖数据准备、指标设计与测试策略，旨在提升智能体表现的可靠性。",
   "en_title": "How we build evals for Deep Agents",
   "en_oneliner": "LangChain shares how it builds evaluations for Deep Agents, covering data preparation, metric design, and testing approaches aimed at making agent behavior more reliable."
+ },
+ "https://www.langchain.com/blog/runtime-behind-production-deep-agents": {
+  "zh_title": "生产级 Deep Agents 背后的运行时",
+  "zh_oneliner": "LangChain 介绍支撑长时运行智能体上线的运行时能力，涵盖持久执行、记忆、人工介入与可观测性，并说明 deepagents deploy 如何一并交付。",
+  "en_title": "The Runtime Behind Production Deep Agents",
+  "en_oneliner": "LangChain outlines the runtime needed to ship long-running agents, covering durable execution, memory, human-in-the-loop controls and observability via deepagents deploy."
+ },
+ "https://www.langchain.com/blog/agent-evaluation-readiness-checklist": {
+  "zh_title": "智能体评估就绪清单",
+  "zh_oneliner": "LangChain 给出一份智能体评估实操清单，涵盖错误分析、数据集构建、评分器设计，以及离线与在线评估和上线准备。",
+  "en_title": "Agent Evaluation Readiness Checklist",
+  "en_oneliner": "LangChain shares a hands-on checklist for evaluating agents, spanning error analysis, dataset building, grader design, and offline and online evaluation before launch."
  }
 }
