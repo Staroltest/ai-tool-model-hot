@@ -8752,5 +8752,11 @@
   "zh_oneliner": "LangChain 介绍借助 LangSmith 追踪与分析定位深度智能体问题，并结合 Polly 优化提示词与性能的方法。",
   "en_title": "Debugging Deep Agents with LangSmith",
   "en_oneliner": "LangChain shows how to use LangSmith tracing and analysis to pinpoint issues in deep agents, pairing Polly to improve prompts and performance."
+ },
+ "https://openai.com/index/preserving-human-understanding": {
+  "zh_title": "超级智能时代守护人类理解",
+  "zh_oneliner": "OpenAI 说明将让研究人员继续主导 AI 研发方向，并明确不会追求完全递归式的自我改进。",
+  "en_title": "Preserving human understanding in the age of superintelligence",
+  "en_oneliner": "OpenAI says researchers will stay in charge of its AI work and rules out fully recursive self-improvement."
  }
 }
