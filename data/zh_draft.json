@@ -8668,5 +8668,23 @@
   "zh_oneliner": "DeepSeek 推出 V4.1-Flash 的 1214 升级版，针对此前版本的短板做了系统改进，基准表现进一步提升。",
   "en_title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "en_oneliner": "DeepSeek ships the 1214 refresh of V4.1-Flash, systematically fixing earlier shortcomings with stronger benchmark results."
+ },
+ "https://openai.com/index/norad-tracks-santa-2026": {
+  "zh_title": "OpenAI 与 NORAD 为“NORAD Tracks Santa”带来更多节日玩法",
+  "zh_oneliner": "OpenAI 与 NORAD 在 ChatGPT 里上线三项节日互动，用户可以设计精灵造型、把玩具想法变成填色页，或生成一篇节日故事。",
+  "en_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "en_oneliner": "OpenAI and NORAD added a trio of festive ChatGPT activities covering elf outfit design, coloring pages made from toy concepts, and generated holiday tales."
+ },
+ "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack": {
+  "zh_title": "Managed Deep Agents 更新：定时跟进、单次运行配置与 Slack 表情回应",
+  "zh_oneliner": "LangChain 为 Managed Deep Agents 新增定时跟进、每次运行重新配置自身，以及对 Slack 消息作出表情回应的能力。",
+  "en_title": "What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions",
+  "en_oneliner": "LangChain added scheduled follow-ups, per-run self-reconfiguration, and Slack message reactions to Managed Deep Agents."
+ },
+ "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent": {
+  "zh_title": "LangSmith Chat 如何重构为持久化智能体",
+  "zh_oneliner": "LangChain 分享了将 LangSmith Chat 重构为持久化智能体的经验，涵盖持续工作、身份、工具访问与评估等可复用模式。",
+  "en_title": "How we rebuilt LangSmith Chat into a persistent agent",
+  "en_oneliner": "LangChain shares how LangSmith Chat was rebuilt as a persistent agent, with reusable patterns for evals, identity, tool access, and ongoing work."
  }
 }
