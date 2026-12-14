@@ -6563,12 +6563,6 @@
   "en_title": "Why agent governance starts with observability",
   "en_oneliner": "LangChain argues that governing agents starts with seeing what they do: observability is the foundation of governance, not an afterthought."
  },
- "https://kiro.dev/blog/conductor-mode": {
-  "zh_title": "Kiro Crew 推出 Conductor Mode",
-  "zh_oneliner": "Kiro Crew 的新模式让智能体像指挥一样并行推进功能开发，还能直接操作浏览器窗口，并在聊天中实时查看进度、测试完成的工作。",
-  "en_title": "Introducing conductor mode in Kiro Crew",
-  "en_oneliner": "Kiro Crew's new mode lets an agent orchestrate feature work in parallel, drive a browser window directly, and show live progress and testing inside chat."
- },
  "https://huggingface.co/blog/harness-adapters-at-scale": {
   "zh_title": "Hugging Face 推出 Harness Adapter：让常用模型适配你的智能体框架，兼顾效果与成本",
   "zh_oneliner": "Hugging Face 用强化学习为 Qwen3.8-27B 训练了适配 Pi、OpenCode 与 Hermes Agent 的 LoRA 适配器，让模型在目标框架里得分更高、token 更省，还公开了完整复现流程。",
@@ -6832,12 +6826,6 @@
   "zh_oneliner": "OpenAI 与 Cisco 联合发布开源 Linux 运行时 Shirudo，帮助团队在滚动部署补丁期间依然守住正在运行的系统。",
   "en_title": "OpenAI and Cisco introduce Shirudo",
   "en_oneliner": "OpenAI and Cisco launch Shirudo, an open-source Linux runtime that helps teams keep running systems protected while patches roll out."
- },
- "https://kiro.dev/blog/agents-run-for-days": {
-  "zh_title": "智能体连续跑几天：Kiro CLI 如今跟得上",
-  "zh_oneliner": "Kiro CLI 强化了长时任务能力，让智能体可以连续多日稳定运行而不掉线。",
-  "en_title": "Your agents run for days: now Kiro CLI keeps up",
-  "en_oneliner": "Kiro CLI now handles long-running tasks, letting agents work steadily for days without dropping off."
  },
  "https://ampcode.com/news/puck-in-the-car": {
   "zh_title": "车里也能用 Puck 对话",
@@ -7445,18 +7433,6 @@
   "en_title": "Shared Kiro Crew: one AI agent workspace for your whole team",
   "en_oneliner": "One shared Crew now carries memory, skills, and schedules across the whole team, turning a single developer's fix into know-how everyone benefits from instead of starting over each time."
  },
- "https://kiro.dev/blog/enterprise-management": {
-  "zh_title": "Kiro 企业管理上线策略即代码治理与 OpenTelemetry 支持",
-  "zh_oneliner": "企业可以在信任逐步建立的过程中放开智能体的自主权，同时用策略即代码与可观测性把质量、成本与安全管住。",
-  "en_title": "Kiro enterprise management offers policy-as-code governance and OpenTelemetry",
-  "en_oneliner": "Enterprises can widen agent autonomy as trust builds, while policy-as-code governance and observability keep quality, cost, and security under control."
- },
- "https://kiro.dev/blog/memory": {
-  "zh_title": "记忆现在可以在 Kiro 与 Kiro Crew 之间流通",
-  "zh_oneliner": "Kiro 的记忆不再局限于单个 IDE 或 CLI，偏好、约定与调试经验会跟着你走进 Crew，让团队共享的智能体同样了解你的工作方式。",
-  "en_title": "Your memories now carry across Kiro and into Kiro Crew",
-  "en_oneliner": "Memories now travel with you from Kiro into Kiro Crew, so the shared agent knows your preferences, conventions, and lessons learned instead of meeting you fresh each time."
- },
  "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
   "zh_title": "Claude 项目功能现已在 Team 与 Enterprise 套餐进入 Beta 阶段",
   "zh_oneliner": "Claude 的项目功能正式面向 Team 与 Enterprise 用户开放 Beta，团队可以在项目里集中管理知识与上下文。",
@@ -7546,12 +7522,6 @@
   "zh_oneliner": "面向 Copilot Business 与 Enterprise 的组织模型定向规则预览即将结束，支持将于 1 月 12 日停止。",
   "en_title": "Targeted organization model rules are closing down",
   "en_oneliner": "Copilot Business and Enterprise will lose the targeted model-rules preview; support stops on January 12."
- },
- "https://kiro.dev/blog/ergo": {
-  "zh_title": "Amazon Ergo 已在 Kiro 开放体验",
-  "zh_oneliner": "亚马逊新推出的开源权重编程模型 Ergo，现已作为实验性模型向 Kiro 付费用户开放，可用于软件工程与智能体工作流。",
-  "en_title": "Amazon Ergo is rolling out in Kiro",
-  "en_oneliner": "Amazon's new open-weights coding model Ergo has reached Kiro, where paying subscribers can now try it out for software engineering and agentic work."
  },
  "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2": {
   "zh_title": "Qwen Code 发布 v0.29.2",
