@@ -8920,5 +8920,17 @@
   "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.178.0 版本，延续其 Rust 实现的高频迭代节奏。",
   "en_title": "rust-v0.178.0",
   "en_oneliner": "OpenAI's coding agent Codex releases rust-v0.178.0, continuing the rapid iteration pace of its Rust implementation."
+ },
+ "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models": {
+  "zh_title": "用 Deep Agents 与开源权重模型设计蛋白质结合剂",
+  "zh_oneliner": "LangChain 展示 Deep Agents 搭配 Kimi K3 与 GLM-5.3 为五个疾病靶点设计蛋白质结合剂，小靶点上表现常接近前沿闭源模型。",
+  "en_title": "Protein binder design with Deep Agents and open-weight models",
+  "en_oneliner": "LangChain shows Deep Agents paired with Kimi K3 and GLM-5.3 designing protein binders across five disease targets, often nearing frontier closed models on smaller ones."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.0": {
+  "zh_title": "Gemini CLI 发布 v0.75.0-preview.0",
+  "zh_oneliner": "Gemini CLI 推出 v0.75.0 预览版，修复 SessionStart 匹配、凭据与 Git 安全等多个问题，并收紧工作区环境变量加载。",
+  "en_title": "Release v0.75.0-preview.0",
+  "en_oneliner": "Gemini CLI ships the v0.75.0 preview, fixing SessionStart matching, credential and Git safety issues while tightening workspace environment loading."
  }
 }
