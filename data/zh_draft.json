@@ -8848,5 +8848,23 @@
   "zh_oneliner": "开发者能更直接地操作云沙箱里的 Copilot 会话，借助文件系统、终端、端口转发与 Tailscale 查看其工作状态。",
   "en_title": "New ways to build and test with Copilot in the cloud",
   "en_oneliner": "Developers get closer access to Copilot sessions running in remote sandboxes, with a terminal, file access, forwarded ports, and Tailscale for inspection."
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+  "zh_title": "Gemini 4 如何帮助科学家加速研究",
+  "zh_oneliner": "Google 介绍 Gemini 4 在科研场景中的应用，展示其协助研究人员推进实验与分析的案例",
+  "en_title": "How Gemini 4 is helping scientists accelerate their research",
+  "en_oneliner": "Google shows how Gemini 4 is being used in research settings to help scientists move experiments and analysis forward"
+ },
+ "https://huggingface.co/blog/diffusersjs": {
+  "zh_title": "Diffusers.js 发布：在浏览器本地生成图像、视频与音乐",
+  "zh_oneliner": "Hugging Face 推出 Diffusers.js，让图像、视频和音乐生成可以直接在浏览器本地运行",
+  "en_title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "en_oneliner": "Hugging Face introduces Diffusers.js, bringing image, video, and music generation to run locally in the browser"
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.2": {
+  "zh_title": "Qwen Code Desktop v0.30.2",
+  "zh_oneliner": "Qwen Code Desktop 发布 v0.30.2，修复目标验证反馈丢失等问题并补齐 Web Shell 跨模式一致性",
+  "en_title": "Qwen Code Desktop v0.30.2",
+  "en_oneliner": "Qwen Code Desktop v0.30.2 fixes lost goal-verifier feedback and closes cross-mode consistency gaps in the managed web shell"
  }
 }
