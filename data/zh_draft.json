@@ -8794,5 +8794,11 @@
   "zh_oneliner": "Qwen Code v0.30.2 保留目标校验反馈，并加入 Care Mode、朗读按钮、Event Inbox 与便携 hooks 支持。",
   "en_title": "Release v0.30.2",
   "en_oneliner": "Qwen Code v0.30.2 keeps goal-verifier feedback through continuation and adds Care Mode, read-aloud, an event inbox, and portable hooks."
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": {
+  "zh_title": "新数据揭示科学家如何真正使用 AI",
+  "zh_oneliner": "Google 公布其 AI 与经济研究中关于科研场景的早期发现，梳理科学家在日常研究工作中实际使用 AI 的方式。",
+  "en_title": "How scientists really use AI, according to new data",
+  "en_oneliner": "Google shares early findings from its AI and economy research on how scientists actually use AI in their day-to-day research work."
  }
 }
