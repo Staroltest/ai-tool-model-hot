@@ -8740,5 +8740,11 @@
   "zh_oneliner": "Gemini CLI 推出 v0.74.0-preview.1 预览构建，合入一项针对上一预览版的补丁修复。",
   "en_title": "Release v0.74.0-preview.1",
   "en_oneliner": "Gemini CLI ships the v0.74.0-preview.1 preview build with a patch fix cherry-picked for the previous preview."
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31": {
+  "zh_title": "Antigravity CLI 1.5.31 发布",
+  "zh_oneliner": "新增 /usage 命令查看会话上下文与累计 token 用量，切换模型时也会遵循各系列默认的推理强度。",
+  "en_title": "1.5.31",
+  "en_oneliner": "A new /usage command reports session context and token totals, and model picks now respect each family's default reasoning effort."
  }
 }
