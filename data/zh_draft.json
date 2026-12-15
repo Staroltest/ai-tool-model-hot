@@ -8746,5 +8746,11 @@
   "zh_oneliner": "新增 /usage 命令查看会话上下文与累计 token 用量，切换模型时也会遵循各系列默认的推理强度。",
   "en_title": "1.5.31",
   "en_oneliner": "A new /usage command reports session context and token totals, and model picks now respect each family's default reasoning effort."
+ },
+ "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+  "zh_title": "别让基础设施拖慢你的智能体开发",
+  "zh_oneliner": "Anthropic 探讨智能体开发中的基础设施瓶颈，提醒团队提前规划运行环境，避免底层问题拖累迭代速度。",
+  "en_title": "Don't let infrastructure slow down your agent build",
+  "en_oneliner": "Anthropic looks at infrastructure bottlenecks in agent development, urging teams to plan the runtime environment early so low-level issues do not slow iteration."
  }
 }
