@@ -381,10 +381,13 @@ def score(item, cfg, now):
     # 访谈/随笔/隐私开关/展示文混进日报；标题既无版本号/发布动词/模型名+版本，
     # 又无模型家族名与智能体产品名时，视为无发布信号）：
     title_l = title.lower()
-    # 窄口径试行豁免（2026-12-07）：标题含 deep agent / langsmith 的帖子
-    # 是 LangChain 自家产品的功能发布，不扣无发布信号分；只按标题短语
-    # 匹配，全库 11 条命中且全部来自 LangChain Blog，无其他源误伤。
-    exempt = any(p in title_l for p in ("deep agent", "langsmith"))
+    # 窄口径试行豁免（2026-12-07）：标题含 langsmith 的帖子是 LangChain
+    # 自家产品的功能发布，不扣无发布信号分；只按标题短语匹配。
+    # 2026-12-16 把关收窄：去掉 deep agent——该短语命中的多为方法论/
+    # 案例文（蛋白质结合剂设计、评测构建、运行时架构），12-15 蛋白质
+    # 案例文以 95 分进日报第 6；真正的 Deep Agents 功能更新标题通常
+    # 自带发布信号或 langsmith，不靠此豁免。
+    exempt = "langsmith" in title_l
     has_release_signal = (
         _RELEASE_TITLE_RE.search(title)
         or _MODEL_RELEASE_RE.search(title)
@@ -2818,7 +2821,12 @@ def _same_topic(a, b):
     if sid and sid == b.get("source_id") and ("releases" in sid or "changelog" in sid):
         ta, tb = a.get("title") or "", b.get("title") or ""
         if re.search(r"\d+\.\d+", ta) and re.search(r"\d+\.\d+", tb):
-            stem = lambda t: re.sub(r"[^a-z]", "", re.sub(r"\d+(\.\d+)*", "", t.lower()))
+            # 2026-12-16 把关：词干先剥 preview/alpha/beta/rc，否则
+            # "Release v0.30.3" 与 "Release v0.30.2-preview.0" 词干不同、
+            # 预览版与稳定版同占热榜/日报两席（Qwen Code、Gemini CLI 实测）。
+            stem = lambda t: re.sub(r"[^a-z]", "", re.sub(
+                r"\d+(\.\d+)*", "",
+                re.sub(r"\b(preview|alpha|beta|rc)\b", "", t.lower())))
             if stem(ta) == stem(tb):
                 return True
     return False
