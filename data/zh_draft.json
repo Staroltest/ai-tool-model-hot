@@ -8776,5 +8776,23 @@
   "zh_oneliner": "Qwen Code 桌面版 v0.30.1 发布，托管智能体的审批模式能力与拒绝细节已对齐，并带来一批性能与测试改进。",
   "en_title": "Qwen Code Desktop v0.30.1",
   "en_oneliner": "Qwen Code Desktop v0.30.1 is out, aligning how managed agents handle approval modes and explain rejections, alongside a batch of performance and testing improvements."
+ },
+ "https://openai.com/index/enterprise-ai-in-2027": {
+  "zh_title": "AI 使用加速，企业间差距也在拉大",
+  "zh_oneliner": "OpenAI 复盘 2026 年企业 AI 与智能体普及情况，并为迈向 2027 年的智能体型企业给出准备思路。",
+  "en_title": "AI use is accelerating. So is the gap between companies.",
+  "en_oneliner": "OpenAI reviews how enterprise AI and agents spread through 2026 and outlines how firms can prepare for agent-driven operations in 2027."
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": {
+  "zh_title": "从 6000 万次 AI 交互中学到的三件事",
+  "zh_oneliner": "Google 基于 AI & Economy ATLAS v2.0 的大规模交互数据，总结用户使用 AI 的三点新发现。",
+  "en_title": "3 things we learned from 60 million AI interactions",
+  "en_oneliner": "Google draws on 60 million interactions in its AI and Economy ATLAS update to highlight three patterns in how people use AI."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2": {
+  "zh_title": "Qwen Code 发布 v0.30.2",
+  "zh_oneliner": "Qwen Code v0.30.2 保留目标校验反馈，并加入 Care Mode、朗读按钮、Event Inbox 与便携 hooks 支持。",
+  "en_title": "Release v0.30.2",
+  "en_oneliner": "Qwen Code v0.30.2 keeps goal-verifier feedback through continuation and adds Care Mode, read-aloud, an event inbox, and portable hooks."
  }
 }
