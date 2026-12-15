@@ -8932,5 +8932,11 @@
   "zh_oneliner": "Gemini CLI 推出 v0.75.0 预览版，修复 SessionStart 匹配、凭据与 Git 安全等多个问题，并收紧工作区环境变量加载。",
   "en_title": "Release v0.75.0-preview.0",
   "en_oneliner": "Gemini CLI ships the v0.75.0 preview, fixing SessionStart matching, credential and Git safety issues while tightening workspace environment loading."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0": {
+  "zh_title": "Gemini CLI 发布 v0.74.0",
+  "zh_oneliner": "Gemini CLI v0.74.0 为联网搜索加上超时上限，中止后不再重试，并精简 Docker 沙箱镜像、刷新工作区依赖。",
+  "en_title": "Release v0.74.0",
+  "en_oneliner": "Gemini CLI v0.74.0 caps web searches with a timeout, halts retries after cancellation, and trims its Docker sandbox image while refreshing dependencies."
  }
 }
