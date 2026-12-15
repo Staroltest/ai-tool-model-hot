@@ -8908,5 +8908,11 @@
   "zh_oneliner": "Qwen Code 预览版修复 Goal 验证反馈未送达模型的问题，并补齐 Web Shell 跨模式一致性与托管本地启动等改进。",
   "en_title": "Release v0.30.2-preview.0",
   "en_oneliner": "This Qwen Code preview fixes Goal verifier feedback that missed the model, and improves Web Shell cross-mode parity plus managed-local launching."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3": {
+  "zh_title": "Qwen Code 发布 v0.30.3",
+  "zh_oneliner": "Qwen Code v0.30.3 正式版保留未送达模型的目标验证反馈，补齐托管 Web Shell 的跨模式一致性，并完善本地托管启动与服务门禁的后续修复。",
+  "en_title": "Release v0.30.3",
+  "en_oneliner": "Qwen Code v0.30.3 preserves goal-check feedback that never reached the model, closes cross-mode gaps in the managed web shell, and rounds out local hosting startup and service-gate follow-ups."
  }
 }
