@@ -8938,5 +8938,29 @@
   "zh_oneliner": "Gemini CLI v0.74.0 为联网搜索加上超时上限，中止后不再重试，并精简 Docker 沙箱镜像、刷新工作区依赖。",
   "en_title": "Release v0.74.0",
   "en_oneliner": "Gemini CLI v0.74.0 caps web searches with a timeout, halts retries after cancellation, and trims its Docker sandbox image while refreshing dependencies."
+ },
+ "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+  "zh_title": "Gemini Decision 2：前沿决策模型",
+  "zh_oneliner": "Google DeepMind 推出 Gemini Decision 2，主打复杂决策场景的前沿模型能力，值得关注其推理与规划表现",
+  "en_title": "Gemini Decision 2: A frontier decision model",
+  "en_oneliner": "Google DeepMind introduces Gemini Decision 2, a frontier model aimed at complex decision-making, with reasoning and planning worth watching"
+ },
+ "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot": {
+  "zh_title": "Kimi K3.1 Pro 现已登陆 GitHub Copilot",
+  "zh_oneliner": "Moonshot AI 的开放权重模型 Kimi K3.1 Pro 已在 GitHub Copilot 正式可用，可用于多步骤编程任务",
+  "en_title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+  "en_oneliner": "GitHub Copilot users can now pick Moonshot AI's open-weight Kimi K3.1 Pro for multi-step coding work"
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3": {
+  "zh_title": "Qwen Code Desktop v0.30.3",
+  "zh_oneliner": "Qwen Code Desktop v0.30.3 更新会话 PR 详情与自动压缩等功能，并修复多处 Web Shell 与后台任务问题",
+  "en_title": "Qwen Code Desktop v0.30.3",
+  "en_oneliner": "Qwen Code Desktop v0.30.3 adds session PR detail actions and auto-compaction, alongside several Web Shell and background-task fixes"
+ },
+ "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026": {
+  "zh_title": "GitHub Copilot 多款模型已于 2026 年 12 月 14 日停用",
+  "zh_oneliner": "GitHub Copilot 已在聊天、内联编辑、智能体模式与代码补全等多数入口停用一批旧模型，用户需切换到在用模型",
+  "en_title": "GitHub Copilot models deprecated on December 14, 2026",
+  "en_oneliner": "GitHub Copilot has retired a batch of older models across chat, inline edits, agent mode and completions, so users should switch to supported ones"
  }
 }
