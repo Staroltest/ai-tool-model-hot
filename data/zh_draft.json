@@ -8728,5 +8728,11 @@
   "zh_oneliner": "OpenAI 说明将让研究人员继续主导 AI 研发方向，并明确不会追求完全递归式的自我改进。",
   "en_title": "Preserving human understanding in the age of superintelligence",
   "en_oneliner": "OpenAI says researchers will stay in charge of its AI work and rules out fully recursive self-improvement."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-347": {
+  "zh_title": "Claude Code 2.1.347 发布",
+  "zh_oneliner": "Claude Code 2.1.347 新增 /eval-builder（付费计划 beta），可用历史拉取请求检验 /code-review 效果，并提示放行被自动模式拦截的操作。",
+  "en_title": "2.1.347",
+  "en_oneliner": "Claude Code 2.1.347 adds /eval-builder in beta for paid plans to check /code-review against past pull requests, and prompts to permit actions auto mode blocked."
  }
 }
