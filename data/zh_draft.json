@@ -8800,5 +8800,11 @@
   "zh_oneliner": "Google 公布其 AI 与经济研究中关于科研场景的早期发现，梳理科学家在日常研究工作中实际使用 AI 的方式。",
   "en_title": "How scientists really use AI, according to new data",
   "en_oneliner": "Google shares early findings from its AI and economy research on how scientists actually use AI in their day-to-day research work."
+ },
+ "https://huggingface.co/blog/ibm-research/rad-tfm": {
+  "zh_title": "构建稳健且适配领域的表格基础模型",
+  "zh_oneliner": "IBM Research 介绍面向表格数据的基础模型，强调稳健性与领域适配能力。",
+  "en_title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "en_oneliner": "IBM Research presents a foundation model for tabular data, emphasizing robustness and domain adaptation."
  }
 }
