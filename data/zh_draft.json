@@ -8806,5 +8806,47 @@
   "zh_oneliner": "IBM Research 介绍面向表格数据的基础模型，强调稳健性与领域适配能力。",
   "en_title": "Building Robust and Domain-Adapted Tabular Foundation Models",
   "en_oneliner": "IBM Research presents a foundation model for tabular data, emphasizing robustness and domain adaptation."
+ },
+ "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+  "zh_title": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能来自仿真训练",
+  "zh_oneliner": "团队把仿真里学会的动作迁移到实体机械臂上，仅用一台 8 GB Jetson 就完成了现场操控演示。",
+  "en_title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "en_oneliner": "The team transferred skills learned in simulation to a physical robot arm, running the live demonstration on a single 8 GB Jetson."
+ },
+ "https://huggingface.co/blog/phonon-small": {
+  "zh_title": "Phonon 开源三款 12 MB 至 22 MB 的文本转语音小模型",
+  "zh_oneliner": "这次放出的三款语音合成模型体积压到 12 到 22 MB，更适合直接塞进资源受限的设备里跑。",
+  "en_title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "en_oneliner": "The three released speech synthesis models are squeezed down to 12 to 22 MB, making them easier to run on resource-constrained devices."
+ },
+ "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option": {
+  "zh_title": "GitHub Copilot 云端会话新增 computer use 能力",
+  "zh_oneliner": "开发者现在能让 Copilot 在云端直接运行、测试和调试应用，不必先在本机把环境搭好。",
+  "en_title": "GitHub Copilot now supports computer use in cloud sessions",
+  "en_oneliner": "Developers can now ask Copilot to exercise and troubleshoot apps remotely, skipping the local setup step entirely."
+ },
+ "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale": {
+  "zh_title": "云端 Agent Merge 新增审查修复与更便捷的推广方式",
+  "zh_oneliner": "Copilot 会盯着拉取请求并自动处理挡住合并的问题，这套云端能力现在更容易在团队里铺开。",
+  "en_title": "Agent Merge in the cloud adds review fixes and easier rollout",
+  "en_oneliner": "Copilot watches pull requests and automatically clears blockers to merging, and the cloud capability is now easier to roll out across teams."
+ },
+ "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools": {
+  "zh_title": "Copilot Automations 更易分享，并新增一批工具",
+  "zh_oneliner": "自动化配置现在可以跨仓库复制、通过链接分享，还能处理议题与拉取请求的产物并切换分支。",
+  "en_title": "Copilot Automations: easier sharing and new tools",
+  "en_oneliner": "Automations can now be copied across repositories and shared by link, and they can work with issue and pull request artifacts while switching branches."
+ },
+ "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount": {
+  "zh_title": "Copilot 代码审查的 Max、Adaptive 与安全扫描正式可用，并有 30% 折扣",
+  "zh_oneliner": "代码审查的五项能力这次转正，包括自适应与最高档审查强度以及密钥保护扫描，同时推出三成优惠。",
+  "en_title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+  "en_oneliner": "Five code review capabilities are now generally available, including adaptive and maximum review effort plus secret protection scanning, alongside a 30 percent discount."
+ },
+ "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud": {
+  "zh_title": "在云端用 Copilot 构建与测试的新方式",
+  "zh_oneliner": "开发者能更直接地操作云沙箱里的 Copilot 会话，借助文件系统、终端、端口转发与 Tailscale 查看其工作状态。",
+  "en_title": "New ways to build and test with Copilot in the cloud",
+  "en_oneliner": "Developers get closer access to Copilot sessions running in remote sandboxes, with a terminal, file access, forwarded ports, and Tailscale for inspection."
  }
 }
