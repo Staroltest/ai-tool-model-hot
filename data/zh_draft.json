@@ -8884,5 +8884,29 @@
   "zh_oneliner": "NVIDIA Kumo-Labs 发布面向表格数据的语言预测模型，让大语言模型能直接在上下文中学习并处理表格信息。",
   "en_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
   "en_oneliner": "NVIDIA Kumo-Labs releases a tabular language prediction model that lets LLMs learn from tables directly in context."
+ },
+ "https://openai.com/index/the-judgement-bubble": {
+  "zh_title": "判断力泡沫",
+  "zh_oneliner": "OpenAI 两位作者探讨为何采纳建议的成本，让人类判断在超智能 AI 时代仍有不可替代的空间。",
+  "en_title": "The judgement bubble",
+  "en_oneliner": "Two OpenAI authors examine why acting on advice still leaves room for human judgement, even alongside superintelligent AI."
+ },
+ "https://openai.com/index/dynamic-weird-machine-programming": {
+  "zh_title": "动态怪异机器编程",
+  "zh_oneliner": "OpenAI 用 GPT-6 Cyber 结合动态怪异机器编程评估 NGINX 的 HTTP/2 漏洞，指出部分缺陷的可利用性可能比以往估计更可靠。",
+  "en_title": "Dynamic Weird Machine Programming",
+  "en_oneliner": "OpenAI paired GPT-6 Cyber with dynamic weird machine programming to probe an NGINX HTTP/2 flaw, finding some bugs may be exploited more reliably than assumed."
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
+  "zh_title": "Google Flow 迎来更得力的创作智能体",
+  "zh_oneliner": "Google 为 Flow 预览版创作智能体升级能力，旨在更主动地协助用户完成视频创作流程。",
+  "en_title": "A more helpful creative agent in Google Flow",
+  "en_oneliner": "Google has upgraded the creative agent in Flow preview to assist users more proactively through video creation."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2-preview.0": {
+  "zh_title": "Qwen Code 发布 v0.30.2-preview.0",
+  "zh_oneliner": "Qwen Code 预览版修复 Goal 验证反馈未送达模型的问题，并补齐 Web Shell 跨模式一致性与托管本地启动等改进。",
+  "en_title": "Release v0.30.2-preview.0",
+  "en_oneliner": "This Qwen Code preview fixes Goal verifier feedback that missed the model, and improves Web Shell cross-mode parity plus managed-local launching."
  }
 }
