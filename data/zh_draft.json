@@ -8734,5 +8734,11 @@
   "zh_oneliner": "Claude Code 2.1.347 新增 /eval-builder（付费计划 beta），可用历史拉取请求检验 /code-review 效果，并提示放行被自动模式拦截的操作。",
   "en_title": "2.1.347",
   "en_oneliner": "Claude Code 2.1.347 adds /eval-builder in beta for paid plans to check /code-review against past pull requests, and prompts to permit actions auto mode blocked."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1": {
+  "zh_title": "Gemini CLI 发布 v0.74.0-preview.1 预览版",
+  "zh_oneliner": "Gemini CLI 推出 v0.74.0-preview.1 预览构建，合入一项针对上一预览版的补丁修复。",
+  "en_title": "Release v0.74.0-preview.1",
+  "en_oneliner": "Gemini CLI ships the v0.74.0-preview.1 preview build with a patch fix cherry-picked for the previous preview."
  }
 }
