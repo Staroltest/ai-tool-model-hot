@@ -8914,5 +8914,11 @@
   "zh_oneliner": "Qwen Code v0.30.3 正式版保留未送达模型的目标验证反馈，补齐托管 Web Shell 的跨模式一致性，并完善本地托管启动与服务门禁的后续修复。",
   "en_title": "Release v0.30.3",
   "en_oneliner": "Qwen Code v0.30.3 preserves goal-check feedback that never reached the model, closes cross-mode gaps in the managed web shell, and rounds out local hosting startup and service-gate follow-ups."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.178.0": {
+  "zh_title": "Codex 发布 rust-v0.178.0",
+  "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 rust-v0.178.0 版本，延续其 Rust 实现的高频迭代节奏。",
+  "en_title": "rust-v0.178.0",
+  "en_oneliner": "OpenAI's coding agent Codex releases rust-v0.178.0, continuing the rapid iteration pace of its Rust implementation."
  }
 }
