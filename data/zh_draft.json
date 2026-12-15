@@ -8866,5 +8866,23 @@
   "zh_oneliner": "Qwen Code Desktop 发布 v0.30.2，修复目标验证反馈丢失等问题并补齐 Web Shell 跨模式一致性",
   "en_title": "Qwen Code Desktop v0.30.2",
   "en_oneliner": "Qwen Code Desktop v0.30.2 fixes lost goal-verifier feedback and closes cross-mode consistency gaps in the managed web shell"
+ },
+ "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+  "zh_title": "Lyria 4：音乐生成走向协同制作",
+  "zh_oneliner": "Google DeepMind 推出 Lyria 4，把音乐生成从单次产出推进到可与创作者来回打磨的协同制作流程。",
+  "en_title": "Lyria 4: Evolving music generation into co-production",
+  "en_oneliner": "Google DeepMind's Lyria 4 moves music generation toward an iterative co-production workflow with creators."
+ },
+ "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+  "zh_title": "Gemini 4 如何帮助科学家加速研究",
+  "zh_oneliner": "Google DeepMind 介绍 Gemini 4 在科研场景中的应用，展示其如何帮助研究人员更快推进实验与分析。",
+  "en_title": "How Gemini 4 is helping scientists accelerate their research",
+  "en_oneliner": "Google DeepMind shows how Gemini 4 is being used in research to help scientists speed up experiments and analysis."
+ },
+ "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+  "zh_title": "NVIDIA Kumo-Labs 表格语言预测模型为大模型带来表格上下文学习",
+  "zh_oneliner": "NVIDIA Kumo-Labs 发布面向表格数据的语言预测模型，让大语言模型能直接在上下文中学习并处理表格信息。",
+  "en_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "en_oneliner": "NVIDIA Kumo-Labs releases a tabular language prediction model that lets LLMs learn from tables directly in context."
  }
 }
