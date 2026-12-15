@@ -8752,5 +8752,17 @@
   "zh_oneliner": "Anthropic 探讨智能体开发中的基础设施瓶颈，提醒团队提前规划运行环境，避免底层问题拖累迭代速度。",
   "en_title": "Don't let infrastructure slow down your agent build",
   "en_oneliner": "Anthropic looks at infrastructure bottlenecks in agent development, urging teams to plan the runtime environment early so low-level issues do not slow iteration."
+ },
+ "https://claude.com/resources/articles/auto-model-router": {
+  "zh_title": "Claude Enterprise 推出模型路由器",
+  "zh_oneliner": "Anthropic 为 Claude Enterprise 上线模型路由功能，帮助企业按任务自动匹配合适的 Claude 模型。",
+  "en_title": "Introducing a model router for Claude Enterprise",
+  "en_oneliner": "Anthropic added model routing for Claude Enterprise, helping organizations automatically match each task with a suitable Claude model."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1": {
+  "zh_title": "Qwen Code 发布 v0.30.1",
+  "zh_oneliner": "本次更新对齐托管智能体的审批模式能力与拒绝详情，并优化目录指纹处理及多项测试与发布流程。",
+  "en_title": "Release v0.30.1",
+  "en_oneliner": "This update aligns managed-agent approval capabilities and rejection details, while refining directory fingerprint handling and several testing and release workflows."
  }
 }
