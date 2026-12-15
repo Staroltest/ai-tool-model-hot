@@ -8764,5 +8764,17 @@
   "zh_oneliner": "本次更新对齐托管智能体的审批模式能力与拒绝详情，并优化目录指纹处理及多项测试与发布流程。",
   "en_title": "Release v0.30.1",
   "en_oneliner": "This update aligns managed-agent approval capabilities and rejection details, while refining directory fingerprint handling and several testing and release workflows."
+ },
+ "https://claude.com/resources/articles/make-widgets": {
+  "zh_title": "用 Claude 做自己的手机小组件",
+  "zh_oneliner": "Claude 文章介绍如何借助 Claude 自行制作手机桌面小组件，把常用信息与快捷操作放到主屏幕上。",
+  "en_title": "Make your own phone widgets with Claude",
+  "en_oneliner": "A Claude article shows how to build your own phone home-screen widgets with Claude, putting frequently used information and shortcuts within easy reach."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.1": {
+  "zh_title": "Qwen Code Desktop v0.30.1",
+  "zh_oneliner": "Qwen Code 桌面版 v0.30.1 发布，托管智能体的审批模式能力与拒绝细节已对齐，并带来一批性能与测试改进。",
+  "en_title": "Qwen Code Desktop v0.30.1",
+  "en_oneliner": "Qwen Code Desktop v0.30.1 is out, aligning how managed agents handle approval modes and explain rejections, alongside a batch of performance and testing improvements."
  }
 }
