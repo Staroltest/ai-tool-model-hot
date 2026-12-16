@@ -6827,90 +6827,6 @@
   "en_title": "OpenAI and Cisco introduce Shirudo",
   "en_oneliner": "OpenAI and Cisco launch Shirudo, an open-source Linux runtime that helps teams keep running systems protected while patches roll out."
  },
- "https://ampcode.com/news/puck-in-the-car": {
-  "zh_title": "车里也能用 Puck 对话",
-  "zh_oneliner": "Amp 的语音助手 Puck 现在可以在车里用，开车时不用看屏幕也能继续工作，偶尔需要看的内容会以大号字体显示。",
-  "en_title": "Puck in the Car",
-  "en_oneliner": "Amp's voice assistant Puck now works in the car, so you can keep working while driving without looking at a screen, and anything you do need to see is shown extra large."
- },
- "https://ampcode.com/news/amp-for-windows": {
-  "zh_title": "Amp 推出 Windows 应用",
-  "zh_oneliner": "Amp 正式发布 Windows 原生应用，Windows 开发者也能直接在桌面上用 Amp。",
-  "en_title": "Amp for Windows",
-  "en_oneliner": "Amp now has a native Windows app, so developers on Windows can use Amp right from the desktop."
- },
- "https://ampcode.com/news/bye-bye-dial": {
-  "zh_title": "再见 Dial：Amp 改用模型选择器",
-  "zh_oneliner": "Amp 取消了 Dial 的四档模式，改成模型选择器，每个对话线程都能自选模型与推理力度。",
-  "en_title": "Bye Bye, Dial",
-  "en_oneliner": "Amp retires Dial and its four modes in favor of a model selector, letting each thread pick its own model and effort level."
- },
- "https://ampcode.com/news/boxes": {
-  "zh_title": "Amp 推出 Boxes 常驻云端电脑",
-  "zh_oneliner": "Amp 推出 Boxes，一台常驻在线的小型云端电脑，可以把用 Amp 搭好的东西直接部署上去跑。",
-  "en_title": "Boxes",
-  "en_oneliner": "Amp introduces Boxes, an always-on cloud computer where you can deploy the things you've built with Amp."
- },
- "https://ampcode.com/news/runner-portals": {
-  "zh_title": "Portals 登陆本地 Runner",
-  "zh_oneliner": "Amp 的 Portals 功能从云端 Orb 扩展到本地机器，开发服务器或网站可以在本地启动后直接从对话里打开预览。",
-  "en_title": "Portals on Your Runner",
-  "en_oneliner": "Portals, previously available in orbs, now work on your local machine too, so a dev server or website Amp starts locally can be opened straight from the thread."
- },
- "https://ampcode.com/news/close-the-loop": {
-  "zh_title": "Amp 网站可直接向产品团队反馈",
-  "zh_oneliner": "Amp 给网站加了反馈入口，访客在网址后加 ?amp 就能直接把意见发给 Amp 团队。",
-  "en_title": "Close the Loop",
-  "en_oneliner": "Amp adds a feedback widget for websites, letting visitors send feedback straight to the team by visiting the site with ?amp appended."
- },
- "https://ampcode.com/news/spaces": {
-  "zh_title": "Amp 推出 Spaces 多智能体协作空间",
-  "zh_oneliner": "Amp 推出 Spaces，一个智能体负责召集和协调其他智能体，与团队成员一起推进任务的新协作方式。",
-  "en_title": "Spaces",
-  "en_oneliner": "Amp launches Spaces, a new way to work with agents and your team, where one agent spawns and coordinates others on your behalf."
- },
- "https://ampcode.com/news/gitlab": {
-  "zh_title": "Amp 接入 GitLab",
-  "zh_oneliner": "Amp 现在支持 GitLab，gitlab.com 与自建实例都能接，从 GitLab 仓库直接开项目，Orb 会自动同步代码。",
-  "en_title": "GitLab Integration",
-  "en_oneliner": "GitLab support lands in Amp: connect an account on gitlab.com or a self-hosted instance and kick off projects from your repositories, with orbs keeping code in sync."
- },
- "https://ampcode.com/news/service-accounts": {
-  "zh_title": "Amp 推出 Service Accounts",
-  "zh_oneliner": "Amp 推出 Service Accounts：归工作区所有、不绑定个人的账号，自带 API 密钥与第三方凭证，适合团队共用的自动化与 CI 任务。",
-  "en_title": "Service Accounts",
-  "en_oneliner": "Amp introduces Service Accounts, workspace-owned accounts that aren't tied to any one person, with their own API keys and credentials for team-shared automation and CI work."
- },
- "https://ampcode.com/news/artifacts": {
-  "zh_title": "Amp 推出 Artifacts 协作文档",
-  "zh_oneliner": "Amp 推出 Artifacts，智能体、你和队友可以在同一个对话专属文档里一起编辑内容。",
-  "en_title": "Artifacts",
-  "en_oneliner": "Amp launches Artifacts, shared documents that live inside one thread, editable by the agent, you, and your teammates alike."
- },
- "https://ampcode.com/news/macos-satellites": {
-  "zh_title": "Amp 登陆 Mac：可开发 iOS 与 Mac 应用",
-  "zh_oneliner": "Amp 现在有了 Mac 卫星机，能直接帮你开发、构建和运行 iOS 或 Mac 应用，并在设备中心里查看真机效果。",
-  "en_title": "macOS Satellites",
-  "en_oneliner": "Amp gains a Mac satellite, so it can build, test, and run your iOS or Mac app for you, with the device shown live in DeviceHub."
- },
- "https://ampcode.com/news/visualize-this": {
-  "zh_title": "Amp 会在对话里直接画图",
-  "zh_oneliner": "现在可以直接让 Amp 在对话里可视化或搭建东西，图表、时间线、示意图和可点击原型都能当场生成。",
-  "en_title": "Visualize This",
-  "en_oneliner": "Amp can now turn a request into visuals inside the thread, from charts and timelines to diagrams and interactive mockups."
- },
- "https://ampcode.com/news/personal-self-hosted-orbs": {
-  "zh_title": "个人也能自托管 Orb",
-  "zh_oneliner": "自托管 Orb 不再仅限工作区管理员，个人用户也可以在设置里添加自己的 Orb 服务商。",
-  "en_title": "Your Own Self-Hosted Orbs",
-  "en_oneliner": "Self-hosted orbs are no longer limited to workspace admins: anyone can now add a provider from personal Settings."
- },
- "https://ampcode.com/news/amp-on-android": {
-  "zh_title": "Amp 推出 Android 应用",
-  "zh_oneliner": "Amp 正式发布 Android 应用，手机上也能用 Amp。",
-  "en_title": "Amp on Android",
-  "en_oneliner": "Amp now has an Android app, so you can use Amp from your phone."
- },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.72.0": {
   "zh_title": "Pydantic AI v2.72.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.72.0，调用已被 Anthropic 或 OpenAI 下线的模型时会发出弃用警告，同时补齐 Agent 指令覆盖、实时语音指令与工具参数别名等更新。",
@@ -7637,12 +7553,6 @@
   "en_title": "vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
   "en_oneliner": "OpenCode shipped VS Code extension v1.0.1, fixing an issue where textarea keybindings in the terminal UI did not reload live."
  },
- "https://ampcode.com/news/thread-creation-api": {
-  "zh_title": "Amp 推出 Threads HTTP API",
-  "zh_oneliner": "Amp 开放了 Threads HTTP API，外部系统可以直接创建 Amp 线程、读取智能体回复并追加消息，把告警排查这类任务交给 Amp 处理。",
-  "en_title": "Threads HTTP API",
-  "en_oneliner": "Amp has opened a Threads HTTP API, letting external systems create Amp threads, read agent replies, and send follow-up messages, so tasks like alert triage can be handed to Amp."
- },
  "https://huggingface.co/blog/voice-code-bench": {
   "zh_title": "Voice Code Bench 加入 Open ASR Leaderboard",
   "zh_oneliner": "Besimple 推出的语音编码基准 Voice Code Bench 正式并入 Hugging Face Open ASR 排行榜，用 300 段真实职场录音考查语音识别对邮箱、命令、路径等关键信息的还原准确度，Whisper large-v3 以 87.31% 的关键实体匹配率暂时领先。",
@@ -7697,12 +7607,6 @@
   "en_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
   "en_oneliner": "VisionPsy2 targets lightweight vision-language models under one billion parameters, bringing stronger multimodal ability to on-device use."
  },
- "https://ampcode.com/news/amp-on-apple-watch": {
-  "zh_title": "Amp 登陆 Apple Watch",
-  "zh_oneliner": "Amp 推出 Apple Watch 应用，跑步或徒步途中也能在手表上向 Puck 下达任务、查看并回复对话线程。",
-  "en_title": "Amp on Apple Watch",
-  "en_oneliner": "Amp has released an Apple Watch app, letting you ask Puck to run tasks and read and reply to threads from your wrist while out running or hiking."
- },
  "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44": {
   "zh_title": "Qwen Code SDK TypeScript v0.1.44 发布",
   "zh_oneliner": "Qwen Code 的 TypeScript SDK 更新到 v0.1.44，内置 CLI 0.29.3，并已发布到 npm。",
@@ -7751,12 +7655,6 @@
   "en_title": "How we measure alignment",
   "en_oneliner": "Static evals, live monitoring, and adversarial audits combined, with an honest account of what each method shows and what it misses."
  },
- "https://ampcode.com/news/orb-cleanup": {
-  "zh_title": "Amp 让 Orb 支持热切换",
-  "zh_oneliner": "会话进行中可切换 Orb 的规模或提供方，临时 Orb 用完即弃，兼顾灵活与安全。",
-  "en_title": "Hot-Swappable Orbs",
-  "en_oneliner": "Switch an orb's size or provider mid-thread, with temporary orbs that vanish when done — more flexibility without giving up security."
- },
  "https://code.claude.com/docs/en/changelog#2-1-336": {
   "zh_title": "Claude Code 2.1.336：企业管理控制台的钩子与状态行",
   "zh_oneliner": "企业版管理员现在可以在控制台里统一配置钩子与状态行，Claude Code 会按组织策略自动应用这些设置。",
@@ -7768,12 +7666,6 @@
   "zh_oneliner": "Copilot 接入 17 个经 GitHub 验证的 MCP 连接器，Azure DevOps、Trello、Cypress 等服务现可直接连进 Copilot。",
   "en_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
   "en_oneliner": "Copilot gains 17 new GitHub-verified MCP connectors, bringing Azure DevOps, Trello, Cypress and more services directly into Copilot."
- },
- "https://ampcode.com/news/web-use-in-orbs": {
-  "zh_title": "Orbs 现可联网代办任务",
-  "zh_oneliner": "Amp 的智能体 Orbs 现在可以替用户上网办事：订购印有公司标志的名片、制作贺卡，或创建与生产环境完全隔离的测试账号。",
-  "en_title": "Web Use in Orbs",
-  "en_oneliner": "Amp's Orbs can now browse the web on your behalf — ordering branded business cards, preparing holiday cards, or spinning up test accounts fully isolated from production."
  },
  "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans": {
   "zh_title": "Copilot 代码审查新增依赖漏洞与许可证合规扫描",
@@ -9052,5 +8944,35 @@
   "zh_oneliner": "Pydantic AI 新版带来指令来源权威标记、决策模型评分规则的显式写法，以及可公开复用的持久化引擎测试套件等多项能力更新",
   "en_title": "v2.82.0 (2026-12-16)",
   "en_oneliner": "The new Pydantic AI release adds authority tracking for instruction sources, an explicit way to spell out decision-model rubrics, and a public test suite for durable engines"
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": {
+  "zh_title": "Crush v1.0.0 发布：终端编码智能体正式版",
+  "zh_oneliner": "Charm 的终端编码智能体 Crush 迎来 1.0 正式版，可搭配几乎任意模型使用，单个静态二进制支持主流桌面系统。",
+  "en_title": "Crush v1.0.0: terminal coding agent reaches 1.0",
+  "en_oneliner": "Charm's terminal coding agent hits version 1.0, pairing with nearly any model in one small static binary for major desktop platforms."
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v0.105.0": {
+  "zh_title": "Crush v0.105.0：插件初探与全面提速",
+  "zh_oneliner": "Crush 新增插件机制的初步支持，可接入自定义 OAuth 服务与自有工具，同时多处性能提速。",
+  "en_title": "Crush v0.105.0: first plugins and a speed pass",
+  "en_oneliner": "Crush starts on plugins, letting users plug in their own sign-in providers and tools, alongside broad speed improvements."
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v0.104.0": {
+  "zh_title": "Crush v0.104.0：改善新手上手体验",
+  "zh_oneliner": "Crush 本版主攻新用户上手流程的第一步改进，并做例行维护。",
+  "en_title": "Crush v0.104.0: smoother first-run onboarding",
+  "en_oneliner": "This release takes a first step on making Crush easier for newcomers to set up, plus routine maintenance."
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v0.103.0": {
+  "zh_title": "Crush v0.103.0：客户端/服务端架构与终端恢复",
+  "zh_oneliner": "Crush 引入客户端/服务端形态，并支持终端程序恢复协议，附带大量修复。",
+  "en_title": "Crush v0.103.0: client/server mode and terminal resume",
+  "en_oneliner": "Crush adds a client/server setup and support for terminals that can resume programs, with a pile of fixes."
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v0.102.0": {
+  "zh_title": "Crush v0.102.0：频道、自定义提示词与服务端加固",
+  "zh_oneliner": "Crush 新增频道功能与可替换的系统提示词，并对服务端做安全加固。",
+  "en_title": "Crush v0.102.0: channels, custom prompts, server hardening",
+  "en_oneliner": "Crush gains channels and replaceable system prompts, with extra hardening on the server side."
  }
 }

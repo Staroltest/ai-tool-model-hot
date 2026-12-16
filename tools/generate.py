@@ -2811,6 +2811,14 @@ def _same_topic(a, b):
     if len(ea) >= 10 and ea == eb and a.get("source_id") == b.get("source_id"):
         if _pub_day(a) and _pub_day(a) == _pub_day(b):
             return True
+    # 2026-12-17 把关：原文标题归一化后完全相同且足够长（>=25 字）时，
+    # 跨源也算同一事件——同一篇官方稿常同时发在 DeepMind Blog 与
+    # Google AI Blog（如 Gemini Titanium 一文双源同题、同占日报两席，
+    # 两条中文标题译法不同，中文前缀规则拦不住）。长标题门槛避免
+    # "Release v1.0.0" 这类通用短标题跨产品误并（归一化后约 12 字）；
+    # 全库仿真命中的 6 组同题标题归一化后均 >=42 字。
+    if len(ea) >= 25 and ea == eb:
+        return True
     # 2026-12-12 把关：同一 changelog/releases 源的同产品多版本只留最新
     # 一条进榜（Codex rust-v0.177.2 与 .3 同进日报、Claude Code 2.1.341
     # 与 2.1.345 同占热点两席，旧版本对读者无增量）。判定：同源且源 id
