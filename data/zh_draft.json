@@ -8974,5 +8974,11 @@
   "zh_oneliner": "Copilot 在 VS Code Chat 中的会话现可启用按需密钥扫描，与 CLI、应用及 SDK 集成保持一致，该功能仍需手动开启",
   "en_title": "On-demand secret scanning expands to VS Code Chat",
   "en_oneliner": "Copilot sessions inside VS Code Chat can now enable on-demand secret scanning, matching the CLI, app and SDK integrations, and it stays opt-in"
+ },
+ "https://claude.com/resources/articles/salesforce-in-claude": {
+  "zh_title": "将 Salesforce 接入 Claude",
+  "zh_oneliner": "Anthropic 介绍把 Salesforce 带进 Claude 的方式，让团队能在对话中结合客户关系数据开展工作。",
+  "en_title": "Bringing Salesforce into Claude",
+  "en_oneliner": "Anthropic shows how Salesforce can be brought into Claude so teams can work with customer relationship data in conversation."
  }
 }
