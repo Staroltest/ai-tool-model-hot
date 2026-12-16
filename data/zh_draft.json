@@ -9016,5 +9016,23 @@
   "zh_oneliner": "Hugging Face 推出 Memo 系列内容，本篇聚焦安全主题，面向关注平台安全实践的开发者。",
   "en_title": "Hugging Face Memo Series",
   "en_oneliner": "Hugging Face introduces its Memo series with a focus on security, aimed at developers following platform safety practices."
+ },
+ "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories": {
+  "zh_title": "raven-1 构建解析：评估百万 token 智能体轨迹",
+  "zh_oneliner": "LangChain 公开 raven-1 的构建方法，用小型投影模型配合精简的混合专家决策模型，低成本评判长达数百万 token 的智能体执行轨迹。",
+  "en_title": "How we built raven-1 to evaluate million-token agent trajectories",
+  "en_oneliner": "LangChain explains raven-1's design, combining a compact projection model and a trimmed MoE decision component for inexpensive scoring of very long agent runs."
+ },
+ "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories": {
+  "zh_title": "raven-1：评估智能体轨迹的专用模型",
+  "zh_oneliner": "LangChain 推出 raven-1，专为超长智能体轨迹打分，称其精度接近 Opus 5.5 而成本低数百倍，并能指出判定依据。",
+  "en_title": "raven-1: a model for evaluating agent trajectories",
+  "en_oneliner": "LangChain introduces raven-1 for scoring very long agent trajectories, claiming near-Opus 5.5 accuracy at a fraction of the cost with evidence cited for each verdict."
+ },
+ "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview": {
+  "zh_title": "GitHub Copilot 应用上线 MCP Apps 公开预览",
+  "zh_oneliner": "GitHub Copilot 应用现已支持交互式 MCP Apps 并进入公开预览，开发者可在 Copilot 内直接使用这类应用。",
+  "en_title": "MCP Apps in the GitHub Copilot app",
+  "en_oneliner": "The GitHub Copilot app now supports interactive MCP Apps in public preview, letting developers use them directly inside Copilot."
  }
 }
