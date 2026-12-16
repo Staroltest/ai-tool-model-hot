@@ -8998,5 +8998,23 @@
   "zh_oneliner": "Hugging Face 发布 tokenizers v1.0.0，主打更快的分词处理与跨环境一致的正确性。",
   "en_title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
   "en_oneliner": "Hugging Face releases tokenizers v1.0.0, focusing on faster tokenization and consistent correctness across environments."
+ },
+ "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": {
+  "zh_title": "Gemini Titanium 强化前沿网络防御",
+  "zh_oneliner": "DeepMind 介绍 Gemini Titanium 在网络安全防御方向的新进展，面向关注模型安全能力的开发者。",
+  "en_title": "Advancing frontier cyber defense with Gemini Titanium",
+  "en_oneliner": "DeepMind outlines how Gemini Titanium strengthens frontier cyber defense, aimed at developers tracking model security capabilities."
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+  "zh_title": "用 Gemini Titanium 推进前沿网络防御",
+  "zh_oneliner": "Google 介绍 Gemini Titanium 如何用于提升网络防御能力，适合关注 AI 安全应用的读者。",
+  "en_title": "Advancing frontier cyber defense with Gemini Titanium",
+  "en_oneliner": "Google describes how Gemini Titanium is being applied to strengthen cyber defense, for readers following AI security uses."
+ },
+ "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
+  "zh_title": "Hugging Face Memo 系列",
+  "zh_oneliner": "Hugging Face 推出 Memo 系列内容，本篇聚焦安全主题，面向关注平台安全实践的开发者。",
+  "en_title": "Hugging Face Memo Series",
+  "en_oneliner": "Hugging Face introduces its Memo series with a focus on security, aimed at developers following platform safety practices."
  }
 }
