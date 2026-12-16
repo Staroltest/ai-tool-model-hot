@@ -8980,5 +8980,17 @@
   "zh_oneliner": "Anthropic 介绍把 Salesforce 带进 Claude 的方式，让团队能在对话中结合客户关系数据开展工作。",
   "en_title": "Bringing Salesforce into Claude",
   "en_oneliner": "Anthropic shows how Salesforce can be brought into Claude so teams can work with customer relationship data in conversation."
+ },
+ "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
+  "zh_title": "Claude Science 更易使用与分享",
+  "zh_oneliner": "Anthropic 更新 Claude Science，重点改善日常使用体验，并让研究成果更容易与他人分享。",
+  "en_title": "Making Claude Science easier to use and share",
+  "en_oneliner": "Anthropic has updated Claude Science to smooth everyday use and make sharing research results simpler."
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32": {
+  "zh_title": "Antigravity CLI 1.5.32 发布",
+  "zh_oneliner": "新增通过 MDM 下发的管理设置来强制智能体、浏览器与 MCP 治理，并改善远程控制断线宽限与 Esc 键处理。",
+  "en_title": "1.5.32",
+  "en_oneliner": "Admins can now enforce agent, browser, and MCP governance through MDM-delivered settings, alongside remote-control reconnect grace and refined Esc handling."
  }
 }
