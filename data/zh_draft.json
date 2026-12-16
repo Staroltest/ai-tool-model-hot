@@ -8962,5 +8962,11 @@
   "zh_oneliner": "GitHub Copilot 已在聊天、内联编辑、智能体模式与代码补全等多数入口停用一批旧模型，用户需切换到在用模型",
   "en_title": "GitHub Copilot models deprecated on December 14, 2026",
   "en_oneliner": "GitHub Copilot has retired a batch of older models across chat, inline edits, agent mode and completions, so users should switch to supported ones"
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-348": {
+  "zh_title": "Claude Code 2.1.348 发布",
+  "zh_oneliner": "新版让提示钩子能拿到随提示发送的图片与文档，全屏模式可键盘选文开链，配置文件损坏时也能从备份恢复。",
+  "en_title": "2.1.348",
+  "en_oneliner": "Prompt hooks can now receive images and documents sent alongside the prompt, fullscreen mode gains keyboard text selection, and a damaged config can be restored from backup."
  }
 }
