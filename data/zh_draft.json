@@ -9040,5 +9040,17 @@
   "zh_oneliner": "Google DeepMind 推出 Gemini Live 1 与 Gemini Live Duplex 1，聚焦更自然的实时对话体验。",
   "en_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
   "en_oneliner": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1, focused on more natural real-time conversations."
+ },
+ "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members": {
+  "zh_title": "企业团队成员上限提升至 15,000 人",
+  "zh_oneliner": "GitHub Enterprise Cloud 把单个企业团队的人数上限扩大到原来的三倍，大型组织分配 Copilot 席位时不必再拆成多个团队",
+  "en_title": "Enterprise teams now support up to 15,000 members",
+  "en_oneliner": "GitHub Enterprise Cloud tripled the size cap for a single enterprise team, so large organizations can assign Copilot seats without splitting people across groups"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0": {
+  "zh_title": "Pydantic AI v2.82.0 发布",
+  "zh_oneliner": "Pydantic AI 新版带来指令来源权威标记、决策模型评分规则的显式写法，以及可公开复用的持久化引擎测试套件等多项能力更新",
+  "en_title": "v2.82.0 (2026-12-16)",
+  "en_oneliner": "The new Pydantic AI release adds authority tracking for instruction sources, an explicit way to spell out decision-model rubrics, and a public test suite for durable engines"
  }
 }
