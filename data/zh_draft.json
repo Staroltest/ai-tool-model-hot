@@ -8968,5 +8968,11 @@
   "zh_oneliner": "新版让提示钩子能拿到随提示发送的图片与文档，全屏模式可键盘选文开链，配置文件损坏时也能从备份恢复。",
   "en_title": "2.1.348",
   "en_oneliner": "Prompt hooks can now receive images and documents sent alongside the prompt, fullscreen mode gains keyboard text selection, and a damaged config can be restored from backup."
+ },
+ "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat": {
+  "zh_title": "按需密钥扫描扩展到 VS Code Chat",
+  "zh_oneliner": "Copilot 在 VS Code Chat 中的会话现可启用按需密钥扫描，与 CLI、应用及 SDK 集成保持一致，该功能仍需手动开启",
+  "en_title": "On-demand secret scanning expands to VS Code Chat",
+  "en_oneliner": "Copilot sessions inside VS Code Chat can now enable on-demand secret scanning, matching the CLI, app and SDK integrations, and it stays opt-in"
  }
 }
