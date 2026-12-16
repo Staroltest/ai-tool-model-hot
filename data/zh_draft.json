@@ -8992,5 +8992,11 @@
   "zh_oneliner": "新增通过 MDM 下发的管理设置来强制智能体、浏览器与 MCP 治理，并改善远程控制断线宽限与 Esc 键处理。",
   "en_title": "1.5.32",
   "en_oneliner": "Admins can now enforce agent, browser, and MCP governance through MDM-delivered settings, alongside remote-control reconnect grace and refined Esc handling."
+ },
+ "https://huggingface.co/blog/tokenizers-v1-release": {
+  "zh_title": "tokenizers v1.0.0 发布：更快、更正确、无处不在",
+  "zh_oneliner": "Hugging Face 发布 tokenizers v1.0.0，主打更快的分词处理与跨环境一致的正确性。",
+  "en_title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "en_oneliner": "Hugging Face releases tokenizers v1.0.0, focusing on faster tokenization and consistent correctness across environments."
  }
 }
