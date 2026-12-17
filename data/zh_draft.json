@@ -8974,5 +8974,23 @@
   "zh_oneliner": "Crush 新增频道功能与可替换的系统提示词，并对服务端做安全加固。",
   "en_title": "Crush v0.102.0: channels, custom prompts, server hardening",
   "en_oneliner": "Crush gains channels and replaceable system prompts, with extra hardening on the server side."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-349": {
+  "zh_title": "Claude Code 2.1.349 发布",
+  "zh_oneliner": "Claude Code 2.1.349 新增 MCP 服务器事件订阅的测试功能与内置 Claude Platform 插件，并可指定网页搜索所用的模型。",
+  "en_title": "2.1.349",
+  "en_oneliner": "Claude Code 2.1.349 adds beta event subscriptions for MCP servers, a built-in Claude Platform plugin, and a setting to choose the web-search model."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-350": {
+  "zh_title": "Claude Code 2.1.350 发布",
+  "zh_oneliner": "Claude Code 2.1.350 是一次小修版，主要处理已知问题并提升日常使用的稳定性。",
+  "en_title": "2.1.350",
+  "en_oneliner": "Claude Code 2.1.350 is a small patch release focused on fixing known issues and making everyday use more stable."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-351": {
+  "zh_title": "Claude Code 2.1.351 发布",
+  "zh_oneliner": "Claude Code 2.1.351 继续做小范围修正，重点是减少故障并让运行更可靠。",
+  "en_title": "2.1.351",
+  "en_oneliner": "Claude Code 2.1.351 continues with small fixes aimed at reducing glitches and keeping sessions running reliably."
  }
 }
