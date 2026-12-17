@@ -9046,5 +9046,11 @@
   "zh_oneliner": "Hugging Face 介绍 SmolSwarm，探索多个小模型如何借助自蒸馏学会分工协作。",
   "en_title": "SmolSwarm: learning to collaborate through self-distillation",
   "en_oneliner": "Hugging Face introduces SmolSwarm, exploring how multiple small models can learn to divide work and collaborate through self-distillation."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.2": {
+  "zh_title": "OpenCode v2.6.2 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.6.2，本次未附详细更新说明。",
+  "en_title": "v2.6.2",
+  "en_oneliner": "Open-source terminal agent OpenCode ships v2.6.2, with no detailed release notes attached this time."
  }
 }
