@@ -9130,5 +9130,23 @@
   "zh_oneliner": "开源编程智能体 OpenCode 推出 v2.6.3 版本更新，用户可前往发布页查看本次变更细节。",
   "en_title": "v2.6.3",
   "en_oneliner": "The open-source coding agent OpenCode has shipped version 2.6.3; see its release page for the detailed changes."
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.179.0": {
+  "zh_title": "Codex rust-v0.179.0 发布",
+  "zh_oneliner": "OpenAI 的编程智能体 Codex 推出 Rust 版 0.179.0，开发者可升级体验最新一轮迭代。",
+  "en_title": "rust-v0.179.0",
+  "en_oneliner": "OpenAI's coding agent Codex ships Rust build 0.179.0, giving developers the newest round of iteration to try."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1": {
+  "zh_title": "Gemini CLI v0.75.0-preview.1 发布",
+  "zh_oneliner": "Gemini CLI 推出 0.75.0 预览版的补丁更新，修复了上一预览版中的问题。",
+  "en_title": "Release v0.75.0-preview.1",
+  "en_oneliner": "Gemini CLI gets a patched 0.75.0 preview build that fixes an issue from the earlier preview."
+ },
+ "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1": {
+  "zh_title": "Gemini CLI v0.74.1 发布",
+  "zh_oneliner": "Gemini CLI 发布 0.74.1 补丁版，为 0.74.0 正式线带来一处修复。",
+  "en_title": "Release v0.74.1",
+  "en_oneliner": "Gemini CLI releases patch 0.74.1, bringing one fix to the stable 0.74.0 line."
  }
 }
