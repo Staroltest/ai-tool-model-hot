@@ -9022,5 +9022,11 @@
   "zh_oneliner": "Claude Code 团队分享其在实际工作中使用 Artifacts 的方式，为开发者提供可参考的实践思路。",
   "en_title": "How the Claude Code team uses Artifacts",
   "en_oneliner": "The Claude Code team shares how it uses Artifacts in its day-to-day work, offering practical ideas developers can adapt."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.0": {
+  "zh_title": "OpenCode v2.6.0 发布",
+  "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.6.0，本次未附详细更新说明。",
+  "en_title": "v2.6.0",
+  "en_oneliner": "Open-source terminal agent OpenCode ships v2.6.0, with no detailed release notes attached this time."
  }
 }
