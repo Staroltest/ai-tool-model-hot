@@ -9004,5 +9004,17 @@
   "zh_oneliner": "本次更新让 Web Shell 能在应用内打开 PR 详情，查看变更文件与 CI 状态，并支持 Merge、Auto-merge 与 Draft PR。",
   "en_title": "Release v0.30.5",
   "en_oneliner": "The web shell can now open pull request details in-app to review changed files and CI status, with merge, auto-merge, and draft options."
+ },
+ "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
+  "zh_title": "Claude 面向 Microsoft 365 的新进展",
+  "zh_oneliner": "Anthropic 介绍 Claude 在 Microsoft 365 企业场景中的最新推进，方便团队在日常办公工具里直接调用。",
+  "en_title": "Advancing Claude for Microsoft 365",
+  "en_oneliner": "Anthropic outlines the latest steps for using Claude inside Microsoft 365, bringing it closer to everyday enterprise workflows."
+ },
+ "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
+  "zh_title": "让用户用 Claude 账户注册并连接你的插件",
+  "zh_oneliner": "插件开发者现在可以让用户直接用 Claude 账户完成注册与连接，减少单独建账号的步骤。",
+  "en_title": "Let users sign up and connect to your plugin with their Claude account",
+  "en_oneliner": "Plugin developers can now let people register and connect using their Claude account, skipping a separate sign-up flow."
  }
 }
