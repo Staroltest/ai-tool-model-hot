@@ -9112,5 +9112,23 @@
   "zh_oneliner": "Mistral 发布 Mistral 5 系列新模型，首批包括 Nano 与 Flash 两款，具体规格与可用方式见官方公告。",
   "en_title": "Mistral 5. Nano and Flash",
   "en_oneliner": "Mistral has released its Mistral 5 model family, starting with the Nano and Flash variants; see the official announcement for specs and availability."
+ },
+ "https://huggingface.co/blog/allenai/molmo3-vllm": {
+  "zh_title": "Molmo 3 在 vLLM 中新增分割与无文本指向能力",
+  "zh_oneliner": "Allen AI 为 Molmo 3 的 vLLM 推理补上图像分割和不用文字描述的指向能力，方便开发者直接调用这两类视觉输出。",
+  "en_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "en_oneliner": "Allen AI has brought segmentation and pointing without text prompts to Molmo 3 running on vLLM, making both visual outputs easier for developers to call."
+ },
+ "https://devin.ai/blog/neon-vs-opus": {
+  "zh_title": "Neon 对比 Opus：基准分数之外的实测差异",
+  "zh_oneliner": "Devin 把真实会话分别路由给 Opus 5.5 与 Gemini 4 Neon，探究编程基准接近时实际体验为何拉开差距。",
+  "en_title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+  "en_oneliner": "Devin sent live sessions to Opus 5.5 and Gemini 4 Neon to explore why hands-on coding feel diverges when benchmark scores are close."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.3": {
+  "zh_title": "OpenCode 发布 v2.6.3",
+  "zh_oneliner": "开源编程智能体 OpenCode 推出 v2.6.3 版本更新，用户可前往发布页查看本次变更细节。",
+  "en_title": "v2.6.3",
+  "en_oneliner": "The open-source coding agent OpenCode has shipped version 2.6.3; see its release page for the detailed changes."
  }
 }
