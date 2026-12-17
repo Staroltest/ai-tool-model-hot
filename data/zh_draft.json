@@ -9106,5 +9106,11 @@
   "zh_oneliner": "GitHub Copilot 云端现可读取 dotfiles 仓库中的个人技能、自定义智能体与指令，跨会话沿用同一套配置",
   "en_title": "Customize GitHub Copilot in the cloud with dotfiles",
   "en_oneliner": "GitHub Copilot in the cloud can now load personal skills, custom agents and instructions from a dotfiles repository, keeping the same setup across sessions."
+ },
+ "https://mistral.ai/news/mistral-5": {
+  "zh_title": "Mistral 5 发布：Nano 与 Flash",
+  "zh_oneliner": "Mistral 发布 Mistral 5 系列新模型，首批包括 Nano 与 Flash 两款，具体规格与可用方式见官方公告。",
+  "en_title": "Mistral 5. Nano and Flash",
+  "en_oneliner": "Mistral has released its Mistral 5 model family, starting with the Nano and Flash variants; see the official announcement for specs and availability."
  }
 }
