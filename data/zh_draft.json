@@ -9094,5 +9094,17 @@
   "zh_oneliner": "Qwen Code 更新 Web Shell 交互与会话管理，并优化托管智能体性能、修复多处界面与 CLI 问题",
   "en_title": "Release v0.30.6",
   "en_oneliner": "Qwen Code refines its Web Shell interactions and session handling, speeds up managed agents, and fixes several interface and CLI issues"
+ },
+ "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+  "zh_title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+  "zh_oneliner": "IBM 介绍 Granite Switch 4.1.2，探索如何为前沿模型叠加 Granite 的能力",
+  "en_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "en_oneliner": "IBM introduces Granite Switch 4.1.2 and explores layering Granite capabilities onto frontier models."
+ },
+ "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles": {
+  "zh_title": "用 dotfiles 在云端自定义 GitHub Copilot",
+  "zh_oneliner": "GitHub Copilot 云端现可读取 dotfiles 仓库中的个人技能、自定义智能体与指令，跨会话沿用同一套配置",
+  "en_title": "Customize GitHub Copilot in the cloud with dotfiles",
+  "en_oneliner": "GitHub Copilot in the cloud can now load personal skills, custom agents and instructions from a dotfiles repository, keeping the same setup across sessions."
  }
 }
