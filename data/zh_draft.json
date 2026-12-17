@@ -9016,5 +9016,11 @@
   "zh_oneliner": "插件开发者现在可以让用户直接用 Claude 账户完成注册与连接，减少单独建账号的步骤。",
   "en_title": "Let users sign up and connect to your plugin with their Claude account",
   "en_oneliner": "Plugin developers can now let people register and connect using their Claude account, skipping a separate sign-up flow."
+ },
+ "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
+  "zh_title": "Claude Code 团队如何使用 Artifacts",
+  "zh_oneliner": "Claude Code 团队分享其在实际工作中使用 Artifacts 的方式，为开发者提供可参考的实践思路。",
+  "en_title": "How the Claude Code team uses Artifacts",
+  "en_oneliner": "The Claude Code team shares how it uses Artifacts in its day-to-day work, offering practical ideas developers can adapt."
  }
 }
