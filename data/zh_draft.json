@@ -9052,5 +9052,17 @@
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.6.2，本次未附详细更新说明。",
   "en_title": "v2.6.2",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.6.2, with no detailed release notes attached this time."
+ },
+ "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+  "zh_title": "梳理 AI 评测生态：专业能力、访问与开放性",
+  "zh_oneliner": "Hugging Face 梳理当前 AI 评测生态，讨论评测专业能力、可及性与开放程度如何影响模型评估的可信度。",
+  "en_title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "en_oneliner": "Hugging Face maps today's AI evaluation ecosystem, examining how expertise, access and openness shape the credibility of model assessment."
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0": {
+  "zh_title": "Antigravity CLI 1.6.0 发布",
+  "zh_oneliner": "Antigravity CLI 1.6.0 新增全屏 Agent View 会话管理界面和可共享的本地 CLI 服务器，支持分离会话后让任务在后台继续运行。",
+  "en_title": "1.6.0",
+  "en_oneliner": "Antigravity CLI 1.6.0 adds a full-screen Agent View for managing conversations plus a shareable local CLI server, so detached sessions keep running in the background."
  }
 }
