@@ -9034,5 +9034,11 @@
   "zh_oneliner": "开源终端智能体 OpenCode 发布 v2.6.1，本次未附详细更新说明。",
   "en_title": "v2.6.1",
   "en_oneliner": "Open-source terminal agent OpenCode ships v2.6.1, with no detailed release notes attached this time."
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
+  "zh_title": "艺术家在2026年教我们的创意工具经验",
+  "zh_oneliner": "Google 回顾艺术家今年使用 AI 创作工具的实践，总结创作者与生成式工具协作的心得。",
+  "en_title": "What artists taught us about creative tools in 2026",
+  "en_oneliner": "Google looks back at how artists used AI creation tools this year and what their collaboration with generative tools revealed."
  }
 }
