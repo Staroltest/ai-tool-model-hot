@@ -188,7 +188,10 @@
    "usage reporting",
    "usage report",
    "holiday",
-   "deprecated on"
+   "deprecated on",
+   "fine-tuning",
+   "artists",
+   "we measured"
   ],
   "no_release_penalty": 20,
   "recency": [

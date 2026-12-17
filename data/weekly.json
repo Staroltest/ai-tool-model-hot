@@ -5,7 +5,7 @@
  "date": "2026年12月18日",
  "date_iso": "2026-12-18",
  "issue": 5,
- "generated_at": "2026-12-17T22:10:39.213831+00:00",
+ "generated_at": "2026-12-17T23:47:12.760541+00:00",
  "summary": "过去 7 天共收录 127 条动态，精选 10 条（主流智能体 6 条、模型发布 4 条）。头条：Qwen Code v0.30.6 发布。",
  "items": [
   {
@@ -23,38 +23,13 @@
    "tags": [
     "发布"
    ],
-   "score": 100,
-   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
+   "score": 95,
+   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.7,
+   "hot_score": 89.6,
    "prev_rank": 1,
-   "prev_hot_score": 96.6
-  },
-  {
-   "id": "fa7290fa6e20ed20807f7f1c5208d53bc955cae6",
-   "title": "v1.1.0",
-   "link": "https://github.com/charmbracelet/crush/releases/tag/v1.1.0",
-   "source": "Crush Releases",
-   "source_id": "crush-releases",
-   "published": "2026-12-17T17:03:04+00:00",
-   "zh_title": "Crush v1.1.0 发布",
-   "zh_oneliner": "Crush v1.1.0 会在工具输出送达模型前遮蔽密钥，聊天中可直接查看智能体读取的图片，并支持无鼠标翻阅附件，同时修复长会话与 MCP 服务器的稳定性问题。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T2",
-   "tags": [
-    "模型",
-    "智能体",
-    "发布"
-   ],
-   "score": 100,
-   "reason": "涉及模型与智能体 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 95.3,
-   "prev_rank": 2,
-   "prev_hot_score": 96.2
+   "prev_hot_score": 94.8
   },
   {
    "id": "770ab2d9ca707801d568e7846aaed71b68517886",
@@ -75,9 +50,9 @@
    "reason": "官方来源 · 涉及Claude · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 77.5,
-   "prev_rank": 11,
-   "prev_hot_score": 78.3
+   "hot_score": 76.4,
+   "prev_rank": 12,
+   "prev_hot_score": 76.8
   },
   {
    "id": "7cc3ff756c93512e64a6b106b71beb0e1912c432",
@@ -98,10 +73,35 @@
    "score": 95,
    "reason": "涉及Gemini与发布 · 6 小时内发布",
    "is_new": true,
-   "trend": "same",
-   "hot_score": 93.9,
+   "trend": "up",
+   "hot_score": 92.5,
    "prev_rank": 3,
-   "prev_hot_score": 94.7
+   "prev_hot_score": 93.0
+  },
+  {
+   "id": "fa7290fa6e20ed20807f7f1c5208d53bc955cae6",
+   "title": "v1.1.0",
+   "link": "https://github.com/charmbracelet/crush/releases/tag/v1.1.0",
+   "source": "Crush Releases",
+   "source_id": "crush-releases",
+   "published": "2026-12-17T17:03:04+00:00",
+   "zh_title": "Crush v1.1.0 发布",
+   "zh_oneliner": "Crush v1.1.0 会在工具输出送达模型前遮蔽密钥，聊天中可直接查看智能体读取的图片，并支持无鼠标翻阅附件，同时修复长会话与 MCP 服务器的稳定性问题。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "模型",
+    "智能体",
+    "发布"
+   ],
+   "score": 95,
+   "reason": "涉及模型与智能体 · 24 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 89.2,
+   "prev_rank": 4,
+   "prev_hot_score": 89.7
   },
   {
    "id": "329aa057841bfb6447c5b65e57e687355584254f",
@@ -120,9 +120,9 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 81.9,
+   "hot_score": 80.7,
    "prev_rank": 10,
-   "prev_hot_score": 82.6
+   "prev_hot_score": 81.1
   },
   {
    "id": "547eb3e54a832c108f7de01eb7743e6369c614b7",
@@ -144,7 +144,7 @@
    "reason": "官方来源 · 涉及模型与Gemini",
    "is_new": false,
    "trend": "same",
-   "hot_score": 51.4,
+   "hot_score": 50.6,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -167,9 +167,9 @@
    "reason": "涉及大模型 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.7,
+   "hot_score": 86.4,
    "prev_rank": 6,
-   "prev_hot_score": 88.5
+   "prev_hot_score": 86.9
   },
   {
    "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
@@ -190,32 +190,9 @@
    "reason": "涉及模型 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 86.5,
-   "prev_rank": 7,
-   "prev_hot_score": 87.3
-  },
-  {
-   "id": "da3b0da547a17562e75b5e9e67b0ec1a643c1711",
-   "title": "Customize GitHub Copilot in the cloud with dotfiles",
-   "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-   "source": "GitHub Copilot Changelog",
-   "source_id": "github-copilot-changelog",
-   "published": "2026-12-17T17:45:23+00:00",
-   "zh_title": "用 dotfiles 在云端自定义 GitHub Copilot",
-   "zh_oneliner": "GitHub Copilot 云端现可读取 dotfiles 仓库中的个人技能、自定义智能体与指令，跨会话沿用同一套配置",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "智能体"
-   ],
-   "score": 90,
-   "reason": "官方来源 · 涉及智能体 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 86.4,
+   "hot_score": 85.2,
    "prev_rank": 8,
-   "prev_hot_score": 87.2
+   "prev_hot_score": 85.7
   },
   {
    "id": "ddb0ed4a35ef530fb8795f85840560a3ee11193f",
@@ -236,9 +213,32 @@
    "reason": "涉及发布 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 89.1,
-   "prev_rank": 4,
-   "prev_hot_score": 89.9
+   "hot_score": 87.8,
+   "prev_rank": 5,
+   "prev_hot_score": 88.2
+  },
+  {
+   "id": "c8b92fdbb69730cda82a1159567bc124e45faa42",
+   "title": "v2.6.3",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-17T19:28:15+00:00",
+   "zh_title": "OpenCode 发布 v2.6.3",
+   "zh_oneliner": "开源编程智能体 OpenCode 推出 v2.6.3 版本更新，用户可前往发布页查看本次变更细节。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "发布"
+   ],
+   "score": 90,
+   "reason": "涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "up",
+   "hot_score": 86.5,
+   "prev_rank": 7,
+   "prev_hot_score": 86.9
   }
  ]
 }
