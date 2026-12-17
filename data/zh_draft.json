@@ -8992,5 +8992,17 @@
   "zh_oneliner": "Claude Code 2.1.351 继续做小范围修正，重点是减少故障并让运行更可靠。",
   "en_title": "2.1.351",
   "en_oneliner": "Claude Code 2.1.351 continues with small fixes aimed at reducing glitches and keeping sessions running reliably."
+ },
+ "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga": {
+  "zh_title": "GitHub Copilot 已在 Xcode 中正式可用",
+  "zh_oneliner": "Xcode 27.3 稳定版内置的编码助手现可直接调用 Copilot 的智能体编程能力，无需再装测试版 Xcode。",
+  "en_title": "GitHub Copilot is now generally available in Xcode",
+  "en_oneliner": "Xcode 27.3's built-in coding assistant can now call on Copilot's agentic coding directly, with no beta Xcode install needed."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5": {
+  "zh_title": "Qwen Code v0.30.5 发布",
+  "zh_oneliner": "本次更新让 Web Shell 能在应用内打开 PR 详情，查看变更文件与 CI 状态，并支持 Merge、Auto-merge 与 Draft PR。",
+  "en_title": "Release v0.30.5",
+  "en_oneliner": "The web shell can now open pull request details in-app to review changed files and CI status, with merge, auto-merge, and draft options."
  }
 }
