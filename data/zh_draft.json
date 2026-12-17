@@ -9082,5 +9082,17 @@
   "zh_oneliner": "Crush v1.1.0 会在工具输出送达模型前遮蔽密钥，聊天中可直接查看智能体读取的图片，并支持无鼠标翻阅附件，同时修复长会话与 MCP 服务器的稳定性问题。",
   "en_title": "v1.1.0",
   "en_oneliner": "Crush v1.1.0 masks secrets in tool output before they reach the model, shows images the agent views directly in chat, supports mouse-free attachment browsing, and fixes stability issues in long sessions and MCP servers."
+ },
+ "https://openai.com/index/global-post-election-report": {
+  "zh_title": "全球选举后报告",
+  "zh_oneliner": "OpenAI 回顾 2026 年 ChatGPT 如何帮助选民获取可靠信息，并介绍防范 AI 滥用、保护选举系统的工作",
+  "en_title": "Global post-election report",
+  "en_oneliner": "OpenAI looks back at how ChatGPT helped voters find trustworthy information during 2026, plus its work against AI misuse and to safeguard elections"
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6": {
+  "zh_title": "Qwen Code v0.30.6 发布",
+  "zh_oneliner": "Qwen Code 更新 Web Shell 交互与会话管理，并优化托管智能体性能、修复多处界面与 CLI 问题",
+  "en_title": "Release v0.30.6",
+  "en_oneliner": "Qwen Code refines its Web Shell interactions and session handling, speeds up managed agents, and fixes several interface and CLI issues"
  }
 }
