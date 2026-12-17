@@ -9040,5 +9040,11 @@
   "zh_oneliner": "Google 回顾艺术家今年使用 AI 创作工具的实践，总结创作者与生成式工具协作的心得。",
   "en_title": "What artists taught us about creative tools in 2026",
   "en_oneliner": "Google looks back at how artists used AI creation tools this year and what their collaboration with generative tools revealed."
+ },
+ "https://huggingface.co/blog/smolswarm": {
+  "zh_title": "SmolSwarm：让小模型群通过自蒸馏学会协作",
+  "zh_oneliner": "Hugging Face 介绍 SmolSwarm，探索多个小模型如何借助自蒸馏学会分工协作。",
+  "en_title": "SmolSwarm: learning to collaborate through self-distillation",
+  "en_oneliner": "Hugging Face introduces SmolSwarm, exploring how multiple small models can learn to divide work and collaborate through self-distillation."
  }
 }
