@@ -9250,5 +9250,29 @@
   "zh_oneliner": "本期汇总 Managed Agents 与 LLM Gateway 公测、Deep Agents v0.7、Tuned Evaluators、AWS 自带云部署及 LangSmith Engine 升级。",
   "en_title": "August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More",
   "en_oneliner": "This issue covers the public beta of Managed Agents and LLM Gateway, Deep Agents v0.7, Tuned Evaluators, AWS bring-your-own-cloud, and LangSmith Engine upgrades."
+ },
+ "https://deepmind.google/blog/introducing-gemini-helium": {
+  "zh_title": "Google DeepMind 推出 Gemini Helium",
+  "zh_oneliner": "Google DeepMind 发布 Gemini 系列新成员 Helium，具体能力与定位见原文介绍。",
+  "en_title": "Introducing Gemini Helium",
+  "en_oneliner": "Google DeepMind has introduced Helium, a new member of the Gemini family, with details on its capabilities and positioning in the original post."
+ },
+ "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building": {
+  "zh_title": "为什么托管智能体是智能体开发的下一个重点",
+  "zh_oneliner": "LangChain 阐述托管式智能体为何走红：开发、运行与部署 Deep Agents 时，运行时、流式输出、沙箱、评测、记忆与鉴权都可直接托管。",
+  "en_title": "Why managed agents are the next big thing in agent building",
+  "en_oneliner": "LangChain explains why managed agents are gaining ground: building, running, and deploying Deep Agents can lean on hosted auth, memory, evals, sandboxes, streaming, and runtime support."
+ },
+ "https://www.langchain.com/blog/interrupt-2026-overview": {
+  "zh_title": "Interrupt 大会上发布的全部产品一览",
+  "zh_oneliner": "LangChain 汇总 Interrupt 2026 期间推出的各项产品，覆盖自主调试到一行命令部署，帮助团队把智能体送进生产环境。",
+  "en_title": "Everything we shipped at Interrupt",
+  "en_oneliner": "LangChain rounds up everything it launched at Interrupt 2026, from autonomous debugging to one-command deploys, aimed at getting agents into production."
+ },
+ "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta": {
+  "zh_title": "Managed Agents 进入公开测试",
+  "zh_oneliner": "Deep Agents 现在可部署到 LangSmith 的托管运行时，获得持久执行、记忆、沙箱、渠道与评测等生产级基础设施。",
+  "en_title": "Managed Agents is now in public beta",
+  "en_oneliner": "Deep Agents can now run on LangSmith's hosted runtime, with channels, sandboxes, memory, durable execution, and evals for production use."
  }
 }
