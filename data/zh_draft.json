@@ -9178,5 +9178,11 @@
   "zh_oneliner": "LangChain 按智能体实际使用方式重构 LangSmith CLI，调试场景下比直连 API 节省 30% 至 78% 的令牌消耗",
   "en_title": "Building a CLI for coding agents",
   "en_oneliner": "LangChain rebuilt the LangSmith CLI around how agents actually work, cutting token use on debugging tasks by 30% to 78% versus calling the API directly"
+ },
+ "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+  "zh_title": "NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音识别：提示语言为何关键",
+  "zh_oneliner": "文章探讨用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音转写时，提示词所用语言对识别效果的影响。",
+  "en_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "en_oneliner": "A look at how the language used in prompts affects Arabic speech transcription with NVIDIA Nemotron 3.5 Transcribe."
  }
 }
