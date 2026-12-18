@@ -9304,5 +9304,17 @@
   "zh_oneliner": "GitHub Copilot 自今日起在聊天、内联编辑、问答与智能体模式及代码补全等全部体验中弃用一批模型。",
   "en_title": "GitHub Copilot models deprecated on December 18, 2026",
   "en_oneliner": "Starting today, GitHub Copilot is retiring a batch of models from chat, inline editing, ask and agent modes, plus code completion."
+ },
+ "https://openai.com/index/human-oversight-of-ai-research": {
+  "zh_title": "留在回路中：衡量智能体辅助 AI 研究中的人工监督",
+  "zh_oneliner": "OpenAI 评估研究人员对 Codex 自主实验决策的识别与把关程度，探讨人机协作研究中的监督有效性",
+  "en_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "en_oneliner": "OpenAI evaluates how well researchers can spot and check Codex's autonomous experiment decisions, probing oversight in human-AI collaborative research"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
+  "zh_title": "Google 2026 年度回顾：智能体时代的研究突破",
+  "zh_oneliner": "Google 盘点 2026 年的 AI 研究进展，回顾 Gemini Neon、Gemma 4 等成果如何推动智能体时代到来",
+  "en_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "en_oneliner": "Google recaps its 2026 AI research progress, revisiting how efforts like Gemini Neon and Gemma 4 are advancing the agentic era"
  }
 }
