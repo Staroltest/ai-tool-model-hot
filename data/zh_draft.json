@@ -9316,5 +9316,11 @@
   "zh_oneliner": "Google 盘点 2026 年的 AI 研究进展，回顾 Gemini Neon、Gemma 4 等成果如何推动智能体时代到来",
   "en_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
   "en_oneliner": "Google recaps its 2026 AI research progress, revisiting how efforts like Gemini Neon and Gemma 4 are advancing the agentic era"
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1": {
+  "zh_title": "Antigravity CLI 1.6.1 发布",
+  "zh_oneliner": "Antigravity CLI 新增 Agent Plugins 1.1.0 插件与便携 hooks 支持，并可提交和回显纯图片等媒体提示",
+  "en_title": "1.6.1",
+  "en_oneliner": "Antigravity CLI adds support for version 1.1.0 Agent Plugins with portable hooks, plus submitting and recalling media-only prompts"
  }
 }
