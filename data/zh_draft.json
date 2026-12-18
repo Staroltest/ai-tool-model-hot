@@ -9322,5 +9322,11 @@
   "zh_oneliner": "Antigravity CLI 新增 Agent Plugins 1.1.0 插件与便携 hooks 支持，并可提交和回显纯图片等媒体提示",
   "en_title": "1.6.1",
   "en_oneliner": "Antigravity CLI adds support for version 1.1.0 Agent Plugins with portable hooks, plus submitting and recalling media-only prompts"
+ },
+ "https://openai.com/index/faster-inference-with-etched": {
+  "zh_title": "OpenAI 携手 Etched：从模型优化走向推理加速",
+  "zh_oneliner": "OpenAI 在 Etched 芯片上加速模型推理，仅用 28 小时就为 Kimi-K3 打造并优化了内核，性能达到预估上限的 97%。",
+  "en_title": "From better models to faster inference with Etched",
+  "en_oneliner": "OpenAI sped up model inference on Etched chips, building and tuning a Kimi-K3 kernel in just 28 hours to hit 97% of its projected performance ceiling."
  }
 }
