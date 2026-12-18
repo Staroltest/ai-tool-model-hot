@@ -9280,5 +9280,17 @@
   "zh_oneliner": "OpenAI Agents SDK v0.28.0 为 Python 智能体加入可选的类型化 A2A 客户端，并扩展 MCP 会话续期与本地工具调用的按智能体审批。",
   "en_title": "v0.28.0",
   "en_oneliner": "OpenAI Agents SDK v0.28.0 adds a typed A2A client option for Python agents, plus MCP session renewal and per-agent approval for local tool calls."
+ },
+ "https://openai.com/index/how-we-built-intelligent-ui": {
+  "zh_title": "OpenAI 介绍 ChatGPT Intelligent UI 的构建方式",
+  "zh_oneliner": "OpenAI 拆解 ChatGPT 智能界面的实现：新的响应格式配合服务端编译、客户端运行时与各平台原生渲染。",
+  "en_title": "How we built Intelligent UI in ChatGPT",
+  "en_oneliner": "OpenAI explains how ChatGPT's Intelligent UI works, pairing a new response format with server-side compilation, a client runtime, and native rendering on each platform."
+ },
+ "https://openai.com/index/market-beyond-your-means": {
+  "zh_title": "ChatGPT 推出 Marketing 插件助力营销",
+  "zh_oneliner": "ChatGPT 新增 Marketing 插件，可把客户调研转成营销简报、品牌邮件、广告素材与视频。",
+  "en_title": "Market beyond your means",
+  "en_oneliner": "A new Marketing plugin for ChatGPT turns customer research into briefs, branded emails, ad creative, and videos."
  }
 }
