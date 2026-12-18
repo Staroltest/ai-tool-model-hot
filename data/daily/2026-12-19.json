@@ -5,8 +5,8 @@
  "date": "2026年12月19日",
  "date_iso": "2026-12-19",
  "issue": 33,
- "generated_at": "2026-12-18T22:12:44.761393+00:00",
- "summary": "过去 24 小时共收录 36 条动态，精选 10 条（模型发布 2 条、主流智能体 8 条）。头条：GPT-Live-1.2 发布：支持全双工视频。",
+ "generated_at": "2026-12-18T23:50:27.945761+00:00",
+ "summary": "过去 24 小时共收录 38 条动态，精选 10 条（模型发布 1 条、主流智能体 9 条）。头条：GPT-Live-1.2 发布：支持全双工视频。",
  "items": [
   {
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -28,9 +28,9 @@
    "reason": "官方来源 · 涉及GPT与API · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.6,
+   "hot_score": 86.3,
    "prev_rank": 5,
-   "prev_hot_score": 87.6
+   "prev_hot_score": 86.3
   },
   {
    "id": "5fcd222e15122e9dc8d5da0174d661147ca3fa23",
@@ -53,9 +53,9 @@
    "reason": "官方来源 · 涉及Gemini与智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 97.0,
+   "hot_score": 95.6,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.6
   },
   {
    "id": "84eb93d9c72a40e8a29e371b8c04066260c4ccc4",
@@ -74,12 +74,12 @@
     "智能体"
    ],
    "score": 100,
-   "reason": "官方来源 · 涉及模型与智能体 · 6 小时内发布",
+   "reason": "官方来源 · 涉及模型与智能体 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 94.0,
    "prev_rank": 2,
-   "prev_hot_score": 95.4
+   "prev_hot_score": 94.0
   },
   {
    "id": "6cf6603686b43a153b03fc616798152d886e4ae0",
@@ -101,9 +101,9 @@
    "reason": "官方来源 · 涉及智能体与API · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 94.4,
+   "hot_score": 93.0,
    "prev_rank": 4,
-   "prev_hot_score": 94.4
+   "prev_hot_score": 93.0
   },
   {
    "id": "17c3b2303916a6bcd55a99badd5b6ab462095d8f",
@@ -125,9 +125,9 @@
    "reason": "涉及智能体与工具 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 94.8,
+   "hot_score": 93.4,
    "prev_rank": 3,
-   "prev_hot_score": 94.8
+   "prev_hot_score": 93.4
   },
   {
    "id": "bba9cccebd2e202a9fc022b204e41ef3d21bc879",
@@ -146,32 +146,9 @@
    "reason": "官方来源 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.3,
+   "hot_score": 72.2,
    "prev_rank": 11,
-   "prev_hot_score": 73.3
-  },
-  {
-   "id": "2bce7c1a02278a90fd0955c267243b63dea956f9",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face Blog",
-   "source_id": "huggingface-blog",
-   "published": "2026-12-18T00:00:00+00:00",
-   "zh_title": "Qwen4 Harness 适配器：单个 LoRA 适配器覆盖各推理档位的智能体编程",
-   "zh_oneliner": "Hugging Face 介绍面向 Qwen4 的 harness 适配方案，用一个 LoRA 适配器在不同推理强度下提升智能体编程的效率。",
-   "category": "model",
-   "category_label": "模型发布",
-   "tier": "T2",
-   "tags": [
-    "智能体"
-   ],
-   "score": 85,
-   "reason": "涉及智能体 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 69.1,
-   "prev_rank": 12,
-   "prev_hot_score": 69.2
+   "prev_hot_score": 72.2
   },
   {
    "id": "75a9bf7d0639e169adc9b0fd7c2074b2a72170e6",
@@ -193,30 +170,53 @@
    "reason": "官方来源 · 涉及模型与智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 82.7,
+   "hot_score": 81.5,
    "prev_rank": 7,
-   "prev_hot_score": 82.8
+   "prev_hot_score": 81.5
   },
   {
-   "id": "baad2622608445b4afe3a82b19958ce8a49d7134",
-   "title": "LangSmith BYOC on AWS is generally available",
-   "link": "https://www.langchain.com/blog/langsmith-byoc-is-now-generally-available-on-aws",
+   "id": "74589fc0d1dd944199df1e7427821fdc5d1a3917",
+   "title": "LangSmith BYOC is now available on AWS, Azure, and Google Cloud",
+   "link": "https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure",
    "source": "LangChain Blog",
    "source_id": "langchain-blog",
-   "published": "2026-12-18T16:14:21+00:00",
-   "zh_title": "LangSmith BYOC 登陆 AWS，正式可用",
-   "zh_oneliner": "LangSmith 的自带云版本在 AWS 上正式可用，企业团队能在自己的 VPC 里获得托管的可观测性、评估与部署能力。",
+   "published": "2026-12-18T16:12:24+00:00",
+   "zh_title": "LangSmith BYOC 登陆 AWS、Azure 与 Google Cloud",
+   "zh_oneliner": "LangSmith 的自带云部署现已覆盖 AWS（正式版）以及 Azure 和 Google Cloud（测试版），追踪与评测数据留在你自己的云账号里。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T1",
-   "tags": [],
+   "tags": [
+    "智能体"
+   ],
    "score": 85,
-   "reason": "官方来源 · 6 小时内发布",
+   "reason": "官方来源 · 涉及智能体 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 80.4,
+   "hot_score": 79.2,
    "prev_rank": 8,
-   "prev_hot_score": 80.4
+   "prev_hot_score": 79.2
+  },
+  {
+   "id": "08e3e53c0b771b3cf98c38da7122e1571692807f",
+   "title": "v1.57.0",
+   "link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
+   "source": "OpenHands Releases",
+   "source_id": "openhands-releases",
+   "published": "2026-12-18T20:45:24+00:00",
+   "zh_title": "OpenHands v1.57.0 发布",
+   "zh_oneliner": "开源编程智能体 OpenHands 新增工厂总览页，可查看运行总量与已合并 PR 等指标。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [],
+   "score": 85,
+   "reason": "6 小时内发布 · 与本主题相关",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 82.6,
+   "prev_rank": 6,
+   "prev_hot_score": 82.6
   },
   {
    "id": "a14f164d6c419fdd3df2095dce5daebeb1ca0cce",
@@ -237,9 +237,9 @@
    "reason": "涉及发布 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 76.2,
+   "hot_score": 75.1,
    "prev_rank": 9,
-   "prev_hot_score": 76.2
+   "prev_hot_score": 75.1
   }
  ]
 }

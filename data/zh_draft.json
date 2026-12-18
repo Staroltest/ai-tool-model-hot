@@ -9328,5 +9328,65 @@
   "zh_oneliner": "OpenAI 在 Etched 芯片上加速模型推理，仅用 28 小时就为 Kimi-K3 打造并优化了内核，性能达到预估上限的 97%。",
   "en_title": "From better models to faster inference with Etched",
   "en_oneliner": "OpenAI sped up model inference on Etched chips, building and tuning a Kimi-K3 kernel in just 28 hours to hit 97% of its projected performance ceiling."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0": {
+  "zh_title": "OpenHands v1.57.0 发布",
+  "zh_oneliner": "开源编程智能体 OpenHands 新增工厂总览页，可查看运行总量与已合并 PR 等指标。",
+  "en_title": "OpenHands v1.57.0 released",
+  "en_oneliner": "The open-source coding agent gains a factories overview showing run totals and merged pull request metrics."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0": {
+  "zh_title": "OpenHands v1.56.0 发布",
+  "zh_oneliner": "OpenHands 支持给云端会话编辑标签，并可为 Canvas 里的提示词自动化设置单次运行预算。",
+  "en_title": "OpenHands v1.56.0 released",
+  "en_oneliner": "Cloud conversations can now carry editable tags, and prompt automations in Canvas accept a budget cap for each run."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0": {
+  "zh_title": "OpenHands v1.55.0 发布",
+  "zh_oneliner": "OpenHands 让持有会话密钥的智能体可驱动 DigitalOcean 会话，并支持用一次性链接配对另一台设备。",
+  "en_title": "OpenHands v1.55.0 released",
+  "en_oneliner": "Agents holding a session key can now drive DigitalOcean sessions, and another device can be paired through a one-time link."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0": {
+  "zh_title": "OpenHands v1.54.0 发布",
+  "zh_oneliner": "OpenHands 把项目专属配置挡在普通会话的选择器之外，Git 面板改用自托管的 GitLab 主机。",
+  "en_title": "OpenHands v1.54.0 released",
+  "en_oneliner": "Project-specific profiles no longer clutter pickers in ordinary conversations, and the Git panel now points at self-hosted GitLab instances."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0": {
+  "zh_title": "OpenHands v1.53.0 发布",
+  "zh_oneliner": "OpenHands 的自动化功能支持编辑与删除自定义事件源，并修复 DigitalOcean 登录按钮的可读性问题。",
+  "en_title": "OpenHands v1.53.0 released",
+  "en_oneliner": "Automations now let you edit or remove custom event sources, alongside a readability fix for DigitalOcean sign-in buttons."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0": {
+  "zh_title": "OpenHands v1.52.0 发布",
+  "zh_oneliner": "OpenHands 支持对团队组织内共享的会话做筛选、分组与归属标注，侧边栏可直接新建会话。",
+  "en_title": "OpenHands v1.52.0 released",
+  "en_oneliner": "Conversations shared inside a team org can be filtered, grouped and attributed, and the sidebar can start a fresh conversation directly."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0": {
+  "zh_title": "OpenHands v1.51.0 发布",
+  "zh_oneliner": "OpenHands 支持把一次会话直接转成项目，也可从已有会话出发新建项目。",
+  "en_title": "OpenHands v1.51.0 released",
+  "en_oneliner": "A conversation can now be turned into a project, or used as the starting point for creating a new one."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0": {
+  "zh_title": "OpenHands v1.50.0 发布",
+  "zh_oneliner": "OpenHands 设置页可查看正在运行的软件包版本，并修复桌面应用里的语音听写问题。",
+  "en_title": "OpenHands v1.50.0 released",
+  "en_oneliner": "Settings now display the versions of running packages, and voice dictation is skipped in the desktop app."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0": {
+  "zh_title": "OpenHands v1.49.0 发布",
+  "zh_oneliner": "OpenHands 自动化支持多选事件并按可搜索的服务商标签筛选，同时修复设置下拉框的遮挡问题。",
+  "en_title": "OpenHands v1.49.0 released",
+  "en_oneliner": "Automations support picking several events at once with searchable provider labels, plus a fix for a settings dropdown covering its content."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0": {
+  "zh_title": "OpenHands v1.48.0 发布",
+  "zh_oneliner": "OpenHands 把工厂自动化从列表中隐藏，并可在工厂菜单里一次添加多个自动化。",
+  "en_title": "OpenHands v1.48.0 released",
+  "en_oneliner": "Factory automations are hidden from the main list, and several automations can be added straight from a factory menu."
  }
 }

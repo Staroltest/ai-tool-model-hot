@@ -2819,6 +2819,19 @@ def _same_topic(a, b):
     # 全库仿真命中的 6 组同题标题归一化后均 >=42 字。
     if len(ea) >= 25 and ea == eb:
         return True
+    # 2026-12-19 把关：同源同日两篇标题词集高度重合（短标题词被长标题
+    # 覆盖 >=75%、短标题至少 5 词）-> 同一发布拆成两篇（如 LangChain
+    # 同日连发 LangSmith BYOC 登陆三云与 BYOC 在 AWS 正式可用，同占
+    # 热榜两席）。全库仿真：阈值下命中仅此组、精确同题与同产品多版本，
+    # 无不同发布误并；短标题词数门槛避免 "Mistral 5 Nano/Flash" 类
+    # 同日双模型被误并。
+    if a.get("source_id") and a.get("source_id") == b.get("source_id"):
+        if _pub_day(a) and _pub_day(a) == _pub_day(b):
+            wa = set(re.findall(r"[a-z0-9]+", (a.get("title") or "").lower()))
+            wb = set(re.findall(r"[a-z0-9]+", (b.get("title") or "").lower()))
+            if min(len(wa), len(wb)) >= 5 and \
+                    len(wa & wb) / min(len(wa), len(wb)) >= 0.75:
+                return True
     # 2026-12-12 把关：同一 changelog/releases 源的同产品多版本只留最新
     # 一条进榜（Codex rust-v0.177.2 与 .3 同进日报、Claude Code 2.1.341
     # 与 2.1.345 同占热点两席，旧版本对读者无增量）。判定：同源且源 id

@@ -5,8 +5,8 @@
  "date": "December 19, 2026",
  "date_iso": "2026-12-19",
  "issue": 2,
- "generated_at": "2026-12-18T22:12:44.761393+00:00",
- "summary": "425 items collected in the past 30 days, 10 picks (Model releases 3, Leading agents 7). Headline: Introducing GPT-Live-1.2 with full-duplex video.",
+ "generated_at": "2026-12-18T23:50:27.945761+00:00",
+ "summary": "435 items collected in the past 30 days, 10 picks (Model releases 3, Leading agents 7). Headline: Introducing GPT-Live-1.2 with full-duplex video.",
  "items": [
   {
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -28,9 +28,9 @@
    "reason": "Official source · Covers GPT and API · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.6,
+   "hot_score": 86.3,
    "prev_rank": 5,
-   "prev_hot_score": 87.6
+   "prev_hot_score": 86.3
   },
   {
    "id": "5fcd222e15122e9dc8d5da0174d661147ca3fa23",
@@ -53,9 +53,9 @@
    "reason": "Official source · Covers Gemini and Agent · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 97.0,
+   "hot_score": 95.6,
    "prev_rank": 1,
-   "prev_hot_score": 97.1
+   "prev_hot_score": 95.6
   },
   {
    "id": "84eb93d9c72a40e8a29e371b8c04066260c4ccc4",
@@ -74,12 +74,12 @@
     "Agent"
    ],
    "score": 100,
-   "reason": "Official source · Covers model and Agent · Published within 6 hours",
+   "reason": "Official source · Covers model and Agent · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 95.4,
+   "hot_score": 94.0,
    "prev_rank": 2,
-   "prev_hot_score": 95.4
+   "prev_hot_score": 94.0
   },
   {
    "id": "6cf6603686b43a153b03fc616798152d886e4ae0",
@@ -101,9 +101,9 @@
    "reason": "Official source · Covers Agent and API · Published within 24 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 94.4,
+   "hot_score": 93.0,
    "prev_rank": 4,
-   "prev_hot_score": 94.4
+   "prev_hot_score": 93.0
   },
   {
    "id": "17c3b2303916a6bcd55a99badd5b6ab462095d8f",
@@ -125,9 +125,9 @@
    "reason": "Covers Agent and Tools · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 94.8,
+   "hot_score": 93.4,
    "prev_rank": 3,
-   "prev_hot_score": 94.8
+   "prev_hot_score": 93.4
   },
   {
    "id": "bba9cccebd2e202a9fc022b204e41ef3d21bc879",
@@ -146,9 +146,9 @@
    "reason": "Official source · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.3,
+   "hot_score": 72.2,
    "prev_rank": 11,
-   "prev_hot_score": 73.3
+   "prev_hot_score": 72.2
   },
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -219,7 +219,7 @@
    "reason": "Official source · Covers Gemini",
    "is_new": false,
    "trend": "same",
-   "hot_score": 53.3,
+   "hot_score": 52.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
