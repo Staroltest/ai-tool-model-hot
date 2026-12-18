@@ -9154,5 +9154,11 @@
   "zh_oneliner": "NVIDIA 介绍如何针对智能体在不同模型间切换的交接环节，专门微调 Nemotron 3.5 Decision，让路由判断更贴合实际工作流",
   "en_title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
   "en_oneliner": "NVIDIA explains tuning Nemotron 3.5 Decision specifically for the handoff step where an agent switches between models, so routing choices fit real workflows better"
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-352": {
+  "zh_title": "Claude Code 2.1.352 发布",
+  "zh_oneliner": "Claude Code 2.1.352 让代码审查一次覆盖整叠分支并按分支归类问题，还能在设置里对 MCP 工具的单个参数设拒绝或询问规则。",
+  "en_title": "2.1.352",
+  "en_oneliner": "Claude Code 2.1.352 lets one code review pass cover a whole stack of branches with findings sorted by branch, and adds settings rules that deny or prompt on a single MCP tool parameter."
  }
 }
