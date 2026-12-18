@@ -9214,5 +9214,11 @@
   "zh_oneliner": "Hugging Face 介绍面向 Qwen4 的 harness 适配方案，用一个 LoRA 适配器在不同推理强度下提升智能体编程的效率。",
   "en_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
   "en_oneliner": "Hugging Face introduces a harness adapter approach for Qwen4 that uses one LoRA adapter to improve agentic coding efficiency at different reasoning levels."
+ },
+ "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga": {
+  "zh_title": "GitHub Mobile 中的 Copilot 新增独立策略控制",
+  "zh_oneliner": "企业管理员现在可单独决定团队能否在 GitHub Mobile 里使用 Copilot，该策略已正式可用。",
+  "en_title": "Separate policy for Copilot in GitHub Mobile",
+  "en_oneliner": "Enterprise admins can now set a separate control for team access to Copilot in the GitHub Mobile app, now generally available."
  }
 }
