@@ -9208,5 +9208,11 @@
   "zh_oneliner": "开源终端编程智能体 OpenCode 推出 v2.6.4 版本更新，开发者可前往 GitHub 查看本次发布内容。",
   "en_title": "OpenCode v2.6.4",
   "en_oneliner": "OpenCode, the open-source terminal coding agent, has shipped version 2.6.4; see GitHub for the release details."
+ },
+ "https://huggingface.co/blog/qwen4-harness-adapters": {
+  "zh_title": "Qwen4 Harness 适配器：单个 LoRA 适配器覆盖各推理档位的智能体编程",
+  "zh_oneliner": "Hugging Face 介绍面向 Qwen4 的 harness 适配方案，用一个 LoRA 适配器在不同推理强度下提升智能体编程的效率。",
+  "en_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "en_oneliner": "Hugging Face introduces a harness adapter approach for Qwen4 that uses one LoRA adapter to improve agentic coding efficiency at different reasoning levels."
  }
 }
