@@ -9184,5 +9184,17 @@
   "zh_oneliner": "文章探讨用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语语音转写时，提示词所用语言对识别效果的影响。",
   "en_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
   "en_oneliner": "A look at how the language used in prompts affects Arabic speech transcription with NVIDIA Nemotron 3.5 Transcribe."
+ },
+ "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+  "zh_title": "T-Mobile 如何用 Claude 重塑客户体验",
+  "zh_oneliner": "Anthropic 分享 T-Mobile 将 Claude 用于客服场景的实践，介绍其如何改造客户服务体验",
+  "en_title": "How T-Mobile uses Claude to reimagine the customer experience",
+  "en_oneliner": "Anthropic shares how T-Mobile applies Claude in customer support to reshape its service experience"
+ },
+ "https://claude.com/resources/articles/talk-instead-of-type": {
+  "zh_title": "Claude 语音输入扩展到更多应用与语言",
+  "zh_oneliner": "Claude 的语音对话能力覆盖更多应用和语言，用户可用说话代替打字与之交互",
+  "en_title": "Talk instead of type with Claude in more apps and languages",
+  "en_oneliner": "Claude voice input now reaches more apps and languages, letting people speak instead of type"
  }
 }
