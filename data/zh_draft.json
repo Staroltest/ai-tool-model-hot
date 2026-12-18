@@ -9298,5 +9298,11 @@
   "zh_oneliner": "GitHub Copilot 已正式接入 Google 的 Gemini Helium，开发者可用它通过连续工具调用推进智能体式编码任务。",
   "en_title": "Gemini Helium in GitHub Copilot",
   "en_oneliner": "GitHub Copilot now offers Google's Gemini Helium for general use, letting developers drive agentic coding work through chained tool calls."
+ },
+ "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026": {
+  "zh_title": "GitHub Copilot 于 2026 年 12 月 18 日弃用部分模型",
+  "zh_oneliner": "GitHub Copilot 自今日起在聊天、内联编辑、问答与智能体模式及代码补全等全部体验中弃用一批模型。",
+  "en_title": "GitHub Copilot models deprecated on December 18, 2026",
+  "en_oneliner": "Starting today, GitHub Copilot is retiring a batch of models from chat, inline editing, ask and agent modes, plus code completion."
  }
 }
