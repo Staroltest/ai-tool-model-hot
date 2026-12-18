@@ -4116,10 +4116,10 @@
   "en_oneliner": "Beginner-friendly mobile detailing software that makes taking bookings and managing appointments easier for shops."
  },
  "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents": {
-  "zh_title": "Managed Deep Agents v0.10：支持浏览器操作与异步子智能体",
-  "zh_oneliner": "新版本让智能体能直接操作没有 API 的网站、自己登录，还能把耗时任务交给后台子智能体处理。",
-  "en_title": "Managed Deep Agents v0.10: Browser Use and Async Subagents",
-  "en_oneliner": "This release lets agents work directly on sites without APIs and sign in themselves, while background subagents handle long-running tasks."
+  "zh_title": "Managed Agents v0.10：支持浏览器操作与异步子智能体",
+  "zh_oneliner": "新版本让智能体能操作没有 API 的网站、需要登录时把窗口交还给你，并能把耗时任务交给后台异步子智能体。",
+  "en_title": "Managed Agents v0.10: Browser Use and Async Subagents",
+  "en_oneliner": "This release lets agents operate sites without APIs, hand the window back to you for sign-in, and delegate long-running work to background async subagents."
  },
  "https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update": {
   "zh_title": "Meta 撤回有争议的商业条款更新，不再强迫页面主允许 AI 训练",
@@ -9220,5 +9220,35 @@
   "zh_oneliner": "企业管理员现在可单独决定团队能否在 GitHub Mobile 里使用 Copilot，该策略已正式可用。",
   "en_title": "Separate policy for Copilot in GitHub Mobile",
   "en_oneliner": "Enterprise admins can now set a separate control for team access to Copilot in the GitHub Mobile app, now generally available."
+ },
+ "https://www.langchain.com/blog/agents-that-can-pay-with-stripe-link": {
+  "zh_title": "能付款的智能体：用 Stripe Link 与 Managed Agents 打造 Restock",
+  "zh_oneliner": "LangChain 演示了一个驻扎在 Slack 里的补货智能体，可借 Stripe Link 按机器支付协议为真实订单完成付款。",
+  "en_title": "Agents that can pay: building Restock with Stripe's Link and Managed Agents",
+  "en_oneliner": "LangChain shows a Slack-based restocking agent that can settle real orders through Stripe Link using a machine payments protocol."
+ },
+ "https://www.langchain.com/blog/langsmith-managed-deep-agents-whats-new": {
+  "zh_title": "Managed Agents 为生产环境智能体带来更好的使用体验",
+  "zh_oneliner": "0.8 版新增用户自有凭据、用户级记忆、HTTP 通道、Slack 文件传输与预置网页搜索工具，方便把智能体部署到生产环境。",
+  "en_title": "Managed Agents delivers a better user experience for agents in production",
+  "en_oneliner": "Version 0.8 brings HTTP channels, Slack file transfer, a ready-made web search tool, plus credentials and memory scoped to each user, for production deployments."
+ },
+ "https://openai.com/index/introducing-gpt-live-1-2": {
+  "zh_title": "GPT-Live-1.2 发布：支持全双工视频",
+  "zh_oneliner": "新模型已进入 ChatGPT 与 OpenAI API，能一边看你分享的画面，一边实时聆听并回应。",
+  "en_title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "en_oneliner": "The new model reaches ChatGPT and the OpenAI API, watching what you share while listening and replying in real time."
+ },
+ "https://www.langchain.com/blog/connections-managed-credentials-and-per-caller-identity-for-managed-deep-agents": {
+  "zh_title": "Connections：为 Managed Agents 托管凭据并区分调用者身份",
+  "zh_oneliner": "Managed Agents 的 Connections 功能可安全托管凭据、支持按用户 OAuth，让智能体以每位调用者的身份行事。",
+  "en_title": "Connections: managed credentials and per-caller identity for Managed Agents",
+  "en_oneliner": "Connections in Managed Agents keeps credentials secure, supports OAuth per user, and lets agents act under each caller's identity."
+ },
+ "https://www.langchain.com/blog/august-2026-langchain-newsletter": {
+  "zh_title": "2026 年 8 月 LangChain 通讯：Managed Agents、LLM Gateway 等",
+  "zh_oneliner": "本期汇总 Managed Agents 与 LLM Gateway 公测、Deep Agents v0.7、Tuned Evaluators、AWS 自带云部署及 LangSmith Engine 升级。",
+  "en_title": "August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More",
+  "en_oneliner": "This issue covers the public beta of Managed Agents and LLM Gateway, Deep Agents v0.7, Tuned Evaluators, AWS bring-your-own-cloud, and LangSmith Engine upgrades."
  }
 }
