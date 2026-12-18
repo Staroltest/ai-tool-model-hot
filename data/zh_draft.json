@@ -9172,5 +9172,11 @@
   "zh_oneliner": "GitHub 修复了 Copilot 使用指标的一个统计错误，此前 VS Code 内的 Copilot 智能体活动被重复计数，开发者的实际使用量并未变化。",
   "en_title": "Corrected VS Code agent counts in Copilot usage metrics",
   "en_oneliner": "GitHub fixed a counting error in Copilot usage metrics where agent activity inside VS Code was tallied twice, while developers' actual usage stayed the same."
+ },
+ "https://www.langchain.com/blog/building-a-cli-for-coding-agents": {
+  "zh_title": "为编码智能体打造 CLI",
+  "zh_oneliner": "LangChain 按智能体实际使用方式重构 LangSmith CLI，调试场景下比直连 API 节省 30% 至 78% 的令牌消耗",
+  "en_title": "Building a CLI for coding agents",
+  "en_oneliner": "LangChain rebuilt the LangSmith CLI around how agents actually work, cutting token use on debugging tasks by 30% to 78% versus calling the API directly"
  }
 }
