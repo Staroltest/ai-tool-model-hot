@@ -9202,5 +9202,11 @@
   "zh_oneliner": "Anthropic 介绍如何借助企业级前沿安全防护，为符合条件的客户开启零数据保留模式",
   "en_title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
   "en_oneliner": "Anthropic explains how enterprise-grade frontier safeguards let eligible customers run with zero data retention."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.4": {
+  "zh_title": "OpenCode v2.6.4 发布",
+  "zh_oneliner": "开源终端编程智能体 OpenCode 推出 v2.6.4 版本更新，开发者可前往 GitHub 查看本次发布内容。",
+  "en_title": "OpenCode v2.6.4",
+  "en_oneliner": "OpenCode, the open-source terminal coding agent, has shipped version 2.6.4; see GitHub for the release details."
  }
 }
