@@ -9274,5 +9274,11 @@
   "zh_oneliner": "Deep Agents 现在可部署到 LangSmith 的托管运行时，获得持久执行、记忆、沙箱、渠道与评测等生产级基础设施。",
   "en_title": "Managed Agents is now in public beta",
   "en_oneliner": "Deep Agents can now run on LangSmith's hosted runtime, with channels, sandboxes, memory, durable execution, and evals for production use."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0": {
+  "zh_title": "OpenAI Agents SDK v0.28.0 发布",
+  "zh_oneliner": "OpenAI Agents SDK v0.28.0 为 Python 智能体加入可选的类型化 A2A 客户端，并扩展 MCP 会话续期与本地工具调用的按智能体审批。",
+  "en_title": "v0.28.0",
+  "en_oneliner": "OpenAI Agents SDK v0.28.0 adds a typed A2A client option for Python agents, plus MCP session renewal and per-agent approval for local tool calls."
  }
 }
