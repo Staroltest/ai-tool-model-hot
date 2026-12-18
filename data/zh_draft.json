@@ -9160,5 +9160,17 @@
   "zh_oneliner": "Claude Code 2.1.352 让代码审查一次覆盖整叠分支并按分支归类问题，还能在设置里对 MCP 工具的单个参数设拒绝或询问规则。",
   "en_title": "2.1.352",
   "en_oneliner": "Claude Code 2.1.352 lets one code review pass cover a whole stack of branches with findings sorted by branch, and adds settings rules that deny or prompt on a single MCP tool parameter."
+ },
+ "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga": {
+  "zh_title": "GitHub Copilot 应用版本现已进入使用指标 API",
+  "zh_oneliner": "管理员现在可以在按用户划分的 Copilot 使用指标报告中，看到每位用户最近记录的 Copilot 应用版本，便于掌握版本分布情况。",
+  "en_title": "GitHub Copilot app versions now available in the usage metrics API",
+  "en_oneliner": "Admins can now check each person's most recently recorded Copilot app version inside the per-user usage metrics reports, making version spread easier to track."
+ },
+ "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics": {
+  "zh_title": "Copilot 使用指标中 VS Code 智能体计数已修正",
+  "zh_oneliner": "GitHub 修复了 Copilot 使用指标的一个统计错误，此前 VS Code 内的 Copilot 智能体活动被重复计数，开发者的实际使用量并未变化。",
+  "en_title": "Corrected VS Code agent counts in Copilot usage metrics",
+  "en_oneliner": "GitHub fixed a counting error in Copilot usage metrics where agent activity inside VS Code was tallied twice, while developers' actual usage stayed the same."
  }
 }
