@@ -9196,5 +9196,11 @@
   "zh_oneliner": "Claude 的语音对话能力覆盖更多应用和语言，用户可用说话代替打字与之交互",
   "en_title": "Talk instead of type with Claude in more apps and languages",
   "en_oneliner": "Claude voice input now reaches more apps and languages, letting people speak instead of type"
+ },
+ "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
+  "zh_title": "通过 Enterprise Frontier Safeguards 为合规客户提供零数据保留",
+  "zh_oneliner": "Anthropic 介绍如何借助企业级前沿安全防护，为符合条件的客户开启零数据保留模式",
+  "en_title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+  "en_oneliner": "Anthropic explains how enterprise-grade frontier safeguards let eligible customers run with zero data retention."
  }
 }
