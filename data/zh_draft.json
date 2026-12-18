@@ -9292,5 +9292,11 @@
   "zh_oneliner": "ChatGPT 新增 Marketing 插件，可把客户调研转成营销简报、品牌邮件、广告素材与视频。",
   "en_title": "Market beyond your means",
   "en_oneliner": "A new Marketing plugin for ChatGPT turns customer research into briefs, branded emails, ad creative, and videos."
+ },
+ "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot": {
+  "zh_title": "Gemini Helium 登陆 GitHub Copilot",
+  "zh_oneliner": "GitHub Copilot 已正式接入 Google 的 Gemini Helium，开发者可用它通过连续工具调用推进智能体式编码任务。",
+  "en_title": "Gemini Helium in GitHub Copilot",
+  "en_oneliner": "GitHub Copilot now offers Google's Gemini Helium for general use, letting developers drive agentic coding work through chained tool calls."
  }
 }
