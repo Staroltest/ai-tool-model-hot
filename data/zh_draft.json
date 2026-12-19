@@ -9424,5 +9424,11 @@
   "zh_oneliner": "LangChain 介绍六种借助 LangSmith Managed Agents 构建持久化智能体的模式，并附上各自的配置代码，适合想让智能体长期运行的开发者参考",
   "en_title": "Patterns for building persistent agents",
   "en_oneliner": "LangChain outlines six design patterns for long-running agents built on LangSmith Managed Agents, including setup code for each approach"
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.5": {
+  "zh_title": "OpenCode v2.6.5 发布",
+  "zh_oneliner": "开源终端编程智能体 OpenCode 发布 v2.6.5 版本更新，开发者可前往 GitHub 查看本次发布内容并升级使用。",
+  "en_title": "OpenCode v2.6.5",
+  "en_oneliner": "OpenCode, the open-source terminal coding agent, ships its v2.6.5 update, now available for developers to review and upgrade to on GitHub."
  }
 }
