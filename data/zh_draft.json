@@ -9388,5 +9388,11 @@
   "zh_oneliner": "OpenHands 把工厂自动化从列表中隐藏，并可在工厂菜单里一次添加多个自动化。",
   "en_title": "OpenHands v1.48.0 released",
   "en_oneliner": "Factory automations are hidden from the main list, and several automations can be added straight from a factory menu."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-353": {
+  "zh_title": "Claude Code 2.1.353 发布",
+  "zh_oneliner": "Claude Code 2.1.353 让 JSON 输出带上此前轮次的结果，全屏记录里可点开图片缩略图，并提前提醒 Opus 4.1 的退役时间。",
+  "en_title": "2.1.353",
+  "en_oneliner": "Claude Code 2.1.353 carries results from earlier turns in its JSON output, lets fullscreen transcripts open image thumbnails, and warns ahead of the Opus 4.1 retirement."
  }
 }
