@@ -9406,5 +9406,11 @@
   "zh_oneliner": "Claude 文章分享 Salesforce 高管 Meir Amiel 的观点，探讨为何应把安全防护设计进系统架构本身。",
   "en_title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
   "en_oneliner": "A Claude article shares Salesforce executive Meir Amiel's view on why safeguards should be built into system architecture itself."
+ },
+ "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
+  "zh_title": "为防御者准备的七个可立即上手的安全项目",
+  "zh_oneliner": "Anthropic 在 Claude 文章频道列出七个适合安全防御团队立刻动手实践的项目方向，供关注智能体落地的开发者参考。",
+  "en_title": "Seven security projects for defenders to start now",
+  "en_oneliner": "Anthropic's Claude articles channel lists seven hands-on project ideas that security defense teams can start on right away, aimed at developers following agent adoption."
  }
 }
