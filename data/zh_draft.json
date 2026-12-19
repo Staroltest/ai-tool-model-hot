@@ -9430,5 +9430,11 @@
   "zh_oneliner": "开源终端编程智能体 OpenCode 发布 v2.6.5 版本更新，开发者可前往 GitHub 查看本次发布内容并升级使用。",
   "en_title": "OpenCode v2.6.5",
   "en_oneliner": "OpenCode, the open-source terminal coding agent, ships its v2.6.5 update, now available for developers to review and upgrade to on GitHub."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8": {
+  "zh_title": "Qwen Code v0.30.8 发布",
+  "zh_oneliner": "Qwen Code v0.30.8 新增官方 Spring Boot Starter，可把 Managed Agent 嵌入 Java 应用，并支持外部 Runtime 与 Workspace 执行和容器端口配置。",
+  "en_title": "Release v0.30.8",
+  "en_oneliner": "Qwen Code v0.30.8 brings an official-team Spring Boot Starter for embedding Managed Agent in Java apps, with external Runtime and Workspace execution and container port settings."
  }
 }
