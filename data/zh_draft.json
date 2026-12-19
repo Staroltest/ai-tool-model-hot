@@ -9400,5 +9400,11 @@
   "zh_oneliner": "摩根士丹利将 Claude 引入基金行政流程，用智能体比对账目差异、辅助对账核查，展示金融后台场景的落地方式。",
   "en_title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
   "en_oneliner": "Morgan Stanley brings Claude into fund administration, using agents to compare records and surface discrepancies for reconciliation review in financial back-office work."
+ },
+ "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
+  "zh_title": "Salesforce 的 Meir Amiel：为什么安全防护应建在架构层",
+  "zh_oneliner": "Claude 文章分享 Salesforce 高管 Meir Amiel 的观点，探讨为何应把安全防护设计进系统架构本身。",
+  "en_title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+  "en_oneliner": "A Claude article shares Salesforce executive Meir Amiel's view on why safeguards should be built into system architecture itself."
  }
 }
