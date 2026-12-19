@@ -1,0 +1,81 @@
+{
+ "kind": "daily",
+ "key": "2026-12-20",
+ "label": "2026年12月20日",
+ "date": "2026年12月20日",
+ "date_iso": "2026-12-20",
+ "issue": 34,
+ "generated_at": "2026-12-19T22:10:45.874834+00:00",
+ "summary": "过去 24 小时共收录 4 条动态，精选 3 条（主流智能体 3 条）。头条：Claude Code 2.1.353 发布。",
+ "items": [
+  {
+   "id": "6b3b52a79376870385c38930c47973465e5ce376",
+   "title": "2.1.353",
+   "link": "https://code.claude.com/docs/en/changelog#2-1-353",
+   "source": "Claude Code Changelog",
+   "source_id": "claude-code-changelog",
+   "published": "2026-12-19T00:08:53+00:00",
+   "zh_title": "Claude Code 2.1.353 发布",
+   "zh_oneliner": "Claude Code 2.1.353 让 JSON 输出带上此前轮次的结果，全屏记录里可点开图片缩略图，并提前提醒 Opus 4.1 的退役时间。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "Claude"
+   ],
+   "score": 95,
+   "reason": "官方来源 · 涉及Claude · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 77.4,
+   "prev_rank": 3,
+   "prev_hot_score": 78.5
+  },
+  {
+   "id": "03f1f39a232bc0cbfdd27771acea8225c78eaf6c",
+   "title": "v2.6.5",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-19T20:30:27+00:00",
+   "zh_title": "OpenCode v2.6.5 发布",
+   "zh_oneliner": "开源终端编程智能体 OpenCode 发布 v2.6.5 版本更新，开发者可前往 GitHub 查看本次发布内容并升级使用。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "发布"
+   ],
+   "score": 90,
+   "reason": "涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 88.6,
+   "prev_rank": 1,
+   "prev_hot_score": 89.9
+  },
+  {
+   "id": "152400d9fe656e2f67764f138b4a2029f1178e30",
+   "title": "v2.83.0 (2026-12-19)",
+   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+   "source": "Pydantic AI Releases",
+   "source_id": "pydantic-ai-releases",
+   "published": "2026-12-19T13:25:09+00:00",
+   "zh_title": "Pydantic AI v2.83.0 发布",
+   "zh_oneliner": "Pydantic AI 发布 v2.83.0，Guardrails 的追踪跨度改走共享遥测工具并标明作出裁决的守卫，版本检查的请求头也开始标识 Pax 编程智能体。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "智能体"
+   ],
+   "score": 85,
+   "reason": "涉及智能体 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 78.4,
+   "prev_rank": 2,
+   "prev_hot_score": 79.5
+  }
+ ]
+}
