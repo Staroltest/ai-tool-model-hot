@@ -9394,5 +9394,11 @@
   "zh_oneliner": "Claude Code 2.1.353 让 JSON 输出带上此前轮次的结果，全屏记录里可点开图片缩略图，并提前提醒 Opus 4.1 的退役时间。",
   "en_title": "2.1.353",
   "en_oneliner": "Claude Code 2.1.353 carries results from earlier turns in its JSON output, lets fullscreen transcripts open image thumbnails, and warns ahead of the Opus 4.1 retirement."
+ },
+ "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
+  "zh_title": "Morgan Stanley 与 Claude 合作核查财务差异并助力基金管理",
+  "zh_oneliner": "摩根士丹利将 Claude 引入基金行政流程，用智能体比对账目差异、辅助对账核查，展示金融后台场景的落地方式。",
+  "en_title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+  "en_oneliner": "Morgan Stanley brings Claude into fund administration, using agents to compare records and surface discrepancies for reconciliation review in financial back-office work."
  }
 }
