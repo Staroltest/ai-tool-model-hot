@@ -362,7 +362,8 @@ def _is_excluded(item, cfg, src=None):
 def score(item, cfg, now):
     sc = cfg["scoring"]
     total = sc["base"]
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    # 未来日期钳制（2026-12-19 团队自查：负年龄会让衰减反噬放大热度）
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)
     for rule in sc["recency"]:
         if age_h <= rule["max_hours"]:
             total += rule["bonus"]
@@ -524,7 +525,8 @@ def reason_for(item, cfg, now):
     labels = labels_for(item, cfg)
     if labels:
         parts.append("涉及" + "与".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    # 未来日期钳制（2026-12-19 团队自查：负年龄会让衰减反噬放大热度）
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)
     if age_h <= 6:
         parts.append("6 小时内发布")
     elif age_h <= 24:
@@ -542,7 +544,8 @@ def reason_for_en(item, cfg, now):
     labels = labels_for_en(item, cfg)
     if labels:
         parts.append("Covers " + " and ".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    # 未来日期钳制（2026-12-19 团队自查：负年龄会让衰减反噬放大热度）
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)
     if age_h <= 6:
         parts.append("Published within 6 hours")
     elif age_h <= 24:
@@ -4460,6 +4463,10 @@ def main():
                 pub = datetime.fromisoformat(pub.replace("Z", "+00:00"))
             except ValueError:
                 pub = now
+        if pub.tzinfo is None:
+            pub = pub.replace(tzinfo=timezone.utc)
+        if pub > now:  # 入库钳制：源站标未来日期时锚到抓取时刻，不让负年龄放大热度
+            pub = now
         raw["published"] = pub.astimezone(timezone.utc).isoformat()
         raw["id"] = hashlib.sha1(norm_link(raw["link"]).encode()).hexdigest()
         if raw["id"] in history:
@@ -4526,6 +4533,15 @@ def main():
         pub = datetime.fromisoformat(it["published"])
         if pub.tzinfo is None:
             pub = pub.replace(tzinfo=timezone.utc)
+        if pub > now:
+            # 存量未来日期锚到首次抓取时刻（无则 now），随时间正常衰减
+            try:
+                fa0 = datetime.fromisoformat(it.get("fetched_at") or "")
+                if fa0.tzinfo is None:
+                    fa0 = fa0.replace(tzinfo=timezone.utc)
+                pub = min(fa0, now)
+            except ValueError:
+                pub = now
         item = dict(it)
         item["_pub"] = pub
         item["_tier"] = it.get("tier") or src_by_id.get(it["source_id"], {}).get("tier", "T2")
@@ -4566,7 +4582,7 @@ def main():
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     for it in last_7d:
-        age_days = (now - it["_pub"]).total_seconds() / 86400.0
+        age_days = max(0.0, (now - it["_pub"]).total_seconds() / 86400.0)  # 未来日期年龄下限 0，防 0.8^负数放大热度
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     # 热点榜只收评分 >= hot_min 的条目（2026-11-28 把关：之前无门槛，
     # 新鲜度一顶就把 55 分的评测/随笔/基准看板顶进榜；门槛取 65，低于
