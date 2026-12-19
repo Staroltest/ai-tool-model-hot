@@ -9412,5 +9412,11 @@
   "zh_oneliner": "Anthropic 在 Claude 文章频道列出七个适合安全防御团队立刻动手实践的项目方向，供关注智能体落地的开发者参考。",
   "en_title": "Seven security projects for defenders to start now",
   "en_oneliner": "Anthropic's Claude articles channel lists seven hands-on project ideas that security defense teams can start on right away, aimed at developers following agent adoption."
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0": {
+  "zh_title": "Pydantic AI v2.83.0 发布",
+  "zh_oneliner": "Pydantic AI 发布 v2.83.0，Guardrails 的追踪跨度改走共享遥测工具并标明作出裁决的守卫，版本检查的请求头也开始标识 Pax 编程智能体。",
+  "en_title": "v2.83.0 (2026-12-19)",
+  "en_oneliner": "Pydantic AI ships v2.83.0, routing Guardrails tracing through shared telemetry helpers that name the deciding guard, and identifying Pax as the coding agent in version-check requests."
  }
 }
