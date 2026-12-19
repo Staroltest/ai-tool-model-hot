@@ -9436,5 +9436,35 @@
   "zh_oneliner": "Qwen Code v0.30.8 新增官方 Spring Boot Starter，可把 Managed Agent 嵌入 Java 应用，并支持外部 Runtime 与 Workspace 执行和容器端口配置。",
   "en_title": "Release v0.30.8",
   "en_oneliner": "Qwen Code v0.30.8 brings an official-team Spring Boot Starter for embedding Managed Agent in Java apps, with external Runtime and Workspace execution and container port settings."
+ },
+ "https://github.com/cline/cline/releases/tag/v4.1.30": {
+  "zh_title": "Cline v4.1.30 发布",
+  "zh_oneliner": "Cline v4.1.30 整理了额度与 ClinePass 到期提示的版式，标题更小、间距更均匀，整条横幅都可点击。",
+  "en_title": "Cline v4.1.30 released",
+  "en_oneliner": "This patch tidies the credits and ClinePass expiry notice, with a smaller heading, even spacing, and a fully clickable banner."
+ },
+ "https://github.com/cline/cline/releases/tag/v4.1.29": {
+  "zh_title": "Cline v4.1.29 发布：设置新增本地模型页",
+  "zh_oneliner": "Cline 设置里新增本地模型页，可用 Ollama 或 LM Studio 在本机运行模型，并查看硬件、已装运行时与已下载模型。",
+  "en_title": "Cline v4.1.29 adds a Local Models settings tab",
+  "en_oneliner": "Settings gains a tab for running models on your own machine via Ollama or LM Studio, showing hardware, installed runtimes, and downloaded models."
+ },
+ "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.3": {
+  "zh_title": "Cline SDK v0.2.3 发布",
+  "zh_oneliner": "本地模型管理迁入 Cline SDK，核心包导出状态查询、运行时后端与拉取、取消下载等接口，支持 Ollama 与 LM Studio。",
+  "en_title": "Cline SDK v0.2.3 released",
+  "en_oneliner": "Local model handling moves into the SDK, whose core package now exports status, backend, and pull controls for Ollama and LM Studio."
+ },
+ "https://github.com/cline/cline/releases/tag/desktop-v0.0.52": {
+  "zh_title": "Cline Desktop v0.0.52 发布",
+  "zh_oneliner": "Cline 桌面版让已下载的本地模型优先排在前面并可直接运行，每个模型带上下文长度滑杆，也能粘贴 Hugging Face 链接下载。",
+  "en_title": "Cline Desktop v0.0.52 released",
+  "en_oneliner": "Downloaded local models now sort first and run in place, each with a context-length slider, and new ones can be fetched by pasting a Hugging Face link."
+ },
+ "https://github.com/cline/cline/releases/tag/cli-v3.0.77": {
+  "zh_title": "Cline CLI v3.0.77 发布：新增 local 命令",
+  "zh_oneliner": "Cline CLI 新增 local 命令，可用 Ollama 或 LM Studio 在本机跑模型，并查看硬件、运行时与已下载和推荐模型。",
+  "en_title": "Cline CLI v3.0.77 adds a local command",
+  "en_oneliner": "A new local command runs models on your machine through Ollama or LM Studio, listing hardware, runtimes, and downloaded or recommended models."
  }
 }

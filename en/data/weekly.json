@@ -5,9 +5,33 @@
  "date": "December 20, 2026",
  "date_iso": "2026-12-20",
  "issue": 5,
- "generated_at": "2026-12-19T22:10:45.874834+00:00",
- "summary": "151 items collected in the past 7 days, 10 picks (Leading agents 8, Model releases 2). Headline: 2.1.353.",
+ "generated_at": "2026-12-19T23:47:37.188512+00:00",
+ "summary": "157 items collected in the past 7 days, 10 picks (Leading agents 8, Model releases 2). Headline: Release v0.30.8.",
  "items": [
+  {
+   "id": "1e3cde845131f756092dfaaea3cc5c646313e169",
+   "title": "Release v0.30.8",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-19T23:32:32+00:00",
+   "en_title": "Release v0.30.8",
+   "en_oneliner": "Qwen Code v0.30.8 brings an official-team Spring Boot Starter for embedding Managed Agent in Java apps, with external Runtime and Workspace execution and container port settings.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "Agent",
+    "release"
+   ],
+   "score": 100,
+   "reason": "Official source · Covers Agent and release · Published within 6 hours",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 99.8,
+   "prev_rank": 1,
+   "prev_hot_score": 99.8
+  },
   {
    "id": "6b3b52a79376870385c38930c47973465e5ce376",
    "title": "2.1.353",
@@ -27,9 +51,9 @@
    "reason": "Official source · Covers Claude · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 77.4,
-   "prev_rank": 3,
-   "prev_hot_score": 78.5
+   "hot_score": 76.3,
+   "prev_rank": 4,
+   "prev_hot_score": 76.3
   },
   {
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -51,9 +75,9 @@
    "reason": "Official source · Covers GPT and API",
    "is_new": false,
    "trend": "same",
-   "hot_score": 63.1,
+   "hot_score": 62.2,
    "prev_rank": 9,
-   "prev_hot_score": 64.0
+   "prev_hot_score": 62.2
   },
   {
    "id": "84eb93d9c72a40e8a29e371b8c04066260c4ccc4",
@@ -75,9 +99,9 @@
    "reason": "Official source · Covers model and Agent",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.7,
+   "hot_score": 67.7,
    "prev_rank": 5,
-   "prev_hot_score": 69.7
+   "prev_hot_score": 67.7
   },
   {
    "id": "6cf6603686b43a153b03fc616798152d886e4ae0",
@@ -99,9 +123,9 @@
    "reason": "Official source · Covers Agent and API",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.0,
+   "hot_score": 67.0,
    "prev_rank": 6,
-   "prev_hot_score": 69.0
+   "prev_hot_score": 67.0
   },
   {
    "id": "03f1f39a232bc0cbfdd27771acea8225c78eaf6c",
@@ -122,9 +146,9 @@
    "reason": "Covers release · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 88.6,
-   "prev_rank": 1,
-   "prev_hot_score": 89.9
+   "hot_score": 87.3,
+   "prev_rank": 2,
+   "prev_hot_score": 87.3
   },
   {
    "id": "5fcd222e15122e9dc8d5da0174d661147ca3fa23",
@@ -146,33 +170,10 @@
    "score": 85,
    "reason": "Official source · Covers Gemini and Agent",
    "is_new": false,
-   "trend": "up",
-   "hot_score": 66.0,
-   "prev_rank": 8,
-   "prev_hot_score": 66.9
-  },
-  {
-   "id": "6fc55d96f2d023bce99697a94a6d6efbb41e89df",
-   "title": "Release v0.30.6",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-17T17:30:16+00:00",
-   "en_title": "Release v0.30.6",
-   "en_oneliner": "Qwen Code refines its Web Shell interactions and session handling, speeds up managed agents, and fixes several interface and CLI issues",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T1",
-   "tags": [
-    "release"
-   ],
-   "score": 85,
-   "reason": "Official source · Covers release",
-   "is_new": false,
    "trend": "same",
-   "hot_score": 52.1,
-   "prev_rank": 13,
-   "prev_hot_score": 52.8
+   "hot_score": 65.0,
+   "prev_rank": 7,
+   "prev_hot_score": 65.0
   },
   {
    "id": "152400d9fe656e2f67764f138b4a2029f1178e30",
@@ -193,9 +194,9 @@
    "reason": "Covers Agent · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 78.4,
-   "prev_rank": 2,
-   "prev_hot_score": 79.5
+   "hot_score": 77.2,
+   "prev_rank": 3,
+   "prev_hot_score": 77.2
   },
   {
    "id": "fa7290fa6e20ed20807f7f1c5208d53bc955cae6",
@@ -218,9 +219,9 @@
    "reason": "Covers model and Agent · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 51.9,
+   "hot_score": 51.1,
    "prev_rank": 14,
-   "prev_hot_score": 52.6
+   "prev_hot_score": 51.1
   },
   {
    "id": "329aa057841bfb6447c5b65e57e687355584254f",
@@ -239,9 +240,9 @@
    "reason": "Official source · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 46.6,
-   "prev_rank": 20,
-   "prev_hot_score": 47.2
+   "hot_score": 45.9,
+   "prev_rank": 19,
+   "prev_hot_score": 45.9
   }
  ]
 }
