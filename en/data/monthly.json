@@ -2,58 +2,55 @@
  "kind": "monthly",
  "key": "2026-12",
  "label": "December 2026",
- "date": "December 20, 2026",
- "date_iso": "2026-12-20",
+ "date": "December 21, 2026",
+ "date_iso": "2026-12-21",
  "issue": 2,
- "generated_at": "2026-12-19T23:47:37.188512+00:00",
- "summary": "431 items collected in the past 30 days, 10 picks (Leading agents 8, Model releases 2). Headline: Release v0.30.8.",
+ "generated_at": "2026-12-20T22:10:18.606974+00:00",
+ "summary": "428 items collected in the past 30 days, 10 picks (Leading agents 8, Model releases 2). Headline: Release v0.30.9.",
  "items": [
   {
-   "id": "1e3cde845131f756092dfaaea3cc5c646313e169",
-   "title": "Release v0.30.8",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+   "id": "08b4dbb686649da0ba61bf373fc0a84ac1c31344",
+   "title": "Release v0.30.9",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
    "source": "Qwen Code Releases",
    "source_id": "qwen-code-releases",
-   "published": "2026-12-19T23:32:32+00:00",
-   "en_title": "Release v0.30.8",
-   "en_oneliner": "Qwen Code v0.30.8 brings an official-team Spring Boot Starter for embedding Managed Agent in Java apps, with external Runtime and Workspace execution and container port settings.",
+   "published": "2026-12-20T19:01:48+00:00",
+   "en_title": "Release v0.30.9",
+   "en_oneliner": "Qwen Code v0.30.9 fixes interpreter recursion in AOT installs and adds DingTalk OAuth sign-in for qwen serve, a pre-warmed standby worker pool, and a PR panel in Web Shell.",
    "category": "agent",
    "category_label": "Leading agents",
    "tier": "T1",
    "tags": [
-    "Agent",
     "release"
    ],
    "score": 100,
-   "reason": "Official source · Covers Agent and release · Published within 6 hours",
+   "reason": "Official source · Covers release · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 99.8,
+   "hot_score": 97.1,
    "prev_rank": 1,
-   "prev_hot_score": 99.8
+   "prev_hot_score": 97.6
   },
   {
-   "id": "6b3b52a79376870385c38930c47973465e5ce376",
-   "title": "2.1.353",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-353",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-19T00:08:53+00:00",
-   "en_title": "2.1.353",
-   "en_oneliner": "Claude Code 2.1.353 carries results from earlier turns in its JSON output, lets fullscreen transcripts open image thumbnails, and warns ahead of the Opus 4.1 retirement.",
+   "id": "26fcca2a08b7ca777a95df105c916566088213ef",
+   "title": "Qwen Code Desktop v0.30.9",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-20T21:16:18+00:00",
+   "en_title": "Qwen Code Desktop v0.30.9",
+   "en_oneliner": "Qwen Code Desktop moves to 0.30.9 with DingTalk OAuth sign-in, an in-place PR decision panel in Web Shell, and a pre-warmed standby pool, plus fixes for history-report deduplication.",
    "category": "agent",
    "category_label": "Leading agents",
    "tier": "T1",
-   "tags": [
-    "Claude"
-   ],
+   "tags": [],
    "score": 95,
-   "reason": "Official source · Covers Claude · Published within 24 hours",
-   "is_new": false,
+   "reason": "Official source · Published within 6 hours",
+   "is_new": true,
    "trend": "same",
-   "hot_score": 76.3,
-   "prev_rank": 4,
-   "prev_hot_score": 76.3
+   "hot_score": 94.2,
+   "prev_rank": 2,
+   "prev_hot_score": 94.6
   },
   {
    "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
@@ -75,9 +72,9 @@
    "reason": "Official source · Covers GPT and API",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.2,
-   "prev_rank": 9,
-   "prev_hot_score": 62.2
+   "hot_score": 50.5,
+   "prev_rank": 10,
+   "prev_hot_score": 50.7
   },
   {
    "id": "84eb93d9c72a40e8a29e371b8c04066260c4ccc4",
@@ -99,9 +96,9 @@
    "reason": "Official source · Covers model and Agent",
    "is_new": false,
    "trend": "same",
-   "hot_score": 67.7,
-   "prev_rank": 5,
-   "prev_hot_score": 67.7
+   "hot_score": 55.0,
+   "prev_rank": 6,
+   "prev_hot_score": 55.2
   },
   {
    "id": "6cf6603686b43a153b03fc616798152d886e4ae0",
@@ -123,9 +120,9 @@
    "reason": "Official source · Covers Agent and API",
    "is_new": false,
    "trend": "same",
-   "hot_score": 67.0,
-   "prev_rank": 6,
-   "prev_hot_score": 67.0
+   "hot_score": 54.4,
+   "prev_rank": 7,
+   "prev_hot_score": 54.7
   },
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -153,29 +150,6 @@
    "prev_hot_score": null
   },
   {
-   "id": "03f1f39a232bc0cbfdd27771acea8225c78eaf6c",
-   "title": "v2.6.5",
-   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
-   "source": "OpenCode Releases",
-   "source_id": "opencode-releases",
-   "published": "2026-12-19T20:30:27+00:00",
-   "en_title": "OpenCode v2.6.5",
-   "en_oneliner": "OpenCode, the open-source terminal coding agent, ships its v2.6.5 update, now available for developers to review and upgrade to on GitHub.",
-   "category": "agent",
-   "category_label": "Leading agents",
-   "tier": "T2",
-   "tags": [
-    "release"
-   ],
-   "score": 90,
-   "reason": "Covers release · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 87.3,
-   "prev_rank": 2,
-   "prev_hot_score": 87.3
-  },
-  {
    "id": "8c9d6e96813e21f866ae43efce360b14cb408a14",
    "title": "Introducing mid-conversation instructions in the Gemini API",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
@@ -201,6 +175,29 @@
    "prev_hot_score": null
   },
   {
+   "id": "6b3b52a79376870385c38930c47973465e5ce376",
+   "title": "2.1.353",
+   "link": "https://code.claude.com/docs/en/changelog#2-1-353",
+   "source": "Claude Code Changelog",
+   "source_id": "claude-code-changelog",
+   "published": "2026-12-19T00:08:53+00:00",
+   "en_title": "2.1.353",
+   "en_oneliner": "Claude Code 2.1.353 carries results from earlier turns in its JSON output, lets fullscreen transcripts open image thumbnails, and warns ahead of the Opus 4.1 retirement.",
+   "category": "agent",
+   "category_label": "Leading agents",
+   "tier": "T1",
+   "tags": [
+    "Claude"
+   ],
+   "score": 85,
+   "reason": "Official source · Covers Claude",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 55.4,
+   "prev_rank": 4,
+   "prev_hot_score": 55.7
+  },
+  {
    "id": "5fcd222e15122e9dc8d5da0174d661147ca3fa23",
    "title": "Gemini Helium in GitHub Copilot",
    "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
@@ -221,9 +218,9 @@
    "reason": "Official source · Covers Gemini and Agent",
    "is_new": false,
    "trend": "same",
-   "hot_score": 65.0,
-   "prev_rank": 7,
-   "prev_hot_score": 65.0
+   "hot_score": 52.8,
+   "prev_rank": 8,
+   "prev_hot_score": 53.1
   },
   {
    "id": "7b467ee777e9df43b98346b65c0b81f16f5a7519",

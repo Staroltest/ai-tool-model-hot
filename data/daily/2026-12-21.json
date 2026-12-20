@@ -1,0 +1,79 @@
+{
+ "kind": "daily",
+ "key": "2026-12-21",
+ "label": "2026年12月21日",
+ "date": "2026年12月21日",
+ "date_iso": "2026-12-21",
+ "issue": 35,
+ "generated_at": "2026-12-20T22:10:18.606974+00:00",
+ "summary": "过去 24 小时共收录 6 条动态，精选 3 条（主流智能体 3 条）。头条：Qwen Code v0.30.9 发布。",
+ "items": [
+  {
+   "id": "08b4dbb686649da0ba61bf373fc0a84ac1c31344",
+   "title": "Release v0.30.9",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-20T19:01:48+00:00",
+   "zh_title": "Qwen Code v0.30.9 发布",
+   "zh_oneliner": "Qwen Code v0.30.9 修复 AOT 安装的解释器递归问题，并为 qwen serve 新增钉钉 OAuth 登录、预热备用工作进程池与 Web Shell 的 PR 面板。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "发布"
+   ],
+   "score": 100,
+   "reason": "官方来源 · 涉及发布 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 97.1,
+   "prev_rank": 1,
+   "prev_hot_score": 97.6
+  },
+  {
+   "id": "26fcca2a08b7ca777a95df105c916566088213ef",
+   "title": "Qwen Code Desktop v0.30.9",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-20T21:16:18+00:00",
+   "zh_title": "Qwen Code Desktop v0.30.9 发布",
+   "zh_oneliner": "Qwen Code 桌面版升至 0.30.9，带来钉钉 OAuth 登录、Web Shell 内打开 PR 决策面板与预热备用进程池，并修复历史报告去重等问题。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [],
+   "score": 95,
+   "reason": "官方来源 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 94.2,
+   "prev_rank": 2,
+   "prev_hot_score": 94.6
+  },
+  {
+   "id": "0b27fd2dc329265ca1e0bb495eac2db0ae68f973",
+   "title": "v2.6.7",
+   "link": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+   "source": "OpenCode Releases",
+   "source_id": "opencode-releases",
+   "published": "2026-12-20T15:57:13+00:00",
+   "zh_title": "OpenCode v2.6.7 发布",
+   "zh_oneliner": "开源终端编程智能体 OpenCode 推出 v2.6.7 版本更新，本次发布页未附详细变更说明。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "发布"
+   ],
+   "score": 85,
+   "reason": "涉及发布 · 24 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 80.2,
+   "prev_rank": 3,
+   "prev_hot_score": 85.3
+  }
+ ]
+}
