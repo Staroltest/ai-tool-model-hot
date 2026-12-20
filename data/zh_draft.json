@@ -9472,5 +9472,11 @@
   "zh_oneliner": "Qwen Code 桌面版更新到 0.30.8，重点加强托管智能体的外部工作区执行、会话技能与启动配置，并修复若干绑定和隔离问题。",
   "en_title": "Qwen Code Desktop v0.30.8",
   "en_oneliner": "Qwen Code Desktop reaches version 0.30.8, strengthening managed-agent execution on external workspaces, session skills, and startup setup while fixing several binding and isolation issues."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.6": {
+  "zh_title": "OpenCode v2.6.6 发布",
+  "zh_oneliner": "开源终端编程智能体 OpenCode 推出 v2.6.6 版本更新，本次发布页未附详细变更说明。",
+  "en_title": "v2.6.6",
+  "en_oneliner": "OpenCode, the open-source terminal coding agent, releases v2.6.6, with no detailed changelog notes on the release page this time."
  }
 }
