@@ -9478,5 +9478,11 @@
   "zh_oneliner": "开源终端编程智能体 OpenCode 推出 v2.6.6 版本更新，本次发布页未附详细变更说明。",
   "en_title": "v2.6.6",
   "en_oneliner": "OpenCode, the open-source terminal coding agent, releases v2.6.6, with no detailed changelog notes on the release page this time."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/v2.6.7": {
+  "zh_title": "OpenCode v2.6.7 发布",
+  "zh_oneliner": "开源终端编程智能体 OpenCode 推出 v2.6.7 版本更新，本次发布页未附详细变更说明。",
+  "en_title": "v2.6.7",
+  "en_oneliner": "OpenCode, the open-source terminal coding agent, ships v2.6.7, with no detailed changelog notes on the release page this time."
  }
 }
