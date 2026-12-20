@@ -9490,5 +9490,11 @@
   "zh_oneliner": "Qwen Code v0.30.9 修复 AOT 安装的解释器递归问题，并为 qwen serve 新增钉钉 OAuth 登录、预热备用工作进程池与 Web Shell 的 PR 面板。",
   "en_title": "Release v0.30.9",
   "en_oneliner": "Qwen Code v0.30.9 fixes interpreter recursion in AOT installs and adds DingTalk OAuth sign-in for qwen serve, a pre-warmed standby worker pool, and a PR panel in Web Shell."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9": {
+  "zh_title": "Qwen Code Desktop v0.30.9 发布",
+  "zh_oneliner": "Qwen Code 桌面版升至 0.30.9，带来钉钉 OAuth 登录、Web Shell 内打开 PR 决策面板与预热备用进程池，并修复历史报告去重等问题。",
+  "en_title": "Qwen Code Desktop v0.30.9",
+  "en_oneliner": "Qwen Code Desktop moves to 0.30.9 with DingTalk OAuth sign-in, an in-place PR decision panel in Web Shell, and a pre-warmed standby pool, plus fixes for history-report deduplication."
  }
 }
