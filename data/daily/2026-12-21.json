@@ -5,8 +5,8 @@
  "date": "2026年12月21日",
  "date_iso": "2026-12-21",
  "issue": 35,
- "generated_at": "2026-12-20T22:10:18.606974+00:00",
- "summary": "过去 24 小时共收录 6 条动态，精选 3 条（主流智能体 3 条）。头条：Qwen Code v0.30.9 发布。",
+ "generated_at": "2026-12-20T23:45:41.884009+00:00",
+ "summary": "过去 24 小时共收录 5 条动态，精选 3 条（主流智能体 3 条）。头条：Qwen Code v0.30.9 发布。",
  "items": [
   {
    "id": "08b4dbb686649da0ba61bf373fc0a84ac1c31344",
@@ -27,9 +27,9 @@
    "reason": "官方来源 · 涉及发布 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 97.1,
+   "hot_score": 95.7,
    "prev_rank": 1,
-   "prev_hot_score": 97.6
+   "prev_hot_score": 95.7
   },
   {
    "id": "26fcca2a08b7ca777a95df105c916566088213ef",
@@ -48,9 +48,9 @@
    "reason": "官方来源 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 94.2,
+   "hot_score": 92.8,
    "prev_rank": 2,
-   "prev_hot_score": 94.6
+   "prev_hot_score": 92.8
   },
   {
    "id": "0b27fd2dc329265ca1e0bb495eac2db0ae68f973",
@@ -71,9 +71,9 @@
    "reason": "涉及发布 · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 80.2,
+   "hot_score": 79.0,
    "prev_rank": 3,
-   "prev_hot_score": 85.3
+   "prev_hot_score": 79.1
   }
  ]
 }

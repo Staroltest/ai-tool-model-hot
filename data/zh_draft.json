@@ -9496,5 +9496,29 @@
   "zh_oneliner": "Qwen Code 桌面版升至 0.30.9，带来钉钉 OAuth 登录、Web Shell 内打开 PR 决策面板与预热备用进程池，并修复历史报告去重等问题。",
   "en_title": "Qwen Code Desktop v0.30.9",
   "en_oneliner": "Qwen Code Desktop moves to 0.30.9 with DingTalk OAuth sign-in, an in-place PR decision panel in Web Shell, and a pre-warmed standby pool, plus fixes for history-report deduplication."
+ },
+ "https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0": {
+  "zh_title": "Kilo Code v7.10.0 发布",
+  "zh_oneliner": "续聊导入的云端会话时，历史记录会保留在模型上下文中；Kilo 账号登录与组织切换也更顺畅，支持设备码验证。",
+  "en_title": "v7.10.0 (release)",
+  "en_oneliner": "Follow-ups in an imported cloud session now keep its history in the model's context, and account sign-in plus organization switching got smoother, with device-code support."
+ },
+ "https://github.com/Kilo-Org/kilocode/releases/tag/v7.9.3": {
+  "zh_title": "Kilo Code v7.9.3 预发布版",
+  "zh_oneliner": "预发布版先行合入云端会话历史保留与账号组织切换改进，正式版随后以 v7.10.0 发布。",
+  "en_title": "v7.9.3 (pre-release)",
+  "en_oneliner": "A pre-release carrying the cloud-session history fix and account switching improvements ahead of the v7.10.0 stable release."
+ },
+ "https://github.com/Kilo-Org/kilocode/releases/tag/v7.9.1": {
+  "zh_title": "Kilo Code v7.9.1 预发布版",
+  "zh_oneliner": "未登录也能匿名使用 Kilo Gateway 的免费模型；登录后可预览并续接云端会话。",
+  "en_title": "v7.9.1 (pre-release)",
+  "en_oneliner": "Signed-out users regain anonymous access to free gateway models, and signed-in users can preview and resume cloud sessions."
+ },
+ "https://github.com/Kilo-Org/kilocode/releases/tag/v7.9.0": {
+  "zh_title": "Kilo Code v7.9.0 发布",
+  "zh_oneliner": "VS Code 支持个人账号登录，仅组织账号可手动选组织；退出登录时对已记住工作区的清理也更明确。",
+  "en_title": "v7.9.0 (release)",
+  "en_oneliner": "Personal accounts now work in VS Code, org-only accounts can pick their organization, and sign-out handling of remembered workspaces is clearer."
  }
 }
