@@ -9562,5 +9562,23 @@
   "zh_oneliner": "Devin 桌面版与命令行工具已可调用 Anthropic 两款新模型，云端预览开放至 2027 年 1 月 4 日，两者在 FrontierCode 2.0 评测中分列前两位。",
   "en_title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
   "en_oneliner": "Devin's desktop app and CLI now offer Anthropic's two new models, with a cloud preview running until January 4, 2027, and the pair occupy the top two places on FrontierCode 2.0."
+ },
+ "https://openai.com/index/introducing-gpt-6-2-cyber": {
+  "zh_title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型",
+  "zh_oneliner": "OpenAI 推出专攻漏洞挖掘与二进制逆向的新模型，先向 Daybreak Red 计划参与者开放试用。",
+  "en_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "en_oneliner": "A new OpenAI model built for finding flaws and reverse-engineering binaries, available first to Daybreak Red participants."
+ },
+ "https://openai.com/business/learn/firmware-vulnerability-research-with-codex": {
+  "zh_title": "用 Codex 做固件漏洞研究",
+  "zh_oneliner": "一份实操介绍，讲如何用 Codex 审计固件、梳理攻击路径，并在可测试的设备上验证问题。",
+  "en_title": "Firmware Vulnerability Research With Codex",
+  "en_oneliner": "A walkthrough of using Codex to audit firmware, map attack paths, and verify issues on devices teams may test."
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
+  "zh_title": "Google 汇总 2026 年 70 条 AI 使用技巧与提示词",
+  "zh_oneliner": "Google 盘点今年最实用的 70 条 AI 技巧与提示词，覆盖九个日常使用主题。",
+  "en_title": "70 of our most helpful tips and prompts of 2026",
+  "en_oneliner": "Google rounds up 70 of the year's most useful AI tips and prompts across nine everyday topics."
  }
 }
