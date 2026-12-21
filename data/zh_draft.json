@@ -9556,5 +9556,11 @@
   "zh_oneliner": "Liquid AI 推出 DFlash2 草稿模型，配合投机解码让 LFM3 在笔记本和手机等端侧设备上的推理速度最高提升约 4.5 倍。",
   "en_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
   "en_oneliner": "Liquid AI's DFlash2 drafters use speculative decoding to speed up LFM3 inference on laptops and phones by up to about 4.5 times."
+ },
+ "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6": {
+  "zh_title": "Devin 上线 Claude Opus 5.6 与 Sonnet 5.6",
+  "zh_oneliner": "Devin 桌面版与命令行工具已可调用 Anthropic 两款新模型，云端预览开放至 2027 年 1 月 4 日，两者在 FrontierCode 2.0 评测中分列前两位。",
+  "en_title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+  "en_oneliner": "Devin's desktop app and CLI now offer Anthropic's two new models, with a cloud preview running until January 4, 2027, and the pair occupy the top two places on FrontierCode 2.0."
  }
 }
