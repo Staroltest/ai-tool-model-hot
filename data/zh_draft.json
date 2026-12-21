@@ -9520,5 +9520,23 @@
   "zh_oneliner": "VS Code 支持个人账号登录，仅组织账号可手动选组织；退出登录时对已记住工作区的清理也更明确。",
   "en_title": "v7.9.0 (release)",
   "en_oneliner": "Personal accounts now work in VS Code, org-only accounts can pick their organization, and sign-out handling of remembered workspaces is clearer."
+ },
+ "https://openai.com/index/voyager": {
+  "zh_title": "OpenAI 推出 Voyager 计划",
+  "zh_oneliner": "OpenAI 新设 Voyager 计划，让企业与研究团队提前接触下一代 AI 能力，用于攻克长期难题并探索此前难以实现的应用。",
+  "en_title": "Introducing OpenAI Voyager",
+  "en_oneliner": "OpenAI's new Voyager program gives companies and research teams early access to upcoming AI capabilities for tackling longstanding problems and exploring previously out-of-reach uses."
+ },
+ "https://openai.com/index/gpt-ada-physics": {
+  "zh_title": "GPT-Ada 助力物理学家推进数十年难题",
+  "zh_oneliner": "两篇预印本显示，GPT-Ada 帮助物理学家建模宇宙加速膨胀，并更接近实时模拟标准模型。",
+  "en_title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "en_oneliner": "Two preprints describe GPT-Ada helping physicists model cosmic acceleration and get nearer to real-time Standard Model simulation."
+ },
+ "https://openai.com/index/next-generation-game-development": {
+  "zh_title": "游戏开发的下一代",
+  "zh_oneliner": "OpenAI 用 GPT-Ada 在两周内做出两款游戏，与电影人改编 CRITTERZ，并从零打造 Bite Size Town。",
+  "en_title": "The next generation of game development",
+  "en_oneliner": "OpenAI built two games in two weeks with GPT-Ada, adapting CRITTERZ with filmmakers and creating Bite Size Town from scratch."
  }
 }
