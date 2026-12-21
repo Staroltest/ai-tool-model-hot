@@ -9586,5 +9586,17 @@
   "zh_oneliner": "Agents SDK 0.29.0 新增可选的 A2A Agent 执行器，并让非流式 Runner 任务可以协作式取消，同时修复一批 A2A、MCP 与补丁应用问题。",
   "en_title": "v0.29.0",
   "en_oneliner": "Agents SDK 0.29.0 adds an optional A2A executor for agents and lets non-streaming Runner tasks cancel cooperatively, with fixes across A2A, MCP, and patch handling."
+ },
+ "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot": {
+  "zh_title": "Claude Opus 5.6 与 Sonnet 5.6 上线 GitHub Copilot",
+  "zh_oneliner": "Anthropic 最新两款模型已在 GitHub Copilot 全面开放，开发者可在日常编码中直接切换使用",
+  "en_title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+  "en_oneliner": "Anthropic's two newest models are now broadly available in GitHub Copilot, ready for developers to pick for everyday coding"
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7": {
+  "zh_title": "opencode-native 0.1.0-preview.7 发布",
+  "zh_oneliner": "OpenCode 推出 Rust 编写的全新终端客户端预览版，界面与操作沿用原有 TUI，并内置配套服务端",
+  "en_title": "opencode-native 0.1.0-preview.7",
+  "en_oneliner": "OpenCode's new Rust-built terminal client arrives as a preview, keeping the familiar TUI experience with its server bundled in"
  }
 }
