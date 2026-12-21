@@ -9580,5 +9580,11 @@
   "zh_oneliner": "Google 盘点今年最实用的 70 条 AI 技巧与提示词，覆盖九个日常使用主题。",
   "en_title": "70 of our most helpful tips and prompts of 2026",
   "en_oneliner": "Google rounds up 70 of the year's most useful AI tips and prompts across nine everyday topics."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0": {
+  "zh_title": "OpenAI Agents SDK v0.29.0 发布",
+  "zh_oneliner": "Agents SDK 0.29.0 新增可选的 A2A Agent 执行器，并让非流式 Runner 任务可以协作式取消，同时修复一批 A2A、MCP 与补丁应用问题。",
+  "en_title": "v0.29.0",
+  "en_oneliner": "Agents SDK 0.29.0 adds an optional A2A executor for agents and lets non-streaming Runner tasks cancel cooperatively, with fixes across A2A, MCP, and patch handling."
  }
 }
