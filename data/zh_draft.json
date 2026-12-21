@@ -9538,5 +9538,11 @@
   "zh_oneliner": "OpenAI 用 GPT-Ada 在两周内做出两款游戏，与电影人改编 CRITTERZ，并从零打造 Bite Size Town。",
   "en_title": "The next generation of game development",
   "en_oneliner": "OpenAI built two games in two weeks with GPT-Ada, adapting CRITTERZ with filmmakers and creating Bite Size Town from scratch."
+ },
+ "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot": {
+  "zh_title": "GPT-Ada 已在 GitHub Copilot 中开启私有预览",
+  "zh_oneliner": "OpenAI 的 GPT-Ada 已向 GitHub Copilot 的部分客户开放私有预览，开发者可先行体验该模型在编码助手中的表现。",
+  "en_title": "GPT-Ada is now in private preview for GitHub Copilot",
+  "en_oneliner": "Select GitHub Copilot customers can now try OpenAI's GPT-Ada in private preview inside the coding assistant."
  }
 }
