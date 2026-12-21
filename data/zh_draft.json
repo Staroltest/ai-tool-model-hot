@@ -9544,5 +9544,11 @@
   "zh_oneliner": "OpenAI 的 GPT-Ada 已向 GitHub Copilot 的部分客户开放私有预览，开发者可先行体验该模型在编码助手中的表现。",
   "en_title": "GPT-Ada is now in private preview for GitHub Copilot",
   "en_oneliner": "Select GitHub Copilot customers can now try OpenAI's GPT-Ada in private preview inside the coding assistant."
+ },
+ "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+  "zh_title": "从提示词到行动：在 Isaac Sim 与 Jetson Orin Nano 上智能体控制 Microduck",
+  "zh_oneliner": "NVIDIA 演示如何让智能体把自然语言指令转成机器人动作，并在仿真环境与 Jetson Orin Nano 边缘设备上运行 Microduck。",
+  "en_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "en_oneliner": "NVIDIA shows an agent turning natural-language instructions into robot actions for Microduck, running across simulation and a Jetson Orin Nano edge device."
  }
 }
