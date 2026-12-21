@@ -6257,12 +6257,6 @@
   "en_title": "Air Governance: Manage AI Agents, Access, and Spend Throughout Your Organization",
   "en_oneliner": "JetBrains Air Governance is now generally available as the organization layer of JetBrains Air, managing agent access and spend."
  },
- "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding": {
-  "zh_title": "Pydantic AI CLAI2 bleeding 构建",
-  "zh_oneliner": "Pydantic AI 的 CLAI bleeding 通道重新打包了主分支的源码包，这不是正式发布。",
-  "en_title": "CLAI2 bleeding",
-  "en_oneliner": "A Pydantic AI bleeding-channel build that rebuilds the source distributions from main — not a formal release."
- },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v2.70.0": {
   "zh_title": "Pydantic AI v2.70.0 发布",
   "zh_oneliner": "Pydantic AI 发布 2.70.0，修复了一个高危安全问题：工具输出限制在去掉 ANSI 转义时用的模式可能耗时过长。",

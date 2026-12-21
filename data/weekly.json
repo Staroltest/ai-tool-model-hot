@@ -5,8 +5,8 @@
  "date": "2026年12月22日",
  "date_iso": "2026-12-22",
  "issue": 6,
- "generated_at": "2026-12-21T22:10:24.955517+00:00",
- "summary": "过去 7 天共收录 156 条动态，精选 10 条（模型发布 4 条、主流智能体 6 条）。头条：OpenAI 发布 GPT-6.2 Cyber 网络安全模型。",
+ "generated_at": "2026-12-21T23:46:34.556600+00:00",
+ "summary": "过去 7 天共收录 158 条动态，精选 10 条（模型发布 2 条、主流智能体 8 条）。头条：OpenAI 发布 GPT-6.2 Cyber 网络安全模型。",
  "items": [
   {
    "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
@@ -28,9 +28,33 @@
    "reason": "官方来源 · 涉及模型与GPT · 24 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 81.4,
-   "prev_rank": 5,
-   "prev_hot_score": 81.7
+   "hot_score": 80.2,
+   "prev_rank": 8,
+   "prev_hot_score": 80.2
+  },
+  {
+   "id": "081a44a659dd0a38998878bf22a6ff92c0b55346",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+   "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+   "source": "GitHub Copilot Changelog",
+   "source_id": "github-copilot-changelog",
+   "published": "2026-12-21T22:00:36+00:00",
+   "zh_title": "Claude Opus 5.6 与 Sonnet 5.6 上线 GitHub Copilot",
+   "zh_oneliner": "Anthropic 最新两款模型已在 GitHub Copilot 全面开放，开发者可在日常编码中直接切换使用",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "模型",
+    "Claude"
+   ],
+   "score": 100,
+   "reason": "官方来源 · 涉及模型与Claude · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 98.4,
+   "prev_rank": 1,
+   "prev_hot_score": 98.5
   },
   {
    "id": "7be04bf959c53ebba5dbcde0f01cf2c8f0e1f529",
@@ -52,9 +76,9 @@
    "reason": "官方来源 · 涉及GPT与智能体 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 99.2,
-   "prev_rank": 1,
-   "prev_hot_score": 99.6
+   "hot_score": 97.7,
+   "prev_rank": 2,
+   "prev_hot_score": 97.8
   },
   {
    "id": "e909f12a6ac1a6fd5ca4ecf3f09e0694d14fda59",
@@ -75,30 +99,9 @@
    "reason": "官方来源 · 涉及Claude · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 96.2,
-   "prev_rank": 2,
-   "prev_hot_score": 96.6
-  },
-  {
-   "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
-   "title": "Introducing OpenAI Voyager",
-   "link": "https://openai.com/index/voyager",
-   "source": "OpenAI News",
-   "source_id": "openai-news",
-   "published": "2026-12-21T14:00:00+00:00",
-   "zh_title": "OpenAI 推出 Voyager 计划",
-   "zh_oneliner": "OpenAI 新设 Voyager 计划，让企业与研究团队提前接触下一代 AI 能力，用于攻克长期难题并探索此前难以实现的应用。",
-   "category": "model",
-   "category_label": "模型发布",
-   "tier": "T1",
-   "tags": [],
-   "score": 90,
-   "reason": "官方来源 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 83.4,
+   "hot_score": 94.8,
    "prev_rank": 3,
-   "prev_hot_score": 83.8
+   "prev_hot_score": 94.9
   },
   {
    "id": "1e3cde845131f756092dfaaea3cc5c646313e169",
@@ -120,7 +123,7 @@
    "reason": "官方来源 · 涉及智能体与发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.3,
+   "hot_score": 57.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -141,9 +144,9 @@
    "reason": "6 小时内发布 · 与本主题相关",
    "is_new": true,
    "trend": "same",
-   "hot_score": 81.9,
-   "prev_rank": 4,
-   "prev_hot_score": 82.3
+   "hot_score": 80.7,
+   "prev_rank": 7,
+   "prev_hot_score": 80.8
   },
   {
    "id": "c62bdb672c02da7a144a9dc6b41b2bf1ef7caf5e",
@@ -164,9 +167,9 @@
    "reason": "官方来源 · 涉及GPT · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 79.3,
-   "prev_rank": 6,
-   "prev_hot_score": 79.7
+   "hot_score": 78.1,
+   "prev_rank": 9,
+   "prev_hot_score": 78.2
   },
   {
    "id": "85a1db1a929fa269e96c6a4dc200af2e25728807",
@@ -187,7 +190,7 @@
    "reason": "官方来源 · 涉及智能体",
    "is_new": false,
    "trend": "same",
-   "hot_score": 55.7,
+   "hot_score": 54.8,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -210,33 +213,30 @@
    "reason": "官方来源 · 涉及Claude",
    "is_new": false,
    "trend": "same",
-   "hot_score": 44.3,
-   "prev_rank": 11,
-   "prev_hot_score": 44.5
+   "hot_score": 43.7,
+   "prev_rank": 14,
+   "prev_hot_score": 43.7
   },
   {
-   "id": "547eb3e54a832c108f7de01eb7743e6369c614b7",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-   "source": "Google DeepMind Blog",
-   "source_id": "deepmind-blog",
-   "published": "2026-12-15T09:55:26+00:00",
-   "zh_title": "Gemini Decision 2：前沿决策模型",
-   "zh_oneliner": "Google DeepMind 推出 Gemini Decision 2，主打复杂决策场景的前沿模型能力，值得关注其推理与规划表现",
-   "category": "model",
-   "category_label": "模型发布",
-   "tier": "T1",
-   "tags": [
-    "模型",
-    "Gemini"
-   ],
-   "score": 80,
-   "reason": "官方来源 · 涉及模型与Gemini",
-   "is_new": false,
+   "id": "fa34e6721e75b8566380db5f9ae297e1fee86c13",
+   "title": "v1.58.0",
+   "link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
+   "source": "OpenHands Releases",
+   "source_id": "openhands-releases",
+   "published": "2026-12-21T23:28:28+00:00",
+   "zh_title": "OpenHands v1.58.0 发布",
+   "zh_oneliner": "OpenHands 可用 All Hands Mode 跟进服务账号发起的会话，工厂表格新增指标卡片与时间序列读数。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [],
+   "score": 85,
+   "reason": "6 小时内发布 · 与本主题相关",
+   "is_new": true,
    "trend": "same",
-   "hot_score": 18.7,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 84.8,
+   "prev_rank": 4,
+   "prev_hot_score": 84.8
   }
  ]
 }

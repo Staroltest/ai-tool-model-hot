@@ -195,7 +195,9 @@
    "year in review",
    "harness adapters",
    "patterns for",
-   "works with claude"
+   "works with claude",
+   "voyager",
+   "physicists"
   ],
   "no_release_penalty": 20,
   "recency": [
@@ -238,7 +240,8 @@
    "workflow",
    "news we announced",
    "holiday trends",
-   "prompts to try"
+   "prompts to try",
+   "bleeding"
   ],
   "exclude_link_substrings": [
    "customer-stories"
