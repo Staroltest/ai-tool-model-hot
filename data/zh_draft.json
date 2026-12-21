@@ -9598,5 +9598,11 @@
   "zh_oneliner": "OpenCode 推出 Rust 编写的全新终端客户端预览版，界面与操作沿用原有 TUI，并内置配套服务端",
   "en_title": "opencode-native 0.1.0-preview.7",
   "en_oneliner": "OpenCode's new Rust-built terminal client arrives as a preview, keeping the familiar TUI experience with its server bundled in"
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0": {
+  "zh_title": "OpenHands v1.58.0 发布",
+  "zh_oneliner": "OpenHands 可用 All Hands Mode 跟进服务账号发起的会话，工厂表格新增指标卡片与时间序列读数。",
+  "en_title": "OpenHands v1.58.0 released",
+  "en_oneliner": "Service-account conversations can be followed up in All Hands Mode, while factory tables add metric cards with time-series readouts."
  }
 }
