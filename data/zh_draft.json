@@ -9616,5 +9616,11 @@
   "zh_oneliner": "Claude Code 2.1.355 以缺陷修复与稳定性提升为主，未公布具体功能变化。",
   "en_title": "2.1.355",
   "en_oneliner": "Claude Code 2.1.355 focuses on bug fixes and stability improvements, with no specific feature changes announced."
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2": {
+  "zh_title": "Antigravity CLI 1.6.2 发布",
+  "zh_oneliner": "远程会话新增 /rewind 与双击 Esc 回退，插件安装前先审 hooks 与命令，子智能体可选模型选择器里的任意 Gemini 模型。",
+  "en_title": "1.6.2",
+  "en_oneliner": "Remote sessions gain /rewind plus double-Esc rollback, plugins get a pre-install review of hooks and commands, and subagents can run on any Gemini model in the picker."
  }
 }
