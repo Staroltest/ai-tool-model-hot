@@ -9646,5 +9646,11 @@
   "zh_oneliner": "Google DeepMind 介绍其内置安全监督智能体的早期评估，目标是实时监测 AI 智能体的行为风险。",
   "en_title": "Bringing real-time security oversight to AI agents",
   "en_oneliner": "Google DeepMind shares an early look at a built-in watchdog agent designed to monitor AI agent behavior risks as they happen."
+ },
+ "https://openai.com/index/opening-an-openai-office-in-canada": {
+  "zh_title": "OpenAI 在加拿大开设办公室",
+  "zh_oneliner": "OpenAI 在多伦多设立新办公室并在当地招人，同时展示加拿大企业用 AI 管理库存、审查财务文件的实际用法。",
+  "en_title": "Opening an OpenAI Office in Canada",
+  "en_oneliner": "OpenAI is setting up a Toronto office with local hiring, showcasing Canadian firms applying AI to inventory management and financial document review."
  }
 }
