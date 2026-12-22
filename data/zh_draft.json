@@ -9634,5 +9634,11 @@
   "zh_oneliner": "Qwen Code 推出面向 Linux x64 的 Bun AOT 预览构建，可与现有安装并存试用，不影响 npm 与常规独立包的发布渠道",
   "en_title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.30.8",
   "en_oneliner": "Qwen Code offers an opt-in Bun AOT preview build for Linux x64 that installs alongside existing setups without changing its regular release channels"
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8": {
+  "zh_title": "opencode-native 0.1.0-preview.8：OpenCode 的 Rust 原生终端客户端预览版",
+  "zh_oneliner": "OpenCode 发布 Rust 编写的原生终端客户端预览版，界面与操作沿用现有 TUI 并内置服务器，本次重点改进子智能体脚本的内嵌查看与任务跟踪",
+  "en_title": "opencode-native 0.1.0-preview.8",
+  "en_oneliner": "OpenCode ships a preview of its Rust-built native terminal client, keeping the familiar TUI workflow with a bundled server and improving inline viewing and tracking for subagent scripts"
  }
 }
