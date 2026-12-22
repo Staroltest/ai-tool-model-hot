@@ -9652,5 +9652,11 @@
   "zh_oneliner": "OpenAI 在多伦多设立新办公室并在当地招人，同时展示加拿大企业用 AI 管理库存、审查财务文件的实际用法。",
   "en_title": "Opening an OpenAI Office in Canada",
   "en_oneliner": "OpenAI is setting up a Toronto office with local hiring, showcasing Canadian firms applying AI to inventory management and financial document review."
+ },
+ "https://mistral.ai/news/mistral-discovery": {
+  "zh_title": "Mistral Discovery：把前沿 AI 交到科学家手中",
+  "zh_oneliner": "Mistral 新设面向科学研究的团队，将与物理、化学和数学领域的研究者共同打造开放模型、数据集与工具。",
+  "en_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "en_oneliner": "Mistral has set up a new team focused on scientific research, working with physicists, chemists and mathematicians to build open models, datasets and tools."
  }
 }
