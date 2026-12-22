@@ -9622,5 +9622,17 @@
   "zh_oneliner": "远程会话新增 /rewind 与双击 Esc 回退，插件安装前先审 hooks 与命令，子智能体可选模型选择器里的任意 Gemini 模型。",
   "en_title": "1.6.2",
   "en_oneliner": "Remote sessions gain /rewind plus double-Esc rollback, plugins get a pre-install review of hooks and commands, and subagents can run on any Gemini model in the picker."
+ },
+ "https://claude.com/resources/articles/claude-3d-builds": {
+  "zh_title": "用 Claude 3D Builds 把想法变成实物",
+  "zh_oneliner": "Claude 推出 3D Builds 功能，帮助用户把创意构思转化为可制作的实体物件方案，面向想动手实现想法的创作者",
+  "en_title": "Turn ideas into physical objects with Claude 3D Builds",
+  "en_oneliner": "Claude's 3D Builds helps creators turn an initial concept into a plan for making a tangible object"
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.30.8": {
+  "zh_title": "Qwen Code 发布 Bun AOT 预览版 v0.30.8",
+  "zh_oneliner": "Qwen Code 推出面向 Linux x64 的 Bun AOT 预览构建，可与现有安装并存试用，不影响 npm 与常规独立包的发布渠道",
+  "en_title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.30.8",
+  "en_oneliner": "Qwen Code offers an opt-in Bun AOT preview build for Linux x64 that installs alongside existing setups without changing its regular release channels"
  }
 }
