@@ -9604,5 +9604,17 @@
   "zh_oneliner": "Claude Code 2.1.354 把 Opus 5.6 与 Sonnet 5.6 设为多数套餐的默认模型，其中 Opus 5.6 支持 100 万 token 上下文，定价为每百万 token 输入 4 美元、输出 20 美元。",
   "en_title": "2.1.354",
   "en_oneliner": "Claude Code 2.1.354 makes Opus 5.6 and Sonnet 5.6 the default models on most plans, with Opus 5.6 offering a 1M-token context at $4 input and $20 output per million tokens."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0": {
+  "zh_title": "Qwen Code v0.31.0 发布",
+  "zh_oneliner": "Qwen Code 0.31.0 让托管服务可选接入 MySQL 8+ 数据库，渠道托管新增 Aone 与 Microsoft Teams 支持，并加入会话全文搜索与弱网断线重连。",
+  "en_title": "Release v0.31.0",
+  "en_oneliner": "Qwen Code 0.31.0 lets its managed service optionally use a MySQL 8+ database, adds Aone and Microsoft Teams to managed channels, and brings full-text session search plus reconnects on weak networks."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-355": {
+  "zh_title": "Claude Code 2.1.355 发布",
+  "zh_oneliner": "Claude Code 2.1.355 以缺陷修复与稳定性提升为主，未公布具体功能变化。",
+  "en_title": "2.1.355",
+  "en_oneliner": "Claude Code 2.1.355 focuses on bug fixes and stability improvements, with no specific feature changes announced."
  }
 }
