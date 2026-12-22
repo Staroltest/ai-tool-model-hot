@@ -9658,5 +9658,23 @@
   "zh_oneliner": "Mistral 新设面向科学研究的团队，将与物理、化学和数学领域的研究者共同打造开放模型、数据集与工具。",
   "en_title": "Mistral Discovery: Frontier AI in the hands of scientists",
   "en_oneliner": "Mistral has set up a new team focused on scientific research, working with physicists, chemists and mathematicians to build open models, datasets and tools."
+ },
+ "https://openai.com/index/chatgpt-financial-services-updates": {
+  "zh_title": "面向金融服务的 ChatGPT 升级，搭载 GPT-6.3 Astra",
+  "zh_oneliner": "OpenAI 更新金融行业版 ChatGPT，换上 GPT-6.3 Astra 后推理与检索更强，还加入公司筛选与更丰富的数据源",
+  "en_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "en_oneliner": "OpenAI refreshes its finance-focused ChatGPT on GPT-6.3 Astra, adding sharper reasoning and search plus company screening and broader data"
+ },
+ "https://openai.com/index/openai-safety-cases-update": {
+  "zh_title": "OpenAI 介绍其安全案例方法的新进展",
+  "zh_oneliner": "OpenAI 说明如何用安全案例决定训练何时启动或暂停，涵盖对齐、隔离与监控的评估方式",
+  "en_title": "An update on OpenAI’s approach to safety cases",
+  "en_oneliner": "OpenAI explains how safety cases gate training runs, covering checks for alignment, containment and monitoring"
+ },
+ "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2": {
+  "zh_title": "Kilo Code v7.11.2 发布",
+  "zh_oneliner": "Kilo Code 7.11.2 小版本更新：机器切换到 v2 后停用 v1，并提示用户按指引升级",
+  "en_title": "v7.11.2 (release)",
+  "en_oneliner": "Kilo Code 7.11.2 minor release stops v1 once v2 takes over a machine and prompts users to upgrade"
  }
 }
