@@ -9598,5 +9598,11 @@
   "zh_oneliner": "OpenHands 可用 All Hands Mode 跟进服务账号发起的会话，工厂表格新增指标卡片与时间序列读数。",
   "en_title": "OpenHands v1.58.0 released",
   "en_oneliner": "Service-account conversations can be followed up in All Hands Mode, while factory tables add metric cards with time-series readouts."
+ },
+ "https://code.claude.com/docs/en/changelog#2-1-354": {
+  "zh_title": "Claude Code 2.1.354 发布",
+  "zh_oneliner": "Claude Code 2.1.354 把 Opus 5.6 与 Sonnet 5.6 设为多数套餐的默认模型，其中 Opus 5.6 支持 100 万 token 上下文，定价为每百万 token 输入 4 美元、输出 20 美元。",
+  "en_title": "2.1.354",
+  "en_oneliner": "Claude Code 2.1.354 makes Opus 5.6 and Sonnet 5.6 the default models on most plans, with Opus 5.6 offering a 1M-token context at $4 input and $20 output per million tokens."
  }
 }
