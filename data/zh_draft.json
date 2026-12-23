@@ -9706,5 +9706,11 @@
   "zh_oneliner": "Claude Code 2.1.357 本次为维护性更新，集中修复缺陷并改善运行稳定性，未公布新增功能。",
   "en_title": "2.1.357",
   "en_oneliner": "Claude Code 2.1.357 is a maintenance update centered on defect fixes and steadier operation, with no new features announced."
+ },
+ "https://www.langchain.com/blog/machine-learning-eval-scores": {
+  "zh_title": "经典机器学习能从评测分数中发现什么",
+  "zh_oneliner": "LangChain 介绍用经典机器学习代理模型分析 LangSmith 评测结果，帮助定位评分驱动因素、校准评估器并筛选值得测试的智能体改动。",
+  "en_title": "What classic machine learning finds in your eval scores",
+  "en_oneliner": "LangChain shows how a classic machine-learning surrogate can analyze LangSmith evaluation results to pinpoint scoring drivers, calibrate evaluators, and shortlist agent changes worth testing."
  }
 }
