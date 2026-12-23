@@ -9676,5 +9676,17 @@
   "zh_oneliner": "Kilo Code 7.11.2 小版本更新：机器切换到 v2 后停用 v1，并提示用户按指引升级",
   "en_title": "v7.11.2 (release)",
   "en_oneliner": "Kilo Code 7.11.2 minor release stops v1 once v2 takes over a machine and prompts users to upgrade"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0": {
+  "zh_title": "Codex rust-v0.180.0 发布",
+  "zh_oneliner": "Codex 发布 rust-v0.180.0 版本。",
+  "en_title": "rust-v0.180.0",
+  "en_oneliner": "Codex ships rust-v0.180.0."
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0": {
+  "zh_title": "Pydantic AI v2.84.0 发布",
+  "zh_oneliner": "Pydantic AI 发布 2.84.0，新增工具可用性变更记录：运行中退出的工具会被登记并通知各模型，后续调用将被拒绝，能力卸载后其工具也保持撤下。",
+  "en_title": "v2.84.0 (2026-12-22)",
+  "en_oneliner": "Pydantic AI 2.84.0 adds tool-availability change tracking: tools dropping out mid-run are recorded, every model is told, later calls to them are refused, and an unloaded capability's tools stay withdrawn."
  }
 }
