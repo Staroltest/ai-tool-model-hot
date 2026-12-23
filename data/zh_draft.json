@@ -9736,5 +9736,11 @@
   "zh_oneliner": "LangChain 给出一份智能体上线前的自检清单，围绕七个设计问题梳理各自需要的基础设施支撑。",
   "en_title": "Everything You Need to Take an Agent to Production",
   "en_oneliner": "LangChain offers a pre-launch self-check for agents, mapping seven design questions to the infrastructure each one needs."
+ },
+ "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3": {
+  "zh_title": "Kilo Code v7.11.3 发布",
+  "zh_oneliner": "VS Code 里的权限弹窗对组织与本地审批的说明更清楚，托管账号的语音转文字恢复可用，并更新依赖修复多项高危安全告警。",
+  "en_title": "v7.11.3 (release)",
+  "en_oneliner": "Permission prompts in VS Code now explain organization and local approvals more clearly, speech-to-text works again for managed accounts, and updated dependencies close several high-severity security alerts."
  }
 }
