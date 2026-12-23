@@ -2,11 +2,11 @@
  "kind": "monthly",
  "key": "2026-12",
  "label": "2026年12月",
- "date": "2026年12月23日",
- "date_iso": "2026-12-23",
+ "date": "2026年12月24日",
+ "date_iso": "2026-12-24",
  "issue": 2,
- "generated_at": "2026-12-22T22:10:30.267312+00:00",
- "summary": "过去 30 天共收录 452 条动态，精选 10 条（模型发布 3 条、主流智能体 7 条）。头条：面向金融服务的 ChatGPT 升级，搭载 GPT-6.3 Astra。",
+ "generated_at": "2026-12-23T22:10:10.947183+00:00",
+ "summary": "过去 30 天共收录 451 条动态，精选 10 条（模型发布 2 条、主流智能体 8 条）。头条：面向金融服务的 ChatGPT 升级，搭载 GPT-6.3 Astra。",
  "items": [
   {
    "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
@@ -24,107 +24,13 @@
     "GPT",
     "工具"
    ],
-   "score": 100,
-   "reason": "官方来源 · 涉及GPT与工具 · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 97.1,
-   "prev_rank": 1,
-   "prev_hot_score": 99.4
-  },
-  {
-   "id": "fe13ab6472c05b6ba1f07f73532a58f43f3ad444",
-   "title": "2.1.354",
-   "link": "https://code.claude.com/docs/en/changelog#2-1-354",
-   "source": "Claude Code Changelog",
-   "source_id": "claude-code-changelog",
-   "published": "2026-12-22T00:10:46+00:00",
-   "zh_title": "Claude Code 2.1.354 发布",
-   "zh_oneliner": "Claude Code 2.1.354 把 Opus 5.6 与 Sonnet 5.6 设为多数套餐的默认模型，其中 Opus 5.6 支持 100 万 token 上下文，定价为每百万 token 输入 4 美元、输出 20 美元。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "模型",
-    "Claude"
-   ],
-   "score": 100,
-   "reason": "官方来源 · 涉及模型与Claude · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 81.5,
-   "prev_rank": 6,
-   "prev_hot_score": 83.4
-  },
-  {
-   "id": "5fbd12528d32e828e39532b4f533239b5da41c18",
-   "title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.30.8",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.30.8",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-22T07:32:24+00:00",
-   "zh_title": "Qwen Code 发布 Bun AOT 预览版 v0.30.8",
-   "zh_oneliner": "Qwen Code 推出面向 Linux x64 的 Bun AOT 预览构建，可与现有安装并存试用，不影响 npm 与常规独立包的发布渠道",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "发布"
-   ],
-   "score": 95,
-   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 82.9,
-   "prev_rank": 3,
-   "prev_hot_score": 84.8
-  },
-  {
-   "id": "03133c5e3f430230632fde2813ff4141cf7537c7",
-   "title": "Release v0.31.0",
-   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
-   "source": "Qwen Code Releases",
-   "source_id": "qwen-code-releases",
-   "published": "2026-12-22T05:41:33+00:00",
-   "zh_title": "Qwen Code v0.31.0 发布",
-   "zh_oneliner": "Qwen Code 0.31.0 让托管服务可选接入 MySQL 8+ 数据库，渠道托管新增 Aone 与 Microsoft Teams 支持，并加入会话全文搜索与弱网断线重连。",
-   "category": "agent",
-   "category_label": "主流智能体",
-   "tier": "T1",
-   "tags": [
-    "发布"
-   ],
-   "score": 95,
-   "reason": "官方来源 · 涉及发布 · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 81.5,
-   "prev_rank": 5,
-   "prev_hot_score": 83.4
-  },
-  {
-   "id": "89ef39eb0c8b2861aa786643116fd1c5aec2a8ef",
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "link": "https://mistral.ai/news/mistral-discovery",
-   "source": "Mistral News",
-   "source_id": "mistral-news",
-   "published": "2026-12-22T12:00:42+00:00",
-   "zh_title": "Mistral Discovery：把前沿 AI 交到科学家手中",
-   "zh_oneliner": "Mistral 新设面向科学研究的团队，将与物理、化学和数学领域的研究者共同打造开放模型、数据集与工具。",
-   "category": "model",
-   "category_label": "模型发布",
-   "tier": "T1",
-   "tags": [
-    "模型",
-    "工具"
-   ],
    "score": 90,
-   "reason": "官方来源 · 涉及模型与工具 · 24 小时内发布",
+   "reason": "官方来源 · 涉及GPT与工具",
    "is_new": false,
    "trend": "same",
-   "hot_score": 81.9,
-   "prev_rank": 4,
-   "prev_hot_score": 83.8
+   "hot_score": 69.9,
+   "prev_rank": 7,
+   "prev_hot_score": 70.9
   },
   {
    "id": "996a2b0ffaad8494a0f1f19f34ed061177cab3a1",
@@ -146,9 +52,30 @@
    "reason": "官方来源 · 涉及模型与GPT",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.6,
-   "prev_rank": 14,
-   "prev_hot_score": 59.9
+   "hot_score": 46.9,
+   "prev_rank": 18,
+   "prev_hot_score": 47.5
+  },
+  {
+   "id": "ddbde170ee1d6b221b42cea18c64ad80018e1ea0",
+   "title": "2.1.357",
+   "link": "https://code.claude.com/docs/en/changelog#2-1-357",
+   "source": "Claude Code Changelog",
+   "source_id": "claude-code-changelog",
+   "published": "2026-12-23T06:09:02+00:00",
+   "zh_title": "Claude Code 2.1.357 发布",
+   "zh_oneliner": "Claude Code 2.1.357 本次为维护性更新，集中修复缺陷并改善运行稳定性，未公布新增功能。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [],
+   "score": 90,
+   "reason": "官方来源 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 77.5,
+   "prev_rank": 4,
+   "prev_hot_score": 78.6
   },
   {
    "id": "081a44a659dd0a38998878bf22a6ff92c0b55346",
@@ -169,10 +96,10 @@
    "score": 90,
    "reason": "官方来源 · 涉及模型与Claude",
    "is_new": false,
-   "trend": "down",
-   "hot_score": 71.9,
-   "prev_rank": 7,
-   "prev_hot_score": 81.7
+   "trend": "same",
+   "hot_score": 57.5,
+   "prev_rank": 14,
+   "prev_hot_score": 58.3
   },
   {
    "id": "7be04bf959c53ebba5dbcde0f01cf2c8f0e1f529",
@@ -193,10 +120,10 @@
    "score": 90,
    "reason": "官方来源 · 涉及GPT与智能体",
    "is_new": false,
-   "trend": "down",
-   "hot_score": 71.4,
-   "prev_rank": 8,
-   "prev_hot_score": 81.2
+   "trend": "same",
+   "hot_score": 57.1,
+   "prev_rank": 15,
+   "prev_hot_score": 57.9
   },
   {
    "id": "2375957414e51bbaaed01ff2b4ae7aedf8b57372",
@@ -224,14 +151,62 @@
    "prev_hot_score": null
   },
   {
-   "id": "8010cac35f18920f6490e4087b34cc48b11b99e2",
-   "title": "v7.11.2 (release)",
-   "link": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2",
+   "id": "5429a95aa1395016c928c62d2f2b81fe521af545",
+   "title": "Release v0.29.2",
+   "link": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+   "source": "Qwen Code Releases",
+   "source_id": "qwen-code-releases",
+   "published": "2026-12-02T00:55:24+00:00",
+   "zh_title": "Qwen Code 发布 v0.29.2",
+   "zh_oneliner": "新增只读接口，可查询会话中可调用的技能列表与说明；网页端设置也支持按模型分别配置。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T1",
+   "tags": [
+    "模型",
+    "智能体",
+    "发布"
+   ],
+   "score": 90,
+   "reason": "官方来源 · 涉及模型与智能体",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 90,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "2b89df4997d8355d5ad3d70da5c73aefab97a104",
+   "title": "v1.59.0",
+   "link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0",
+   "source": "OpenHands Releases",
+   "source_id": "openhands-releases",
+   "published": "2026-12-23T20:26:43+00:00",
+   "zh_title": "OpenHands v1.59.0 发布",
+   "zh_oneliner": "OpenHands 浏览器聊天支持排队发送消息，等智能体跑完再投递，工厂页面同一张卡片可多次摆放。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "智能体"
+   ],
+   "score": 90,
+   "reason": "涉及智能体 · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 88.6,
+   "prev_rank": 1,
+   "prev_hot_score": 89.8
+  },
+  {
+   "id": "41d8531230e3283518d5935fbf2d72c021ee7ac0",
+   "title": "v7.11.3 (release)",
+   "link": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3",
    "source": "Kilo Code Releases",
    "source_id": "kilo-code-releases",
-   "published": "2026-12-22T19:28:37+00:00",
-   "zh_title": "Kilo Code v7.11.2 发布",
-   "zh_oneliner": "Kilo Code 7.11.2 小版本更新：机器切换到 v2 后停用 v1，并提示用户按指引升级",
+   "published": "2026-12-23T19:23:37+00:00",
+   "zh_title": "Kilo Code v7.11.3 发布",
+   "zh_oneliner": "VS Code 里的权限弹窗对组织与本地审批的说明更清楚，托管账号的语音转文字恢复可用，并更新依赖修复多项高危安全告警。",
    "category": "agent",
    "category_label": "主流智能体",
    "tier": "T2",
@@ -242,9 +217,33 @@
    "reason": "涉及发布 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 87.8,
+   "hot_score": 87.7,
    "prev_rank": 2,
-   "prev_hot_score": 89.8
+   "prev_hot_score": 88.9
+  },
+  {
+   "id": "04fc75a91c6a9aabf8d88a998d9847897dfb35b4",
+   "title": "v2.84.0 (2026-12-22)",
+   "link": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+   "source": "Pydantic AI Releases",
+   "source_id": "pydantic-ai-releases",
+   "published": "2026-12-22T23:46:34+00:00",
+   "zh_title": "Pydantic AI v2.84.0 发布",
+   "zh_oneliner": "Pydantic AI 发布 2.84.0，新增工具可用性变更记录：运行中退出的工具会被登记并通知各模型，后续调用将被拒绝，能力卸载后其工具也保持撤下。",
+   "category": "agent",
+   "category_label": "主流智能体",
+   "tier": "T2",
+   "tags": [
+    "模型",
+    "工具"
+   ],
+   "score": 90,
+   "reason": "涉及模型与工具 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 73.1,
+   "prev_rank": 5,
+   "prev_hot_score": 74.1
   }
  ]
 }
