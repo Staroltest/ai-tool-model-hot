@@ -9694,5 +9694,11 @@
   "zh_oneliner": "Claude Code 2.1.356 本次更新以修复已知问题、提升运行可靠性为主，未列出新增功能。",
   "en_title": "2.1.356",
   "en_oneliner": "Claude Code 2.1.356 mainly fixes known issues and improves runtime reliability, with no new features listed."
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.3": {
+  "zh_title": "Antigravity CLI 1.6.3 发布",
+  "zh_oneliner": "远程智能体会话新增 /diff，可查看远程仓库的全部改动与逐轮差异，无需唤醒已停止的环境。",
+  "en_title": "1.6.3",
+  "en_oneliner": "Remote agent sessions gain /diff for viewing overall and per-turn changes in remote repositories, with no need to wake stopped environments."
  }
 }
