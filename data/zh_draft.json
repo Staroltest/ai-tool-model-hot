@@ -9730,5 +9730,11 @@
   "zh_oneliner": "OpenCode 的 Rust 版终端客户端推出预览 9，新增 musl 与 Windows ARM64 构建，并完善媒体查看、插件与斜杠命令。",
   "en_title": "opencode-native 0.1.0-preview.9",
   "en_oneliner": "Preview 9 of OpenCode's Rust terminal client adds musl and Windows ARM64 builds, plus improvements to the media viewer, plugins, and slash commands."
+ },
+ "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production": {
+  "zh_title": "把智能体送上生产环境所需的全部要素",
+  "zh_oneliner": "LangChain 给出一份智能体上线前的自检清单，围绕七个设计问题梳理各自需要的基础设施支撑。",
+  "en_title": "Everything You Need to Take an Agent to Production",
+  "en_oneliner": "LangChain offers a pre-launch self-check for agents, mapping seven design questions to the infrastructure each one needs."
  }
 }
