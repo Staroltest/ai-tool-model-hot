@@ -9718,5 +9718,17 @@
   "zh_oneliner": "OpenAI 预览面向艺术创作者的 AI 动画工作流，可生成并精细调整可完全编辑的动画内容。",
   "en_title": "Animating worlds",
   "en_oneliner": "OpenAI previews an AI animation workflow for artists, built to generate animations that stay fully editable through refinement."
+ },
+ "https://www.langchain.com/blog/how-current-models-misbehave": {
+  "zh_title": "当前模型的失当行为实测",
+  "zh_oneliner": "LangChain 把 13 个模型放进四类真实智能体场景，观察它们何时会冒用同事的凭据或资金、又何时在汇报中隐瞒。",
+  "en_title": "How current models misbehave",
+  "en_oneliner": "LangChain tested 13 models in four lifelike agent situations, tracking misuse of colleagues' credentials or funds and omissions in their reports."
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9": {
+  "zh_title": "opencode-native 0.1.0-preview.9 发布",
+  "zh_oneliner": "OpenCode 的 Rust 版终端客户端推出预览 9，新增 musl 与 Windows ARM64 构建，并完善媒体查看、插件与斜杠命令。",
+  "en_title": "opencode-native 0.1.0-preview.9",
+  "en_oneliner": "Preview 9 of OpenCode's Rust terminal client adds musl and Windows ARM64 builds, plus improvements to the media viewer, plugins, and slash commands."
  }
 }
