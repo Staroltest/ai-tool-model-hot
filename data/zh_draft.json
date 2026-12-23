@@ -9712,5 +9712,11 @@
   "zh_oneliner": "LangChain 介绍用经典机器学习代理模型分析 LangSmith 评测结果，帮助定位评分驱动因素、校准评估器并筛选值得测试的智能体改动。",
   "en_title": "What classic machine learning finds in your eval scores",
   "en_oneliner": "LangChain shows how a classic machine-learning surrogate can analyze LangSmith evaluation results to pinpoint scoring drivers, calibrate evaluators, and shortlist agent changes worth testing."
+ },
+ "https://openai.com/index/animating-worlds": {
+  "zh_title": "让世界动起来",
+  "zh_oneliner": "OpenAI 预览面向艺术创作者的 AI 动画工作流，可生成并精细调整可完全编辑的动画内容。",
+  "en_title": "Animating worlds",
+  "en_oneliner": "OpenAI previews an AI animation workflow for artists, built to generate animations that stay fully editable through refinement."
  }
 }
