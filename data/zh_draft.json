@@ -9742,5 +9742,11 @@
   "zh_oneliner": "VS Code 里的权限弹窗对组织与本地审批的说明更清楚，托管账号的语音转文字恢复可用，并更新依赖修复多项高危安全告警。",
   "en_title": "v7.11.3 (release)",
   "en_oneliner": "Permission prompts in VS Code now explain organization and local approvals more clearly, speech-to-text works again for managed accounts, and updated dependencies close several high-severity security alerts."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0": {
+  "zh_title": "OpenHands v1.59.0 发布",
+  "zh_oneliner": "OpenHands 浏览器聊天支持排队发送消息，等智能体跑完再投递，工厂页面同一张卡片可多次摆放。",
+  "en_title": "OpenHands v1.59.0 released",
+  "en_oneliner": "Browser chat can queue a message for delivery once the agent finishes, and a factory page can place the same card more than once."
  }
 }
