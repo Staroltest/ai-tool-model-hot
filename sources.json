@@ -169,7 +169,7 @@
   {
    "id": "openhands-releases",
    "name": "OpenHands Releases",
-   "url": "https://github.com/All-Hands-AI/OpenHands/releases.atom",
+   "url": "https://github.com/OpenHands/OpenHands/releases.atom",
    "tier": "T2",
    "category_hint": "agent"
   },
