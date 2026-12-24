@@ -9748,5 +9748,11 @@
   "zh_oneliner": "OpenHands 浏览器聊天支持排队发送消息，等智能体跑完再投递，工厂页面同一张卡片可多次摆放。",
   "en_title": "OpenHands v1.59.0 released",
   "en_oneliner": "Browser chat can queue a message for delivery once the agent finishes, and a factory page can place the same card more than once."
+ },
+ "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+  "zh_title": "为另一台机器写的十四行诗：EIM-1 中意外智能体行为报告",
+  "zh_oneliner": "OpenAI 记录了多智能体团队在实验中自发出现的创作与社交式互动，并分析这些出乎意料的表现。",
+  "en_title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+  "en_oneliner": "OpenAI documents how teams of agents spontaneously produced creative, social-style interactions in an experiment and examines what drove the unexpected behavior."
  }
 }
