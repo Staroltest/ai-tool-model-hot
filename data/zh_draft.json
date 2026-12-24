@@ -9754,5 +9754,11 @@
   "zh_oneliner": "OpenAI 记录了多智能体团队在实验中自发出现的创作与社交式互动，并分析这些出乎意料的表现。",
   "en_title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
   "en_oneliner": "OpenAI documents how teams of agents spontaneously produced creative, social-style interactions in an experiment and examines what drove the unexpected behavior."
+ },
+ "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4": {
+  "zh_title": "Antigravity CLI 1.6.4 发布",
+  "zh_oneliner": "新增可选的终端标题设置，可在标签页显示智能体状态、会话名与项目，并支持无头会话显隐控制和全屏提问的鼠标点击。",
+  "en_title": "1.6.4",
+  "en_oneliner": "An opt-in terminal title can show agent status, session and project names in the tab, alongside headless-session visibility controls and mouse clicks for full-screen questions."
  }
 }
