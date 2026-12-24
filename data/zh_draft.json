@@ -9796,5 +9796,11 @@
   "zh_oneliner": "终端 AI 编程助手 Crush 发布 v1.2.0 版本更新",
   "en_title": "Crush v1.2.0",
   "en_oneliner": "Crush, the terminal-based AI coding assistant, ships its v1.2.0 update."
+ },
+ "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains": {
+  "zh_title": "JetBrains 版 Copilot 新增 Automations cron 触发等功能",
+  "zh_oneliner": "JetBrains IDE 中的 Copilot 现可按 cron 计划触发自动化任务，并带来内联聊天交接、远程会话新入口与 MCP elicitation 支持。",
+  "en_title": "Automations cron trigger and more in Copilot for JetBrains",
+  "en_oneliner": "Copilot in JetBrains IDEs can now trigger automations on a cron schedule, alongside inline chat handoff, new remote-session entry points, and MCP elicitation support."
  }
 }
