@@ -9778,5 +9778,11 @@
   "zh_oneliner": "Agents SDK 0.30.0 允许为初始护栏配置输入格式，并修复恢复会话时交接等待与 RunState 增量处理等问题。",
   "en_title": "v0.30.0",
   "en_oneliner": "Agents SDK 0.30.0 lets you set how inputs are formatted for the first guardrails, and fixes resuming around a pending handoff plus RunState increment handling."
+ },
+ "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0": {
+  "zh_title": "OpenHands v1.60.0 发布",
+  "zh_oneliner": "OpenHands 工厂指标卡片可保存样例并分组挑选，自动化创建需等智能体字段加载完成才放行。",
+  "en_title": "OpenHands v1.60.0 released",
+  "en_oneliner": "Factory metric cards can keep saved samples in grouped pickers, and automation creation waits until agent fields finish loading."
  }
 }
