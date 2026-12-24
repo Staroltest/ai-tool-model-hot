@@ -9766,5 +9766,17 @@
   "zh_oneliner": "Claude Code 2.1.358 改进了 Windows 上的自动模式：Git Bash 中目标未写明的 rm 命令（如先 cd 再删通配符）会先经检查判定，而不再直接询问或拒绝。",
   "en_title": "2.1.358",
   "en_oneliner": "On Windows, Claude Code 2.1.358 refines auto mode so Git Bash deletions with unstated targets, like removing a wildcard after changing directory, get evaluated instead of prompting or being refused outright."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1": {
+  "zh_title": "Qwen Code v0.31.1 发布",
+  "zh_oneliner": "Qwen Code 更新至 v0.31.1：本地托管模式可指定频道，ACP 会话能接收 MCP 事件，界面新增韩语显示，后续建议也可逐条或整组关闭。",
+  "en_title": "Release v0.31.1",
+  "en_oneliner": "Qwen Code reaches v0.31.1: local managed mode accepts a channel choice, ACP sessions can receive MCP events, Korean joins the display languages, and follow-up suggestions can be dismissed one by one or all at once."
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0": {
+  "zh_title": "OpenAI Agents SDK v0.30.0 发布",
+  "zh_oneliner": "Agents SDK 0.30.0 允许为初始护栏配置输入格式，并修复恢复会话时交接等待与 RunState 增量处理等问题。",
+  "en_title": "v0.30.0",
+  "en_oneliner": "Agents SDK 0.30.0 lets you set how inputs are formatted for the first guardrails, and fixes resuming around a pending handoff plus RunState increment handling."
  }
 }
