@@ -9808,5 +9808,35 @@
   "zh_oneliner": "终端编码智能体 Crush 推出 v1.2.1 小版本更新。",
   "en_title": "Crush v1.2.1",
   "en_oneliner": "Crush, the terminal coding agent, rolls out its v1.2.1 patch release."
+ },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.64.0": {
+  "zh_title": "Goose v1.64.0 发布",
+  "zh_oneliner": "开源编码智能体 Goose 更新至 v1.64.0：工具结果与错误会传给 PostToolUse 钩子，服务商列表改由 models.dev 目录统一支撑。",
+  "en_title": "Goose v1.64.0",
+  "en_oneliner": "The open-source coding agent reaches v1.64.0, handing tool outcomes and errors to PostToolUse hooks and backing its provider list with the models.dev catalog."
+ },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.63.0": {
+  "zh_title": "Goose v1.63.0 发布",
+  "zh_oneliner": "Goose v1.63.0 以修复为主：子目录提示随工具结果下发以保住提示缓存，Anthropic 服务商默认模型改为 Claude Sonnet 5.5。",
+  "en_title": "Goose v1.63.0",
+  "en_oneliner": "A fix-focused Goose release: subdirectory hints now ride along with tool output to keep the prompt cache intact, and Anthropic defaults to Claude Sonnet 5.5."
+ },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.62.0": {
+  "zh_title": "Goose v1.62.0 发布",
+  "zh_oneliner": "Goose v1.62.0 在命令行与桌面端显示已验证的 elicitation 请求方，recipe 深链改为复用现有窗口。",
+  "en_title": "Goose v1.62.0",
+  "en_oneliner": "Goose v1.62.0 surfaces verified elicitation requesters in both CLI and desktop, and recipe deep links now reuse the existing window."
+ },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.61.1": {
+  "zh_title": "Goose v1.61.1 发布",
+  "zh_oneliner": "Goose v1.61.1 修复会话导入安全问题：导入时丢弃工具批准状态，避免加载会话时工具被自动执行。",
+  "en_title": "Goose v1.61.1",
+  "en_oneliner": "Goose v1.61.1 hardens session imports by discarding stored tool approvals, so loading a session cannot trigger tools automatically."
+ },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.61.0": {
+  "zh_title": "Goose v1.61.0 发布",
+  "zh_oneliner": "Goose v1.61.0 的模型按钮先显示服务商再显示模型，目录新增 Gemini 4 Neon，ACP 下 mcpServers 配置的请求头一律按密钥处理。",
+  "en_title": "Goose v1.61.0",
+  "en_oneliner": "Goose v1.61.0 puts the provider ahead of the model on its model button, adds Gemini 4 Neon to the catalog, and treats every mcpServers header over ACP as secret."
  }
 }
