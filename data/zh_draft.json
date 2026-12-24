@@ -9784,5 +9784,17 @@
   "zh_oneliner": "OpenHands 工厂指标卡片可保存样例并分组挑选，自动化创建需等智能体字段加载完成才放行。",
   "en_title": "OpenHands v1.60.0 released",
   "en_oneliner": "Factory metric cards can keep saved samples in grouped pickers, and automation creation waits until agent fields finish loading."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1": {
+  "zh_title": "Qwen Code Desktop v0.31.1 发布",
+  "zh_oneliner": "Qwen Code 桌面端更新至 v0.31.1，强化托管智能体预热工作池的可靠性，并为本地托管服务新增 MySQL 数据库支持",
+  "en_title": "Qwen Code Desktop v0.31.1",
+  "en_oneliner": "Qwen Code's desktop app reaches v0.31.1, tightening reliability of the managed-agent warm worker pool and adding MySQL support for locally hosted services."
+ },
+ "https://github.com/charmbracelet/crush/releases/tag/v1.2.0": {
+  "zh_title": "Crush v1.2.0 发布",
+  "zh_oneliner": "终端 AI 编程助手 Crush 发布 v1.2.0 版本更新",
+  "en_title": "Crush v1.2.0",
+  "en_oneliner": "Crush, the terminal-based AI coding assistant, ships its v1.2.0 update."
  }
 }
