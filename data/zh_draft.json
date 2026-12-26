@@ -9838,5 +9838,35 @@
   "zh_oneliner": "Goose v1.61.0 的模型按钮先显示服务商再显示模型，目录新增 Gemini 4 Neon，ACP 下 mcpServers 配置的请求头一律按密钥处理。",
   "en_title": "Goose v1.61.0",
   "en_oneliner": "Goose v1.61.0 puts the provider ahead of the model on its model button, adds Gemini 4 Neon to the catalog, and treats every mcpServers header over ACP as secret."
+ },
+ "https://github.com/google/adk-python/releases/tag/v1.40.0": {
+  "zh_title": "Google ADK v1.40.0 发布",
+  "zh_oneliner": "Google ADK 1.40.0 主打安全加固：YAML 智能体配置中封堵不安全的反序列化入口、内部开关与私有内置工具名。",
+  "en_title": "Google ADK v1.40.0",
+  "en_oneliner": "Google ADK 1.40.0 hardens YAML agent configs, blocking unsafe deserialization paths, internal toggles and private built-in tool names."
+ },
+ "https://github.com/google/adk-python/releases/tag/v2.17.1": {
+  "zh_title": "Google ADK v2.17.1 发布",
+  "zh_oneliner": "Google ADK 2.17.1 把会话 ID 透传给 LiteLLM 代理以便观测模型调用，并支持不带版本号的 Gemini 模型名。",
+  "en_title": "Google ADK v2.17.1",
+  "en_oneliner": "ADK 2.17.1 passes session IDs through to LiteLLM proxies for better model observability and accepts Gemini model names without a version suffix."
+ },
+ "https://github.com/google/adk-python/releases/tag/v2.17.0": {
+  "zh_title": "Google ADK v2.17.0 发布",
+  "zh_oneliner": "Google ADK 2.17.0 为分类器新增多问题路由，支持 Vertex AI Decisions API，并可通过 to_mcp_server 完整导出 App。",
+  "en_title": "Google ADK v2.17.0",
+  "en_oneliner": "ADK 2.17.0 adds multi-question routing for classifiers, Vertex AI Decisions API support, and full App export through to_mcp_server."
+ },
+ "https://github.com/google/adk-python/releases/tag/v2.16.1": {
+  "zh_title": "Google ADK v2.16.1 发布",
+  "zh_oneliner": "Google ADK 2.16.1 让 API 工具集的认证更稳健，凭据可自动重载，并为未来的 Gemini Live 模型预留兼容。",
+  "en_title": "Google ADK v2.16.1",
+  "en_oneliner": "ADK 2.16.1 steadies API toolset authentication: credentials reload on their own, and upcoming Gemini Live models stay compatible."
+ },
+ "https://github.com/google/adk-python/releases/tag/v2.16.0": {
+  "zh_title": "Google ADK v2.16.0 发布",
+  "zh_oneliner": "Google ADK 2.16.0 新增 grounding 验证与多目标智能体优化，引入 Gemini Decisions API 分类和基于 Markdown 的技能加载。",
+  "en_title": "Google ADK v2.16.0",
+  "en_oneliner": "ADK 2.16.0 adds grounding verification, multi-objective agent optimization, Gemini Decisions API classification and Markdown-based skill loading."
  }
 }
