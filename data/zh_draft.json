@@ -9868,5 +9868,11 @@
   "zh_oneliner": "Google ADK 2.16.0 新增 grounding 验证与多目标智能体优化，引入 Gemini Decisions API 分类和基于 Markdown 的技能加载。",
   "en_title": "Google ADK v2.16.0",
   "en_oneliner": "ADK 2.16.0 adds grounding verification, multi-objective agent optimization, Gemini Decisions API classification and Markdown-based skill loading."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0": {
+  "zh_title": "Qwen Code v0.32.0 发布",
+  "zh_oneliner": "Qwen Code 更新至 v0.32.0，强化托管智能体在 SSH 本地存储上的会话工作树与受限线程恢复，并修复斜杠文本提示被误判为未知命令的问题。",
+  "en_title": "Release v0.32.0",
+  "en_oneliner": "Qwen Code moves to v0.32.0, strengthening managed-agent session worktrees on SSH local storage and restricted-thread recovery, while fixing slash-text prompts being mistaken for unknown commands."
  }
 }
