@@ -9874,5 +9874,11 @@
   "zh_oneliner": "Qwen Code 更新至 v0.32.0，强化托管智能体在 SSH 本地存储上的会话工作树与受限线程恢复，并修复斜杠文本提示被误判为未知命令的问题。",
   "en_title": "Release v0.32.0",
   "en_oneliner": "Qwen Code moves to v0.32.0, strengthening managed-agent session worktrees on SSH local storage and restricted-thread recovery, while fixing slash-text prompts being mistaken for unknown commands."
+ },
+ "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0": {
+  "zh_title": "Qwen Code Desktop v0.32.0 发布",
+  "zh_oneliner": "Qwen Code 桌面端更新至 v0.32.0，Web Shell 新增本地表格图表与目标阶段驾驶舱，子智能体可按一次性运行模式执行，并修复定时任务回复投递等问题",
+  "en_title": "Qwen Code Desktop v0.32.0",
+  "en_oneliner": "Qwen Code Desktop reaches v0.32.0, adding local table charting and a Goal Stages cockpit in Web Shell, one-shot mode for subagents, and fixes for scheduled-task reply delivery"
  }
 }
