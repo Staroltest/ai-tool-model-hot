@@ -9880,5 +9880,11 @@
   "zh_oneliner": "Qwen Code 桌面端更新至 v0.32.0，Web Shell 新增本地表格图表与目标阶段驾驶舱，子智能体可按一次性运行模式执行，并修复定时任务回复投递等问题",
   "en_title": "Qwen Code Desktop v0.32.0",
   "en_oneliner": "Qwen Code Desktop reaches v0.32.0, adding local table charting and a Goal Stages cockpit in Web Shell, one-shot mode for subagents, and fixes for scheduled-task reply delivery"
+ },
+ "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10": {
+  "zh_title": "opencode-native 0.1.0-preview.10 发布",
+  "zh_oneliner": "OpenCode 的 Rust 版终端客户端发布第十个预览版，修复插件路径展开与侧边栏显示，并改进 CLI 输出和 ACP 事件转发。",
+  "en_title": "opencode-native 0.1.0-preview.10",
+  "en_oneliner": "The tenth preview of OpenCode's Rust terminal client fixes plugin path expansion and sidebar display, and improves CLI output and ACP event forwarding."
  }
 }
